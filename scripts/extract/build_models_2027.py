@@ -862,6 +862,12 @@ def main():
             m["_pop"] = pop[a] + 0.5
     apply_patches(models)
     models, retired = apply_retire(models)
+    # Zanjir: oldin shu modelga ko'chirilgan eski manzillar ham yangi (qoladigan) modelga to'g'ridan-to'g'ri 301 bo'lsin.
+    gone = {tuple(mv["from"]): mv["to"] for mv in retired}
+    for mv in moved:
+        seen = 0
+        while tuple(mv["to"]) in gone and seen < 5:
+            mv["to"] = list(gone[tuple(mv["to"])]); seen += 1
     moved += retired
     models.sort(key=lambda m: m["_pop"])  # barqaror: mavjud tartib o'zgarmaydi, novinkalar boshga
     jobs, stats = load_image_sources(models)

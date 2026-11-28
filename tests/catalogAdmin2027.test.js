@@ -30,7 +30,9 @@ async function setup() {
 }
 
 const models = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/models-2027.json'), 'utf8')).models;
-const termo = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/termopanel-2027.json'), 'utf8')).items;
+// scripts/catalog-import.ts bilan bir xil: katalogdan olingan (data/moved-2027.json) modellar qoralama qilinmaydi.
+const movedSlugs = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/moved-2027.json'), 'utf8')).moved.map((m) => m.from[1]));
+const termo = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/termopanel-2027.json'), 'utf8')).items.filter((t) => !movedSlugs.has(t.slug));
 
 test('1. Import: statik katalog nashrda (tartib saqlanadi), termopanellar unda bor — takror yaratilmaydi; takror import xavfsiz', async () => {
   const { db, catalog } = await setup();

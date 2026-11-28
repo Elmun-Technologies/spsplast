@@ -58,7 +58,8 @@ test("Turi filtri (2026-11-12): fasad dekorda karniz/pilyastra/kapitel; trotuar 
   const kinds = facetCounts(fd, DEFAULT_FILTERS).kind.map((k) => k.key);
   for (const k of ['karniz', 'pilyastra', 'kapitel-baza', 'sokol']) assert.ok(kinds.includes(k), `fasad dekorda "${k}" turi yo'q`);
   const karniz = filterModels(fd, { ...DEFAULT_FILTERS, kind: 'karniz' });
-  assert.ok(karniz.length > 5 && karniz.every((m) => modelKind(m) === 'karniz'));
+  // 2026-11-29: bosma katalogga moslab faqat haqiqiy qolip surati bor 5 ta karniz qoldi.
+  assert.ok(karniz.length >= 5 && karniz.every((m) => modelKind(m) === 'karniz'));
   // Umumiy katalogda o'lcham/to'plam sonlari trotuar modellaridan oshmaydi.
   const f = facetCounts(all, DEFAULT_FILTERS);
   const paving = all.filter((m) => m.section === 'trotuar').length;

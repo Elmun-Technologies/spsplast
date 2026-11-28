@@ -5,11 +5,6 @@
   "w": 1200
  },
  {
-  "src": "media-src/factory/DSC03250.JPG_20260927203222.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-003-120x40-beeline-3-mold-a.webp",
-  "w": 1200
- },
- {
   "src": "media-src/factory/DSC03174.JPG_20260927203010.jpg",
   "dst": "public/catalog/2027/termopanel-tp-012-25x50-labirint-mold-a.webp",
   "w": 1200
@@ -2403,114 +2398,6 @@
   "kind": "render"
  },
  {
-  "src": "public/3d/bp-001/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-001-120x40-beeline-1-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/bp-001/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-001-120x40-beeline-1-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/bp-002/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-002-120x40-beeline-2-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/bp-002/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-002-120x40-beeline-2-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/bp-003/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-003-120x40-beeline-3-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/bp-003/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-003-120x40-beeline-3-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/bp-004/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-004-120x40-beeline-4-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/bp-004/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-004-120x40-beeline-4-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/bp-005/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-005-30x120-beeline-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/bp-005/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-bp-005-30x120-beeline-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/f23/r_04.jpg",
-  "dst": "public/catalog/2027/fasad-f23-4-tali-travertin-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/f23/r_04.jpg",
-  "dst": "public/catalog/2027/fasad-f23-4-tali-travertin-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/f24/r_04.jpg",
-  "dst": "public/catalog/2027/fasad-f24-4-tali-tosh-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/f24/r_04.jpg",
-  "dst": "public/catalog/2027/fasad-f24-4-tali-tosh-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/f25/r_04.jpg",
-  "dst": "public/catalog/2027/fasad-f25-6-tali-tosh-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/f25/r_04.jpg",
-  "dst": "public/catalog/2027/fasad-f25-6-tali-tosh-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/f26/r_04.jpg",
-  "dst": "public/catalog/2027/fasad-f26-korka-15-30-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/f26/r_04.jpg",
-  "dst": "public/catalog/2027/fasad-f26-korka-15-30-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
   "src": "public/3d/fsd-001/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-fsd-001-120x40-dekor-1-scene-3d.webp",
   "w": 1400,
@@ -2727,18 +2614,6 @@
   "kind": "render"
  },
  {
-  "src": "public/3d/kpl-003/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-kpl-003-25-kapitel-baza-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/kpl-003/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-kpl-003-25-kapitel-baza-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
   "src": "public/3d/kpl-004/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-scene-3d.webp",
   "w": 1400,
@@ -2783,78 +2658,6 @@
  {
   "src": "public/3d/kpl-007/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/kpl-008/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-kpl-008-30-kapitel-baza-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/kpl-008/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-kpl-008-30-kapitel-baza-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-001/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-001-18x120-karniz-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-001/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-001-18x120-karniz-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-002/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-002-18x120-karniz-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-002/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-002-18x120-karniz-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-003/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-003-18x120-karniz-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-003/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-003-18x120-karniz-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-004_18/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-004-18x120-karniz-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-004_18/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-004-18x120-karniz-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-004_35/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-004-35x120-karniz-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-004_35/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-004-35x120-karniz-scene-sm-3d.webp",
   "w": 720,
   "kind": "render"
  },
@@ -2907,18 +2710,6 @@
   "kind": "render"
  },
  {
-  "src": "public/3d/krn-009/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-009-25x120-karniz-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-009/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-009-25x120-karniz-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
   "src": "public/3d/krn-010/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-krn-010-20x120-karniz-scene-3d.webp",
   "w": 1400,
@@ -2931,30 +2722,6 @@
   "kind": "render"
  },
  {
-  "src": "public/3d/krn-011/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-011-45x120-karniz-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-011/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-011-45x120-karniz-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-012/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-012-18x120-karniz-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/krn-012/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-krn-012-18x120-karniz-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
   "src": "public/3d/nl-001/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-scene-3d.webp",
   "w": 1400,
@@ -2963,18 +2730,6 @@
  {
   "src": "public/3d/nl-001/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/nl-002/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-nl-002-15x120-tyaga-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/nl-002/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-nl-002-15x120-tyaga-scene-sm-3d.webp",
   "w": 720,
   "kind": "render"
  },
@@ -3003,18 +2758,6 @@
   "kind": "render"
  },
  {
-  "src": "public/3d/pl-003/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-pl-003-40x120-pilyastra-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/pl-003/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-pl-003-40x120-pilyastra-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
   "src": "public/3d/pl-004/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-scene-3d.webp",
   "w": 1400,
@@ -3023,18 +2766,6 @@
  {
   "src": "public/3d/pl-004/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/pl-005/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-pl-005-30x120-pilyastra-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/pl-005/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-pl-005-30x120-pilyastra-scene-sm-3d.webp",
   "w": 720,
   "kind": "render"
  },
@@ -3087,30 +2818,6 @@
   "kind": "render"
  },
  {
-  "src": "public/3d/pl-010/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-pl-010-25x120-pilyastra-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/pl-010/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-pl-010-25x120-pilyastra-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/pl-011/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-pl-011-30x120-pilyastra-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/pl-011/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-pl-011-30x120-pilyastra-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
   "src": "public/3d/pl-012/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-scene-3d.webp",
   "w": 1400,
@@ -3119,18 +2826,6 @@
  {
   "src": "public/3d/pl-012/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/pl-013/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-pl-013-50x120-pilyastra-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/pl-013/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-pl-013-50x120-pilyastra-scene-sm-3d.webp",
   "w": 720,
   "kind": "render"
  },
@@ -3255,18 +2950,6 @@
   "kind": "render"
  },
  {
-  "src": "public/3d/sl-001/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-sl-001-75x50-sokol-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/sl-001/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-sl-001-75x50-sokol-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
   "src": "public/3d/sl-002/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-sl-002-75x40-sokol-scene-3d.webp",
   "w": 1400,
@@ -3275,18 +2958,6 @@
  {
   "src": "public/3d/sl-002/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-sl-002-75x40-sokol-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/sl-003/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-sl-003-60x40-sokol-scene-3d.webp",
-  "w": 1400,
-  "kind": "render"
- },
- {
-  "src": "public/3d/sl-003/r_04.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-sl-003-60x40-sokol-scene-sm-3d.webp",
   "w": 720,
   "kind": "render"
  },

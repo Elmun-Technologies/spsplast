@@ -657,6 +657,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   Bosilgan nusxalarda №016 dan boshlab raqamlar ikkitaga farq qiladi.
 - **Tayyor mahsulot rasmi grafit fonda** (`.sps-card--ready`, `.hm-secs--ready`, `.rd-gal__*`, `.rc--ready`): mahsulotlar och
   (krem, oq beton) — och fonda ko'rinmay qolardi; rasm `contain` (kesilmaydi).
+- **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
+  37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan
+  (`*-qolip.webp`, fonsiz, 1200 px; eski `-qolip-3d` yo'llari `catalog-keep-2026-11-29.txt` da). Faqat render bo'lgan yoki
+  qolipi mahsulot kesimiga mos kelmagan 27 ta qolip `retire` — arxiv + eng yaqin modelga 301 (BP→TP-003, F23–F26→rus-2 …).
+  `apply_retire` dan keyin eski 301 zanjiri qoladigan modelga to'g'ridan-to'g'ri ulanadi; `catalog-import.ts` moved
+  slug'larni qoralama qilmaydi. Fasad PDF — 72 bet. F27–F29 (yangi toshlar) o'lchami kelmaguncha saytga qo'shilmagan.
 - **PDF kataloglar + varaqlagich (2026-11-16)**: `public/catalog/pdf/` — 3 ta ruscha yotiq PDF (trotuar 2026-11-23 dan — A5 bosma katalog 128 bet, veb nusxa ~39 MB; fayli eski nom
   `sps-qoliplar-katalogi.pdf` (2026-11-26 dan; avval `…-2026.pdf`, 301 bor) bilan, fasad, skameyka+yevrozabor; ~26 MB, linearized). Barcha "PDF katalog" havolalari
   `flipHref()` (`src/lib/catalogPdf.ts`) orqali `/{lang}/catalog/flip[?c=fasad]` ga boradi — `FlipBook.tsx` (pdf.js legacy + page-flip,

@@ -7,8 +7,8 @@
     "beeline-3"
    ],
    "to": [
-    "fasad_dekor",
-    "bp-003-120x40-beeline-3"
+    "termopanel",
+    "tp-003-30x60-beeline"
    ],
    "name": "Beeline 3"
   },
@@ -242,6 +242,303 @@
     "kaliforniya-g"
    ],
    "name": "Kaliforniya"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "bp-001-120x40-beeline-1"
+   ],
+   "to": [
+    "termopanel",
+    "tp-003-30x60-beeline"
+   ],
+   "name": "120×40 Beeline 1"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "bp-003-120x40-beeline-3"
+   ],
+   "to": [
+    "termopanel",
+    "tp-003-30x60-beeline"
+   ],
+   "name": "120×40 Beeline 3"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "bp-002-120x40-beeline-2"
+   ],
+   "to": [
+    "termopanel",
+    "tp-003-30x60-beeline"
+   ],
+   "name": "120×40 Beeline 2"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "bp-004-120x40-beeline-4"
+   ],
+   "to": [
+    "termopanel",
+    "tp-003-30x60-beeline"
+   ],
+   "name": "120×40 Beeline 4"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "bp-005-30x120-beeline"
+   ],
+   "to": [
+    "termopanel",
+    "tp-003-30x60-beeline"
+   ],
+   "name": "30×120 Beeline"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "krn-004-18x120-karniz"
+   ],
+   "to": [
+    "fasad_dekor",
+    "krn-010-20x120-karniz"
+   ],
+   "name": "18×120 Karniz"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "krn-001-18x120-karniz"
+   ],
+   "to": [
+    "fasad_dekor",
+    "krn-010-20x120-karniz"
+   ],
+   "name": "18×120 Karniz"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "krn-003-18x120-karniz"
+   ],
+   "to": [
+    "fasad_dekor",
+    "krn-010-20x120-karniz"
+   ],
+   "name": "18×120 Karniz"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "krn-002-18x120-karniz"
+   ],
+   "to": [
+    "fasad_dekor",
+    "krn-010-20x120-karniz"
+   ],
+   "name": "18×120 Karniz"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "krn-004-35x120-karniz"
+   ],
+   "to": [
+    "fasad_dekor",
+    "krn-005-35x120-karniz"
+   ],
+   "name": "35×120 Karniz"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "krn-009-25x120-karniz"
+   ],
+   "to": [
+    "fasad_dekor",
+    "krn-008-30x120-karniz"
+   ],
+   "name": "25×120 Karniz"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "krn-011-45x120-karniz"
+   ],
+   "to": [
+    "fasad_dekor",
+    "krn-006-50x120-karniz"
+   ],
+   "name": "45×120 Karniz"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "krn-012-18x120-karniz"
+   ],
+   "to": [
+    "fasad_dekor",
+    "krn-010-20x120-karniz"
+   ],
+   "name": "18×120 Karniz"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "nl-002-15x120-tyaga"
+   ],
+   "to": [
+    "fasad_dekor",
+    "nl-003-15x120-tyaga"
+   ],
+   "name": "15×120 Tyaga"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "pl-003-40x120-pilyastra"
+   ],
+   "to": [
+    "fasad_dekor",
+    "pl-002-40x120-pilyastra"
+   ],
+   "name": "40×120 Pilyastra"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "pl-005-30x120-pilyastra"
+   ],
+   "to": [
+    "fasad_dekor",
+    "pl-008-30x120-pilyastra"
+   ],
+   "name": "30×120 Pilyastra"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "pl-010-25x120-pilyastra"
+   ],
+   "to": [
+    "fasad_dekor",
+    "pl-008-30x120-pilyastra"
+   ],
+   "name": "25×120 Pilyastra"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "pl-011-30x120-pilyastra"
+   ],
+   "to": [
+    "fasad_dekor",
+    "pl-012-40x120-pilyastra"
+   ],
+   "name": "30×120 Pilyastra"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "pl-013-50x120-pilyastra"
+   ],
+   "to": [
+    "fasad_dekor",
+    "pl-012-40x120-pilyastra"
+   ],
+   "name": "50×120 Pilyastra"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "kpl-003-25-kapitel-baza"
+   ],
+   "to": [
+    "fasad_dekor",
+    "kpl-002-20-kapitel-baza"
+   ],
+   "name": "25 Kapitel baza"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "kpl-008-30-kapitel-baza"
+   ],
+   "to": [
+    "fasad_dekor",
+    "kpl-007-15-kapitel-baza"
+   ],
+   "name": "30 Kapitel baza"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "sl-001-75x50-sokol"
+   ],
+   "to": [
+    "fasad_dekor",
+    "sl-002-75x40-sokol"
+   ],
+   "name": "75×50 Sokol"
+  },
+  {
+   "from": [
+    "fasad_dekor",
+    "sl-003-60x40-sokol"
+   ],
+   "to": [
+    "fasad_dekor",
+    "sl-002-75x40-sokol"
+   ],
+   "name": "60×40 Sokol"
+  },
+  {
+   "from": [
+    "fasad",
+    "f23-4-tali-travertin"
+   ],
+   "to": [
+    "fasad",
+    "rus-2"
+   ],
+   "name": "4 tali travertin"
+  },
+  {
+   "from": [
+    "fasad",
+    "f24-4-tali-tosh"
+   ],
+   "to": [
+    "fasad",
+    "rus-2"
+   ],
+   "name": "4 tali tosh"
+  },
+  {
+   "from": [
+    "fasad",
+    "f25-6-tali-tosh"
+   ],
+   "to": [
+    "fasad",
+    "rus-2"
+   ],
+   "name": "6 tali tosh"
+  },
+  {
+   "from": [
+    "fasad",
+    "f26-korka-15-30"
+   ],
+   "to": [
+    "fasad",
+    "rus-2"
+   ],
+   "name": "Korka 15×30"
   }
  ]
 }
