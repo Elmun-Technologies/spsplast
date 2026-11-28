@@ -3,17 +3,17 @@
  "redirects": [
   {
    "source": "/uz/catalog/facade/beeline-3",
-   "destination": "/uz/catalog/facade-decor/bp-003-120x40-beeline-3",
+   "destination": "/uz/catalog/thermal-panels/tp-003-30x60-beeline",
    "statusCode": 301
   },
   {
    "source": "/ru/catalog/facade/beeline-3",
-   "destination": "/ru/catalog/facade-decor/bp-003-120x40-beeline-3",
+   "destination": "/ru/catalog/thermal-panels/tp-003-30x60-beeline",
    "statusCode": 301
   },
   {
    "source": "/en/catalog/facade/beeline-3",
-   "destination": "/en/catalog/facade-decor/bp-003-120x40-beeline-3",
+   "destination": "/en/catalog/thermal-panels/tp-003-30x60-beeline",
    "statusCode": 301
   },
   {
@@ -344,6 +344,411 @@
   {
    "source": "/en/catalog/paving/rim-1-2-3",
    "destination": "/en/catalog/paving",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/bp-001-120x40-beeline-1",
+   "destination": "/uz/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/bp-001-120x40-beeline-1",
+   "destination": "/ru/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/bp-001-120x40-beeline-1",
+   "destination": "/en/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/bp-003-120x40-beeline-3",
+   "destination": "/uz/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/bp-003-120x40-beeline-3",
+   "destination": "/ru/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/bp-003-120x40-beeline-3",
+   "destination": "/en/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/bp-002-120x40-beeline-2",
+   "destination": "/uz/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/bp-002-120x40-beeline-2",
+   "destination": "/ru/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/bp-002-120x40-beeline-2",
+   "destination": "/en/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/bp-004-120x40-beeline-4",
+   "destination": "/uz/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/bp-004-120x40-beeline-4",
+   "destination": "/ru/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/bp-004-120x40-beeline-4",
+   "destination": "/en/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/bp-005-30x120-beeline",
+   "destination": "/uz/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/bp-005-30x120-beeline",
+   "destination": "/ru/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/bp-005-30x120-beeline",
+   "destination": "/en/catalog/thermal-panels/tp-003-30x60-beeline",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/krn-004-18x120-karniz",
+   "destination": "/uz/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/krn-004-18x120-karniz",
+   "destination": "/ru/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/krn-004-18x120-karniz",
+   "destination": "/en/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/krn-001-18x120-karniz",
+   "destination": "/uz/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/krn-001-18x120-karniz",
+   "destination": "/ru/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/krn-001-18x120-karniz",
+   "destination": "/en/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/krn-003-18x120-karniz",
+   "destination": "/uz/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/krn-003-18x120-karniz",
+   "destination": "/ru/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/krn-003-18x120-karniz",
+   "destination": "/en/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/krn-002-18x120-karniz",
+   "destination": "/uz/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/krn-002-18x120-karniz",
+   "destination": "/ru/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/krn-002-18x120-karniz",
+   "destination": "/en/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/krn-004-35x120-karniz",
+   "destination": "/uz/catalog/facade-decor/krn-005-35x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/krn-004-35x120-karniz",
+   "destination": "/ru/catalog/facade-decor/krn-005-35x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/krn-004-35x120-karniz",
+   "destination": "/en/catalog/facade-decor/krn-005-35x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/krn-009-25x120-karniz",
+   "destination": "/uz/catalog/facade-decor/krn-008-30x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/krn-009-25x120-karniz",
+   "destination": "/ru/catalog/facade-decor/krn-008-30x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/krn-009-25x120-karniz",
+   "destination": "/en/catalog/facade-decor/krn-008-30x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/krn-011-45x120-karniz",
+   "destination": "/uz/catalog/facade-decor/krn-006-50x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/krn-011-45x120-karniz",
+   "destination": "/ru/catalog/facade-decor/krn-006-50x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/krn-011-45x120-karniz",
+   "destination": "/en/catalog/facade-decor/krn-006-50x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/krn-012-18x120-karniz",
+   "destination": "/uz/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/krn-012-18x120-karniz",
+   "destination": "/ru/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/krn-012-18x120-karniz",
+   "destination": "/en/catalog/facade-decor/krn-010-20x120-karniz",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/nl-002-15x120-tyaga",
+   "destination": "/uz/catalog/facade-decor/nl-003-15x120-tyaga",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/nl-002-15x120-tyaga",
+   "destination": "/ru/catalog/facade-decor/nl-003-15x120-tyaga",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/nl-002-15x120-tyaga",
+   "destination": "/en/catalog/facade-decor/nl-003-15x120-tyaga",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/pl-003-40x120-pilyastra",
+   "destination": "/uz/catalog/facade-decor/pl-002-40x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/pl-003-40x120-pilyastra",
+   "destination": "/ru/catalog/facade-decor/pl-002-40x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/pl-003-40x120-pilyastra",
+   "destination": "/en/catalog/facade-decor/pl-002-40x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/pl-005-30x120-pilyastra",
+   "destination": "/uz/catalog/facade-decor/pl-008-30x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/pl-005-30x120-pilyastra",
+   "destination": "/ru/catalog/facade-decor/pl-008-30x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/pl-005-30x120-pilyastra",
+   "destination": "/en/catalog/facade-decor/pl-008-30x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/pl-010-25x120-pilyastra",
+   "destination": "/uz/catalog/facade-decor/pl-008-30x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/pl-010-25x120-pilyastra",
+   "destination": "/ru/catalog/facade-decor/pl-008-30x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/pl-010-25x120-pilyastra",
+   "destination": "/en/catalog/facade-decor/pl-008-30x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/pl-011-30x120-pilyastra",
+   "destination": "/uz/catalog/facade-decor/pl-012-40x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/pl-011-30x120-pilyastra",
+   "destination": "/ru/catalog/facade-decor/pl-012-40x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/pl-011-30x120-pilyastra",
+   "destination": "/en/catalog/facade-decor/pl-012-40x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/pl-013-50x120-pilyastra",
+   "destination": "/uz/catalog/facade-decor/pl-012-40x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/pl-013-50x120-pilyastra",
+   "destination": "/ru/catalog/facade-decor/pl-012-40x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/pl-013-50x120-pilyastra",
+   "destination": "/en/catalog/facade-decor/pl-012-40x120-pilyastra",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/kpl-003-25-kapitel-baza",
+   "destination": "/uz/catalog/facade-decor/kpl-002-20-kapitel-baza",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/kpl-003-25-kapitel-baza",
+   "destination": "/ru/catalog/facade-decor/kpl-002-20-kapitel-baza",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/kpl-003-25-kapitel-baza",
+   "destination": "/en/catalog/facade-decor/kpl-002-20-kapitel-baza",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/kpl-008-30-kapitel-baza",
+   "destination": "/uz/catalog/facade-decor/kpl-007-15-kapitel-baza",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/kpl-008-30-kapitel-baza",
+   "destination": "/ru/catalog/facade-decor/kpl-007-15-kapitel-baza",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/kpl-008-30-kapitel-baza",
+   "destination": "/en/catalog/facade-decor/kpl-007-15-kapitel-baza",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/sl-001-75x50-sokol",
+   "destination": "/uz/catalog/facade-decor/sl-002-75x40-sokol",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/sl-001-75x50-sokol",
+   "destination": "/ru/catalog/facade-decor/sl-002-75x40-sokol",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/sl-001-75x50-sokol",
+   "destination": "/en/catalog/facade-decor/sl-002-75x40-sokol",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade-decor/sl-003-60x40-sokol",
+   "destination": "/uz/catalog/facade-decor/sl-002-75x40-sokol",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade-decor/sl-003-60x40-sokol",
+   "destination": "/ru/catalog/facade-decor/sl-002-75x40-sokol",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade-decor/sl-003-60x40-sokol",
+   "destination": "/en/catalog/facade-decor/sl-002-75x40-sokol",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade/f23-4-tali-travertin",
+   "destination": "/uz/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade/f23-4-tali-travertin",
+   "destination": "/ru/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade/f23-4-tali-travertin",
+   "destination": "/en/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade/f24-4-tali-tosh",
+   "destination": "/uz/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade/f24-4-tali-tosh",
+   "destination": "/ru/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade/f24-4-tali-tosh",
+   "destination": "/en/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade/f25-6-tali-tosh",
+   "destination": "/uz/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade/f25-6-tali-tosh",
+   "destination": "/ru/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade/f25-6-tali-tosh",
+   "destination": "/en/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/uz/catalog/facade/f26-korka-15-30",
+   "destination": "/uz/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/facade/f26-korka-15-30",
+   "destination": "/ru/catalog/facade",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/facade/f26-korka-15-30",
+   "destination": "/en/catalog/facade",
    "statusCode": 301
   },
   {

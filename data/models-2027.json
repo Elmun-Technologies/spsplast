@@ -5451,586 +5451,6 @@
    }
   },
   {
-   "key": "bp-001",
-   "code": "BP-001",
-   "slug": "bp-001-120x40-beeline-1",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "120×40 Beeline 1",
-    "ru": "120×40 Билайн 1",
-    "en": "120×40 Beeline 1"
-   },
-   "subtitle": {
-    "uz": "Beeline panel",
-    "ru": "Панель «Билайн»",
-    "en": "Beeline panel"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "400×1200",
-     "depth": "40",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "400×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-bp-001-120x40-beeline-1-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-bp-001-120x40-beeline-1-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-bp-001-120x40-beeline-1-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-bp-001-120x40-beeline-1-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "bp-002",
-   "code": "BP-002",
-   "slug": "bp-002-120x40-beeline-2",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "120×40 Beeline 2",
-    "ru": "120×40 Билайн 2",
-    "en": "120×40 Beeline 2"
-   },
-   "subtitle": {
-    "uz": "Beeline panel",
-    "ru": "Панель «Билайн»",
-    "en": "Beeline panel"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "400×1200",
-     "depth": "40",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "400×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-bp-002-120x40-beeline-2-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-bp-002-120x40-beeline-2-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-bp-002-120x40-beeline-2-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-bp-002-120x40-beeline-2-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "bp-003",
-   "code": "BP-003",
-   "slug": "bp-003-120x40-beeline-3",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "120×40 Beeline 3",
-    "ru": "120×40 Билайн 3",
-    "en": "120×40 Beeline 3"
-   },
-   "subtitle": {
-    "uz": "Beeline panel",
-    "ru": "Панель «Билайн»",
-    "en": "Beeline panel"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "400×1200",
-     "depth": "41",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "400×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-bp-003-120x40-beeline-3-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-bp-003-120x40-beeline-3-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-bp-003-120x40-beeline-3-mold-a.webp"
-    },
-    "tiles": {}
-   }
-  },
-  {
-   "key": "bp-004",
-   "code": "BP-004",
-   "slug": "bp-004-120x40-beeline-4",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "120×40 Beeline 4",
-    "ru": "120×40 Билайн 4",
-    "en": "120×40 Beeline 4"
-   },
-   "subtitle": {
-    "uz": "Beeline panel",
-    "ru": "Панель «Билайн»",
-    "en": "Beeline panel"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "400×1200",
-     "depth": "40",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "400×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-bp-004-120x40-beeline-4-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-bp-004-120x40-beeline-4-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-bp-004-120x40-beeline-4-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-bp-004-120x40-beeline-4-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "bp-005",
-   "code": "BP-005",
-   "slug": "bp-005-30x120-beeline",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "30×120 Beeline",
-    "ru": "30×120 Билайн",
-    "en": "30×120 Beeline"
-   },
-   "subtitle": {
-    "uz": "Beeline panel",
-    "ru": "Панель «Билайн»",
-    "en": "Beeline panel"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "300×1200",
-     "depth": "40",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "300×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-bp-005-30x120-beeline-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-bp-005-30x120-beeline-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-bp-005-30x120-beeline-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-bp-005-30x120-beeline-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "f23",
-   "code": "F23",
-   "slug": "f23-4-tali-travertin",
-   "section": "fasad",
-   "name": {
-    "uz": "4 tali travertin",
-    "ru": "4 тали травертин",
-    "en": "Travertine, 4 pieces"
-   },
-   "subtitle": {
-    "uz": "Fasad plitkasi",
-    "ru": "Фасадная плитка",
-    "en": "Facade tile"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "88×220",
-     "depth": "20",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "88×220",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Qalinlik, mm",
-      "ru": "Толщина, мм",
-      "en": "Thickness, mm"
-     },
-     "v": {
-      "uz": "15",
-      "ru": "15",
-      "en": "15"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad-f23-4-tali-travertin-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad-f23-4-tali-travertin-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad-f23-4-tali-travertin-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad-f23-4-tali-travertin-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "f24",
-   "code": "F24",
-   "slug": "f24-4-tali-tosh",
-   "section": "fasad",
-   "name": {
-    "uz": "4 tali tosh",
-    "ru": "4 тали камень",
-    "en": "Stone, 4 pieces"
-   },
-   "subtitle": {
-    "uz": "Fasad plitkasi",
-    "ru": "Фасадная плитка",
-    "en": "Facade tile"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "88×220",
-     "depth": "22",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "88×220",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Qalinlik, mm",
-      "ru": "Толщина, мм",
-      "en": "Thickness, mm"
-     },
-     "v": {
-      "uz": "15",
-      "ru": "15",
-      "en": "15"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad-f24-4-tali-tosh-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad-f24-4-tali-tosh-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad-f24-4-tali-tosh-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad-f24-4-tali-tosh-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "f25",
-   "code": "F25",
-   "slug": "f25-6-tali-tosh",
-   "section": "fasad",
-   "name": {
-    "uz": "6 tali tosh",
-    "ru": "6 тали камень",
-    "en": "Stone, 6 pieces"
-   },
-   "subtitle": {
-    "uz": "Fasad plitkasi",
-    "ru": "Фасадная плитка",
-    "en": "Facade tile"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "67×165",
-     "depth": "21",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "67×165",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Qalinlik, mm",
-      "ru": "Толщина, мм",
-      "en": "Thickness, mm"
-     },
-     "v": {
-      "uz": "15",
-      "ru": "15",
-      "en": "15"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad-f25-6-tali-tosh-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad-f25-6-tali-tosh-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad-f25-6-tali-tosh-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad-f25-6-tali-tosh-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "f26",
-   "code": "F26",
-   "slug": "f26-korka-15-30",
-   "section": "fasad",
-   "name": {
-    "uz": "Korka 15×30",
-    "ru": "Корка 15×30",
-    "en": "Bark 15×30"
-   },
-   "subtitle": {
-    "uz": "Fasad plitkasi",
-    "ru": "Фасадная плитка",
-    "en": "Facade tile"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "150×300",
-     "depth": "27",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "150×300",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Qalinlik, mm",
-      "ru": "Толщина, мм",
-      "en": "Thickness, mm"
-     },
-     "v": {
-      "uz": "15",
-      "ru": "15",
-      "en": "15"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad-f26-korka-15-30-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad-f26-korka-15-30-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad-f26-korka-15-30-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad-f26-korka-15-30-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
    "key": "fsd-001",
    "code": "FSD-001",
    "slug": "fsd-001-120x40-dekor-1",
@@ -7213,7 +6633,7 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-001-15-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-001-15-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-001-15-kapitel-baza-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-001-15-kapitel-baza-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-001-15-kapitel-baza-mahsulot-3d.webp"
@@ -7283,80 +6703,10 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-002-20-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-002-20-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-002-20-kapitel-baza-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-002-20-kapitel-baza-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-002-20-kapitel-baza-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "kpl-003",
-   "code": "KPL-003",
-   "slug": "kpl-003-25-kapitel-baza",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "25 Kapitel baza",
-    "ru": "25 Капитель база",
-    "en": "25 Capital base"
-   },
-   "subtitle": {
-    "uz": "Kapitel baza",
-    "ru": "База капители",
-    "en": "Capital base"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "125×300",
-     "depth": "65",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "125×300",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-kpl-003-25-kapitel-baza-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-kpl-003-25-kapitel-baza-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-003-25-kapitel-baza-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-kpl-003-25-kapitel-baza-mahsulot-3d.webp"
     }
    }
   },
@@ -7423,7 +6773,7 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-mahsulot-3d.webp"
@@ -7493,7 +6843,7 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-005-40-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-005-40-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-005-40-kapitel-baza-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-005-40-kapitel-baza-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-005-40-kapitel-baza-mahsulot-3d.webp"
@@ -7563,7 +6913,7 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-006-50-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-006-50-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-006-50-kapitel-baza-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-006-50-kapitel-baza-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-006-50-kapitel-baza-mahsulot-3d.webp"
@@ -7633,430 +6983,10 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "kpl-008",
-   "code": "KPL-008",
-   "slug": "kpl-008-30-kapitel-baza",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "30 Kapitel baza",
-    "ru": "30 Капитель база",
-    "en": "30 Capital base"
-   },
-   "subtitle": {
-    "uz": "Kapitel baza",
-    "ru": "База капители",
-    "en": "Capital base"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "500×1200",
-     "depth": "85",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "500×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-kpl-008-30-kapitel-baza-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-kpl-008-30-kapitel-baza-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-008-30-kapitel-baza-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-kpl-008-30-kapitel-baza-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "krn-001",
-   "code": "KRN-001",
-   "slug": "krn-001-18x120-karniz",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "18×120 Karniz",
-    "ru": "18×120 Карниз",
-    "en": "18×120 Cornice"
-   },
-   "subtitle": {
-    "uz": "Karniz",
-    "ru": "Карниз",
-    "en": "Cornice"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "180×1200",
-     "depth": "70",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "180×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-krn-001-18x120-karniz-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-krn-001-18x120-karniz-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-001-18x120-karniz-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-krn-001-18x120-karniz-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "krn-002",
-   "code": "KRN-002",
-   "slug": "krn-002-18x120-karniz",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "18×120 Karniz",
-    "ru": "18×120 Карниз",
-    "en": "18×120 Cornice"
-   },
-   "subtitle": {
-    "uz": "Karniz",
-    "ru": "Карниз",
-    "en": "Cornice"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "180×1200",
-     "depth": "55",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "180×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-krn-002-18x120-karniz-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-krn-002-18x120-karniz-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-002-18x120-karniz-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-krn-002-18x120-karniz-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "krn-003",
-   "code": "KRN-003",
-   "slug": "krn-003-18x120-karniz",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "18×120 Karniz",
-    "ru": "18×120 Карниз",
-    "en": "18×120 Cornice"
-   },
-   "subtitle": {
-    "uz": "Karniz",
-    "ru": "Карниз",
-    "en": "Cornice"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "180×1200",
-     "depth": "60",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "180×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-krn-003-18x120-karniz-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-krn-003-18x120-karniz-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-003-18x120-karniz-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-krn-003-18x120-karniz-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "krn-004-18",
-   "code": "KRN-004",
-   "slug": "krn-004-18x120-karniz",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "18×120 Karniz",
-    "ru": "18×120 Карниз",
-    "en": "18×120 Cornice"
-   },
-   "subtitle": {
-    "uz": "Karniz",
-    "ru": "Карниз",
-    "en": "Cornice"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "180×1200",
-     "depth": "65",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "180×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-krn-004-18x120-karniz-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-krn-004-18x120-karniz-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-004-18x120-karniz-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-krn-004-18x120-karniz-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "krn-004-35",
-   "code": "KRN-004",
-   "slug": "krn-004-35x120-karniz",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "35×120 Karniz",
-    "ru": "35×120 Карниз",
-    "en": "35×120 Cornice"
-   },
-   "subtitle": {
-    "uz": "Karniz",
-    "ru": "Карниз",
-    "en": "Cornice"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "350×1200",
-     "depth": "105",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "350×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-krn-004-35x120-karniz-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-krn-004-35x120-karniz-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-004-35x120-karniz-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-krn-004-35x120-karniz-mahsulot-3d.webp"
     }
    }
   },
@@ -8123,7 +7053,7 @@
     "scene": "/catalog/2027/fasad_dekor-krn-005-35x120-karniz-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-krn-005-35x120-karniz-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-005-35x120-karniz-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-krn-005-35x120-karniz-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-krn-005-35x120-karniz-mahsulot-3d.webp"
@@ -8193,7 +7123,7 @@
     "scene": "/catalog/2027/fasad_dekor-krn-006-50x120-karniz-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-krn-006-50x120-karniz-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-006-50x120-karniz-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-krn-006-50x120-karniz-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-krn-006-50x120-karniz-mahsulot-3d.webp"
@@ -8263,7 +7193,7 @@
     "scene": "/catalog/2027/fasad_dekor-krn-007-35x120-karniz-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-krn-007-35x120-karniz-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-007-35x120-karniz-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-krn-007-35x120-karniz-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-krn-007-35x120-karniz-mahsulot-3d.webp"
@@ -8333,80 +7263,10 @@
     "scene": "/catalog/2027/fasad_dekor-krn-008-30x120-karniz-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-krn-008-30x120-karniz-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-008-30x120-karniz-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-krn-008-30x120-karniz-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-krn-008-30x120-karniz-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "krn-009",
-   "code": "KRN-009",
-   "slug": "krn-009-25x120-karniz",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "25×120 Karniz",
-    "ru": "25×120 Карниз",
-    "en": "25×120 Cornice"
-   },
-   "subtitle": {
-    "uz": "Karniz",
-    "ru": "Карниз",
-    "en": "Cornice"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "250×1200",
-     "depth": "75",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "250×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-krn-009-25x120-karniz-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-krn-009-25x120-karniz-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-009-25x120-karniz-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-krn-009-25x120-karniz-mahsulot-3d.webp"
     }
    }
   },
@@ -8473,150 +7333,10 @@
     "scene": "/catalog/2027/fasad_dekor-krn-010-20x120-karniz-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-krn-010-20x120-karniz-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-010-20x120-karniz-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-krn-010-20x120-karniz-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-krn-010-20x120-karniz-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "krn-011",
-   "code": "KRN-011",
-   "slug": "krn-011-45x120-karniz",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "45×120 Karniz",
-    "ru": "45×120 Карниз",
-    "en": "45×120 Cornice"
-   },
-   "subtitle": {
-    "uz": "Karniz",
-    "ru": "Карниз",
-    "en": "Cornice"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "450×1200",
-     "depth": "115",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "450×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-krn-011-45x120-karniz-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-krn-011-45x120-karniz-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-011-45x120-karniz-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-krn-011-45x120-karniz-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "krn-012",
-   "code": "KRN-012",
-   "slug": "krn-012-18x120-karniz",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "18×120 Karniz",
-    "ru": "18×120 Карниз",
-    "en": "18×120 Cornice"
-   },
-   "subtitle": {
-    "uz": "Karniz",
-    "ru": "Карниз",
-    "en": "Cornice"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "180×1200",
-     "depth": "65",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "180×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-krn-012-18x120-karniz-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-krn-012-18x120-karniz-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-012-18x120-karniz-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-krn-012-18x120-karniz-mahsulot-3d.webp"
     }
    }
   },
@@ -8683,80 +7403,10 @@
     "scene": "/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "nl-002",
-   "code": "NL-002",
-   "slug": "nl-002-15x120-tyaga",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "15×120 Tyaga",
-    "ru": "15×120 Тяга",
-    "en": "15×120 Moulding"
-   },
-   "subtitle": {
-    "uz": "Tyaga",
-    "ru": "Тяга",
-    "en": "Moulding"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "150×1200",
-     "depth": "80",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "150×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-nl-002-15x120-tyaga-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-nl-002-15x120-tyaga-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-nl-002-15x120-tyaga-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-nl-002-15x120-tyaga-mahsulot-3d.webp"
     }
    }
   },
@@ -8823,7 +7473,7 @@
     "scene": "/catalog/2027/fasad_dekor-nl-003-15x120-tyaga-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-nl-003-15x120-tyaga-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-nl-003-15x120-tyaga-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-nl-003-15x120-tyaga-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-nl-003-15x120-tyaga-mahsulot-3d.webp"
@@ -8893,80 +7543,10 @@
     "scene": "/catalog/2027/fasad_dekor-pl-002-40x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-002-40x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-002-40x120-pilyastra-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-002-40x120-pilyastra-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-002-40x120-pilyastra-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "pl-003",
-   "code": "PL-003",
-   "slug": "pl-003-40x120-pilyastra",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "40×120 Pilyastra",
-    "ru": "40×120 Пилястра",
-    "en": "40×120 Pilaster"
-   },
-   "subtitle": {
-    "uz": "Pilyastra",
-    "ru": "Пилястра",
-    "en": "Pilaster"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "400×1200",
-     "depth": "40",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "400×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-pl-003-40x120-pilyastra-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-pl-003-40x120-pilyastra-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-003-40x120-pilyastra-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-pl-003-40x120-pilyastra-mahsulot-3d.webp"
     }
    }
   },
@@ -9033,80 +7613,10 @@
     "scene": "/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "pl-005",
-   "code": "PL-005",
-   "slug": "pl-005-30x120-pilyastra",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "30×120 Pilyastra",
-    "ru": "30×120 Пилястра",
-    "en": "30×120 Pilaster"
-   },
-   "subtitle": {
-    "uz": "Pilyastra",
-    "ru": "Пилястра",
-    "en": "Pilaster"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "300×1200",
-     "depth": "60",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "300×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-pl-005-30x120-pilyastra-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-pl-005-30x120-pilyastra-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-005-30x120-pilyastra-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-pl-005-30x120-pilyastra-mahsulot-3d.webp"
     }
    }
   },
@@ -9173,7 +7683,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-006-10x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-006-10x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-006-10x120-pilyastra-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-006-10x120-pilyastra-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-006-10x120-pilyastra-mahsulot-3d.webp"
@@ -9243,7 +7753,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-007-20x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-007-20x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-007-20x120-pilyastra-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-007-20x120-pilyastra-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-007-20x120-pilyastra-mahsulot-3d.webp"
@@ -9313,7 +7823,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-008-30x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-008-30x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-008-30x120-pilyastra-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-008-30x120-pilyastra-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-008-30x120-pilyastra-mahsulot-3d.webp"
@@ -9383,150 +7893,10 @@
     "scene": "/catalog/2027/fasad_dekor-pl-009-18x120-nalichnik-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-009-18x120-nalichnik-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-009-18x120-nalichnik-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-009-18x120-nalichnik-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-009-18x120-nalichnik-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "pl-010",
-   "code": "PL-010",
-   "slug": "pl-010-25x120-pilyastra",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "25×120 Pilyastra",
-    "ru": "25×120 Пилястра",
-    "en": "25×120 Pilaster"
-   },
-   "subtitle": {
-    "uz": "Pilyastra",
-    "ru": "Пилястра",
-    "en": "Pilaster"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "250×1200",
-     "depth": "60",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "250×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-pl-010-25x120-pilyastra-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-pl-010-25x120-pilyastra-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-010-25x120-pilyastra-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-pl-010-25x120-pilyastra-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "pl-011",
-   "code": "PL-011",
-   "slug": "pl-011-30x120-pilyastra",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "30×120 Pilyastra",
-    "ru": "30×120 Пилястра",
-    "en": "30×120 Pilaster"
-   },
-   "subtitle": {
-    "uz": "Pilyastra",
-    "ru": "Пилястра",
-    "en": "Pilaster"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "300×1200",
-     "depth": "60",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "300×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-pl-011-30x120-pilyastra-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-pl-011-30x120-pilyastra-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-011-30x120-pilyastra-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-pl-011-30x120-pilyastra-mahsulot-3d.webp"
     }
    }
   },
@@ -9593,80 +7963,10 @@
     "scene": "/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "pl-013",
-   "code": "PL-013",
-   "slug": "pl-013-50x120-pilyastra",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "50×120 Pilyastra",
-    "ru": "50×120 Пилястра",
-    "en": "50×120 Pilaster"
-   },
-   "subtitle": {
-    "uz": "Pilyastra",
-    "ru": "Пилястра",
-    "en": "Pilaster"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "500×1200",
-     "depth": "40",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "500×1200",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-pl-013-50x120-pilyastra-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-pl-013-50x120-pilyastra-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-013-50x120-pilyastra-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-pl-013-50x120-pilyastra-mahsulot-3d.webp"
     }
    }
   },
@@ -9733,7 +8033,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-014-40x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-014-40x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-014-40x120-pilyastra-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-014-40x120-pilyastra-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-014-40x120-pilyastra-mahsulot-3d.webp"
@@ -9803,7 +8103,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-015-50x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-015-50x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-015-50x120-pilyastra-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-015-50x120-pilyastra-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-015-50x120-pilyastra-mahsulot-3d.webp"
@@ -9873,7 +8173,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-016-30x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-016-30x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-016-30x120-pilyastra-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-016-30x120-pilyastra-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-016-30x120-pilyastra-mahsulot-3d.webp"
@@ -10188,76 +8488,6 @@
    }
   },
   {
-   "key": "sl-001",
-   "code": "SL-001",
-   "slug": "sl-001-75x50-sokol",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "75×50 Sokol",
-    "ru": "75×50 Цоколь",
-    "en": "75×50 Plinth"
-   },
-   "subtitle": {
-    "uz": "Sokol",
-    "ru": "Цоколь",
-    "en": "Plinth"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "750×500",
-     "depth": "40",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "750×500",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
    "key": "sl-002",
    "code": "SL-002",
    "slug": "sl-002-75x40-sokol",
@@ -10320,80 +8550,10 @@
     "scene": "/catalog/2027/fasad_dekor-sl-002-75x40-sokol-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-sl-002-75x40-sokol-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-sl-002-75x40-sokol-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-sl-002-75x40-sokol-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-sl-002-75x40-sokol-mahsulot-3d.webp"
-    }
-   }
-  },
-  {
-   "key": "sl-003",
-   "code": "SL-003",
-   "slug": "sl-003-60x40-sokol",
-   "section": "fasad_dekor",
-   "name": {
-    "uz": "60×40 Sokol",
-    "ru": "60×40 Цоколь",
-    "en": "60×40 Plinth"
-   },
-   "subtitle": {
-    "uz": "Sokol",
-    "ru": "Цоколь",
-    "en": "Plinth"
-   },
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "600×400",
-     "depth": "40",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "600×400",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [
-    {
-     "k": {
-      "uz": "Asos",
-      "ru": "Основа",
-      "en": "Core"
-     },
-     "v": {
-      "uz": "Penoplast",
-      "ru": "Пенопласт",
-      "en": "Polystyrene foam"
-     }
-    },
-    {
-     "k": {
-      "uz": "Qoplama",
-      "ru": "Покрытие",
-      "en": "Finish"
-     },
-     "v": {
-      "uz": "Travertin / Mramor",
-      "ru": "Травертин / Мрамор",
-      "en": "Travertine / Marble"
-     }
-    }
-   ],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-scene-3d.webp",
-    "sceneSm": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-scene-sm-3d.webp",
-    "molds": {
-     "A": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-qolip-3d.webp"
-    },
-    "tiles": {
-     "A": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-mahsulot-3d.webp"
     }
    }
   },
@@ -10460,7 +8620,7 @@
     "scene": "/catalog/2027/fasad_dekor-sl-004-80x60-sokol-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-sl-004-80x60-sokol-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-sl-004-80x60-sokol-qolip-3d.webp"
+     "A": "/catalog/2027/fasad_dekor-sl-004-80x60-sokol-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-sl-004-80x60-sokol-mahsulot-3d.webp"
@@ -10530,7 +8690,7 @@
     "scene": "/catalog/2027/termopanel-tp-001-30x60-kirpich-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-001-30x60-kirpich-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-001-30x60-kirpich-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-001-30x60-kirpich-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-001-30x60-kirpich-mahsulot-3d.webp"
@@ -10600,7 +8760,7 @@
     "scene": "/catalog/2027/termopanel-tp-002-30x60-gladkiy-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-002-30x60-gladkiy-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-002-30x60-gladkiy-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-002-30x60-gladkiy-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-002-30x60-gladkiy-mahsulot-3d.webp"
@@ -10670,7 +8830,7 @@
     "scene": "/catalog/2027/termopanel-tp-003-30x60-beeline-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-003-30x60-beeline-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-003-30x60-beeline-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-003-30x60-beeline-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-003-30x60-beeline-mahsulot-3d.webp"
@@ -10740,7 +8900,7 @@
     "scene": "/catalog/2027/termopanel-tp-004-30x60-kuba-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-004-30x60-kuba-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-004-30x60-kuba-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-004-30x60-kuba-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-004-30x60-kuba-mahsulot-3d.webp"
@@ -10810,7 +8970,7 @@
     "scene": "/catalog/2027/termopanel-tp-005-25x50-pryamaya-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-005-25x50-pryamaya-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-005-25x50-pryamaya-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-005-25x50-pryamaya-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-005-25x50-pryamaya-mahsulot-3d.webp"
@@ -10880,7 +9040,7 @@
     "scene": "/catalog/2027/termopanel-tp-006-25x50-kruglaya-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-006-25x50-kruglaya-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-006-25x50-kruglaya-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-006-25x50-kruglaya-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-006-25x50-kruglaya-mahsulot-3d.webp"
@@ -10950,7 +9110,7 @@
     "scene": "/catalog/2027/termopanel-tp-007-25x50-kirpich-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-007-25x50-kirpich-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-007-25x50-kirpich-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-007-25x50-kirpich-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-007-25x50-kirpich-mahsulot-3d.webp"
@@ -11044,7 +9204,7 @@
     "scene": "/catalog/2027/termopanel-tp-008-25x50-3d-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-008-25x50-3d-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-008-25x50-3d-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-008-25x50-3d-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-008-25x50-3d-mahsulot-3d.webp"
@@ -11138,7 +9298,7 @@
     "scene": "/catalog/2027/termopanel-tp-009-25x50-brilliant-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-009-25x50-brilliant-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-009-25x50-brilliant-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-009-25x50-brilliant-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-009-25x50-brilliant-mahsulot-3d.webp"
@@ -11208,7 +9368,7 @@
     "scene": "/catalog/2027/termopanel-tp-010-25x50-beeline-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-010-25x50-beeline-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-010-25x50-beeline-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-010-25x50-beeline-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-010-25x50-beeline-mahsulot-3d.webp"
@@ -11278,7 +9438,7 @@
     "scene": "/catalog/2027/termopanel-tp-011-20x40-pryamaya-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-011-20x40-pryamaya-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-011-20x40-pryamaya-qolip-3d.webp"
+     "A": "/catalog/2027/termopanel-tp-011-20x40-pryamaya-qolip.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-011-20x40-pryamaya-mahsulot-3d.webp"
