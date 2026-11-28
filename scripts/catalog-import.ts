@@ -21,7 +21,13 @@ if (!db) {
   process.exit(1);
 }
 const models = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/models-2027.json'), 'utf8')).models;
-const termo = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/termopanel-2027.json'), 'utf8')).items;
+// Katalogdan olingan (arxivlangan, 301 bilan ko'chirilgan) modellar qoralama sifatida qayta tug'ilmasin.
+const movedSlugs = new Set(
+  (JSON.parse(fs.readFileSync(path.join(ROOT, 'data/moved-2027.json'), 'utf8')).moved as { from: [string, string] }[]).map((m) => m.from[1]),
+);
+const termo = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/termopanel-2027.json'), 'utf8')).items.filter(
+  (t: { slug: string }) => !movedSlugs.has(t.slug),
+);
 const res = await importCatalog(db, models, termo);
 console.log(`Bo'limlar: +${res.sections}; mahsulotlar: +${res.added} (o'tkazib yuborildi: ${res.skipped}).`);
 process.exit(0);
