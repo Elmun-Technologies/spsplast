@@ -661,6 +661,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   `pogonali-gisht-paneli` (ZIP «G‘isht va bruschatka 4 model» 3D renderlari; `-plitka` = quyma). O'lchamlar yo'q (ZIP'dagi 100 mm taxminiy) — `patch` bilan.
   Niqob: yangi qoliplar `OVERRIDES` da isnet (floodfill soyani qoldirdi); panelda `solid: 24` — yaxlit soha ichi 255 (isnet yarim shaffof dog' qoldirgan).
   `tests/livePhotos2027.test.js` endi `images.tiles` ni ham ko'radi (`-plitka` birinchi marta ishlatildi).
+- **Kubik qolipi — Royal 2 (№101) va Windows (№107) (2026-11-29, egasi surati `media-src/ref/kubik-100x100-4yacheyka.png`)**:
+  jadvaldagi В 100×100×25 (4 katakli, naqshli; ikkalasida bitta qolip) rasmda va eskizda yo'q edi. `media-src/live/t69-qolip.jpg` / `t84-qolip.jpg`
+  = asl 2 qolip (×0.76 / ×0.80) + kubik o'ng pastda; PDF'da shu kompozitsiya qolip rasmi o'rniga, eskizga kubik kvadrati (o'lcham 100, «h 25»),
+  Windows В og'irligi «—» → 320 г (`fix8` 8-qadam; sayt: `catalog-add-2026-11-29-z-kubik.json` patch). Windows niqobi = «kompozitsiya alfa»
+  (isnet kubikni tashlab yuborardi, floodfill oq hoshiya qoldirardi) — manifestda sha bilan, `images:bg` qayta yasamaydi.
+  Royal 2 natija rasmida kubik hali yo'q (egasining terilgan rasmi kerak).
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan
