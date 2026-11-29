@@ -699,6 +699,18 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     (`fsd/focus.py` + `sc/NNN.jpg`) ishlatgan asl render, mahsulot markazda. Oq fasadli `30x60_*_render.png` larni QO'YMANG (egasi rad etdi).
     `pl-006/007/008` — asl render yo'q, katalog kesmasining o'zi (1420×2040).
   - Saytdagi fasad PDF endi rasterlanmagan: vektor matn + rasmlar 2000 px q82 (`compress_catalog.py --max 2000 --q 82`).
+- **Fasad 3D modellari aniq xaritadan (2026-11-29, `tests/fasad3d.test.js`)** — keep them:
+  - Model sahifasidagi "3D ko‘rinish" va QR sahifalar uchun 53 ta fasad / termopanel / fasad dekor mahsulotining
+    `public/3d/<id>/{qolip,mahsulot,terilgan}.glb` fayllari endi `scripts/3d/fasad/` (README.md) dan: egasining STL va
+    AutoCAD chizmalaridan olingan balandlik xaritasi (`hm/<p>.npz`) → `npm run 3d:fasad`. 2026-11-14 dagi tashqi paketda
+    bu modellar suratdan chamalangan edi (egasi: "3D lari eskicha"). Fayl nomi / o‘lcham / o‘qlar o‘zgarmagan.
+  - "Obyektda" tabi (sayt + QR sahifa): faqat bosma katalogdagi sahna `r_04.jpg`. Eski `r_03/r_05/r_10..12` (eski 3D
+    modeldan renderlar, ba'zisida naqsh boshqa) fayl sifatida qoladi (`build_3d_catalog_2027.py` ro‘yxatga oladi), lekin
+    ko‘rsatilmaydi — `node scripts/gen-3d-photos.mjs` (QR sahifa galereyasi va posterini ham shu tozalaydi).
+  - Tashqi 3D pipeline bu sahifalarni/modellarni qayta eksport qilsa: `npm run 3d:fasad && node scripts/gen-3d-photos.mjs`.
+  - Zabor, skameyka, dekor (`z*`, `s*`, `d*`) 3D modellari hali eski paketda (aniq xarita yo‘q).
+  - Ochiq: telefonda (tik ekran) model-viewer kadri modelni chetidan kesadi (`camera-orbit … 72%`) — eski holat, barcha
+    3D sahifalarga taalluqli; o‘zgartirilmagan.
 - **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
   37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan
   (`*-qolip.webp`, fonsiz, 1200 px; eski `-qolip-3d` yo'llari `catalog-keep-2026-11-29.txt` da). Faqat render bo'lgan yoki

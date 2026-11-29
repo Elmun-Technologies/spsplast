@@ -1,12 +1,19 @@
 # Keyingi Claude Code sessiyasi uchun topshiriq (copy-paste)
 
-> **Joriy holat (2026-11-23) — quyidagi promptdagi 2026-11-12 ma'lumotidan ustun turadi:**
+> **Joriy holat (2026-11-29) — quyidagi promptdagi 2026-11-12 ma'lumotidan ustun turadi:**
 > - Sayt jonli: https://spsplast.uz, Hetzner + Coolify (Vercel o'chirilgan). `main`ga merge → `checks` yashil →
 >   `deploy-coolify` workflow Coolify API'ni chaqiradi (avtomatik deploy, logda `Coolify javobi: HTTP 200`).
 > - GA4 `G-9EMS6FEXHF`, Yandex Metrica `114622159`, Yandex Webmaster tasdiqlangan; Search Console domen property, sitemap 711 URL.
 > - Admin: 2 ta admin akkaunt; parol unutilsa `npm run admin:reset -- --email E` (Coolify terminali).
 > - Ochiq: Coolify paneli HTTP'da (`COOLIFY_URL`) — DNS'da `coolify.spsplast.uz` tayyor bo'lgach HTTPS'ga ko'chirish;
 >   PR #81 (tayyor mahsulotlar) va #78 (Dockerfile/standalone, konflikt bor) egasi qarorini kutmoqda; `dekor` bo'limida 0 model.
+> - **2026-11-29**: fasad katalogi sayt bilan tenglashtirildi — sahnalar (53 ta, bosma katalogdagi bilan bir xil manba, 2600 px gacha),
+>   37 ta qolip haqiqiy suratdan, 27 ta qolip arxiv + 301, fasad PDF 72 bet (saytda vektor 43 MB). **3D ko'rinish**: 53 ta fasad /
+>   termopanel / dekor modeli egasining STL/AutoCAD manbasidan qayta yasaldi (`npm run 3d:fasad`, `scripts/3d/fasad/README.md`),
+>   "Obyektda" tabi — faqat katalog sahnasi. Tafsilot: `CLAUDE.md` → "Fasad 3D modellari aniq xaritadan", "Natija sahnalari tiniq".
+>   **Deploy**: GitHub Actions avto-deploy 2026-11-26 dan ishlamayapti (Actions billing — org egasi tekshirsin) → har merge'dan keyin
+>   Coolify'da qo'lda **Redeploy**. Ochiq: PL-006/007/008 uchun asl fasad renderi; termopanel 25×50 / 20×40 va 120×40 dekor sahnalari
+>   faqat 1800 px (3508 px re-eksport kerak); zabor/skameyka/dekor 3D modellari eski paketda; telefonda 3D kadr modelni kesadi.
 > - **2026-11-24**: bosma katalog novinkalari (№001–016) qayta nomlangan (Антара, Национал 1/4, Лабиринт, Дорожка, Паркет, Кадам,
 >   Бордюр Версаче + Бордюр Версаче сетка (№016, alohida model); Terratsso №1–3 = №017, h 50) — sayt (`patch`, slug o'zgarmagan) va veb PDF (130 bet) bir xil. Tafsilot: `CLAUDE.md` → "Novinkalar nomi/o'lchami".
 >   Ochiq: bordyur va №001/007/013–015 o'lchamlari; bosma (150–200 MB) asl PDF alohida yangilanishi kerak.
