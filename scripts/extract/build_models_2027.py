@@ -753,8 +753,9 @@ def apply_refresh(models, jobs):
 # ~1400 qurilma pikseli; 800 px fayl cho'zilib xiralashardi (tirik suratlar 1400, 3D renderlar 1000x1400).
 CUT_W = 1200
 # Sahna ("Natija") eng uzun tomoni (2026-11-29, egasi: sifat birinchi o'rinda). 1400 da kartochka/model sahifasida retina ekranda
-# cho'zilib xira ko'rinardi; manba kichikroq bo'lsa kattalashtirilmaydi (`-resize WxW>`).
-SCENE_W = 2000
+# cho'zilib xira ko'rinardi; manba kichikroq bo'lsa kattalashtirilmaydi (`-resize WxW>`). 2600: model sahifasidagi kvadrat sahna
+# yotiq rasmni balandlik bo'yicha to'ldiradi — 2x ekranda ~1400 px BALANDLIK kerak, ya'ni kenglik ~2000–2500.
+SCENE_W = 2600
 
 PATCHABLE = ("name", "subtitle", "note", "kg", "molds", "tiles", "sizeEstimated")
 

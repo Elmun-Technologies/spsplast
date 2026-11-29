@@ -14,7 +14,8 @@ const nextConfig = {
     // o'rniga, yangi bosma katalog sahnasi). 30 kunlik TTL'da yangi surat brauzerda va CDN'da bir
     // oygacha ko'rinmasdi. ETag bor — muddat o'tgach brauzer arzon 304 bilan tekshiradi.
     minimumCacheTTL: 60 * 60,
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048],
+    // 2560 (2026-11-29): model sahifasi sahnasi kvadrat oynada `cover` — 2x ekranda 2048 dan keng rasm kerak bo'ladi.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 2560],
     // 90 — model sahifasining asosiy rasmi (naqsh tiniq ko'rinsin); qolganlari 75.
     qualities: [75, 90],
   },

@@ -246,7 +246,9 @@ export function ModelClient({
                   src={hero.src}
                   alt={`${modelName(model, lang)} — ${hero.label}`}
                   fill
-                  sizes="(max-width: 1100px) 100vw, 760px"
+                  // Sahna kvadrat oynada `cover`: yotiq rasm balandlik bo'yicha to'ldiriladi, shuning uchun kerakli kenglik
+                  // oynadan ~1,4–1,8 baravar katta (2026-11-29: 760px da 2x ekranda 25% cho'zilib xira edi).
+                  sizes="(max-width: 1100px) 150vw, 1150px"
                   quality={90}
                   priority
                   fetchPriority="high"
