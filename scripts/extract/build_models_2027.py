@@ -525,7 +525,7 @@ def attach_renders(models, jobs, model3d):
             src = next((f"{base}/{r}.jpg" for r in ("r_04", "r_05")
                         if os.path.exists(os.path.join(ROOT, base, f"{r}.jpg"))), None)
             if src:
-                for suffix, w in (("scene", 1400), ("scene-sm", 720)):
+                for suffix, w in (("scene", SCENE_W), ("scene-sm", 720)):
                     jobs.append({"src": src, "dst": f"public/catalog/2027/{target}-{suffix}-3d.webp", "w": w, "kind": "render"})
                 m["images"]["scene"] = f"/catalog/2027/{target}-scene-3d.webp"
                 m["images"]["sceneSm"] = f"/catalog/2027/{target}-scene-sm-3d.webp"
@@ -600,7 +600,7 @@ def apply_live(models, jobs, live):
             jobs.append({"src": got["tile"], "dst": dst, "w": CUT_W, "kind": "live"})
             m["images"]["tiles"]["A"] = "/" + dst[len("public/"):]
         if "scene" in got:
-            for suffix, w in (("scene", 1400), ("scene-sm", 720)):
+            for suffix, w in (("scene", SCENE_W), ("scene-sm", 720)):
                 jobs.append({"src": got["scene"], "dst": f"public/catalog/2027/{target}-{suffix}.webp", "w": w, "kind": "live"})
             m["images"]["scene"] = f"/catalog/2027/{target}-scene.webp"
             m["images"]["sceneSm"] = f"/catalog/2027/{target}-scene-sm.webp"
@@ -666,7 +666,7 @@ def load_image_sources(models):
                 m["images"]["tiles"]["A"] = f"/catalog/2027/{m['section']}-{target}-tile-a.webp"
             env = None if sharp_only else media.get("USAGE")
             if env:
-                jobs.append({"src": f"public{env}", "dst": f"public/catalog/2027/{m['section']}-{target}-scene.webp", "w": 1400})
+                jobs.append({"src": f"public{env}", "dst": f"public/catalog/2027/{m['section']}-{target}-scene.webp", "w": SCENE_W})
                 jobs.append({"src": f"public{env}", "dst": f"public/catalog/2027/{m['section']}-{target}-scene-sm.webp", "w": 720})
                 m["images"]["scene"] = f"/catalog/2027/{m['section']}-{target}-scene.webp"
                 m["images"]["sceneSm"] = f"/catalog/2027/{m['section']}-{target}-scene-sm.webp"
@@ -752,6 +752,9 @@ def apply_refresh(models, jobs):
 # Fonsiz qolip/plitka kesmasi kengligi. 2026-11-24: 800 -> 1200 — model sahifasidagi sahna retina ekranda
 # ~1400 qurilma pikseli; 800 px fayl cho'zilib xiralashardi (tirik suratlar 1400, 3D renderlar 1000x1400).
 CUT_W = 1200
+# Sahna ("Natija") eng uzun tomoni (2026-11-29, egasi: sifat birinchi o'rinda). 1400 da kartochka/model sahifasida retina ekranda
+# cho'zilib xira ko'rinardi; manba kichikroq bo'lsa kattalashtirilmaydi (`-resize WxW>`).
+SCENE_W = 2000
 
 PATCHABLE = ("name", "subtitle", "note", "kg", "molds", "tiles", "sizeEstimated")
 

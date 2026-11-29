@@ -73,7 +73,7 @@ export function QuickViewModal({
                 <Image src={model.images.molds.A} alt={`${modelName(model, lang)} — ${ui.alt.mold}`} fill sizes="(max-width: 760px) 100vw, 340px" style={{ objectFit: 'contain' }} />
               </span>
             ) : model.images.scene ? (
-              <Image src={model.images.scene} alt={`${modelName(model, lang)} — ${ui.alt.scene}`} fill sizes="(max-width: 760px) 100vw, 340px" style={{ objectFit: 'cover' }} />
+              <Image src={model.images.scene} alt={`${modelName(model, lang)} — ${ui.alt.scene}`} fill sizes="(max-width: 760px) 100vw, 340px" quality={90} style={{ objectFit: 'cover' }} />
             ) : (
               <div className="ph" style={{ position: 'absolute', inset: 0 }}>{model.code || '—'}</div>
             )}

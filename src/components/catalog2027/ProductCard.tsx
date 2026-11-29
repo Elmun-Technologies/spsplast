@@ -10,7 +10,9 @@ import { Icon } from '@/components/site/icons';
 
 /** Asosiy rasm (qolip / mahsulot) va yon oyna (natija) o'lchamlari — retina'da ham tiniq chiqishi uchun. */
 const STAGE_SIZES = '(max-width: 760px) 50vw, (max-width: 1100px) 34vw, 320px';
-const PANE_SIZES = '(max-width: 760px) 50vw, (max-width: 1100px) 20vw, 200px';
+// "Natija" oynasi tor va baland (desktop), sahna esa yotiq: `cover` rasmni balandlik bo'yicha cho'zadi, shuning uchun
+// yuklanadigan kenglik oynaning o'zidan ~2 baravar katta (2026-11-29: 200px bo'lganda retina ekranda xira edi).
+const PANE_SIZES = '(max-width: 760px) 50vw, (max-width: 1100px) 55vw, 480px';
 
 export function productHref(lang: Locale, m: Model): string {
   return `/${lang}${modelPath(m)}`;
@@ -63,11 +65,13 @@ export function ProductCard({
   const inset = { loading: load === 'lazy' ? 'lazy' : 'eager' } as const;
   const mold = model.images.molds.A || null;
   const scene = (model.images.sceneSm || model.images.scene || null) as string | null;
+  // Natija oynasi uchun to'liq o'lchamli sahna (sceneSm 720 px — oynada cho'zilib xiralashardi).
+  const sceneFull = (model.images.scene || model.images.sceneSm || null) as string | null;
   // Studiya sahnasi (2026-11-24): chapda asosiy buyum — qolip yoki tayyor mahsulot (fonsiz, studiya fonida),
   // o'ngda (mobilda pastda) natija surati: terilgan ko'rinish / obyektdagi ko'rinish. Ikkalasi ham yirik va aniq.
   const stage = ready ? scene : mold;
   const stageCover = ready ? isPhotoImage(scene) : false;
-  const pane = ready ? (stage && !stageCover ? model.images.tiles.A || null : null) : mold ? scene : null;
+  const pane = ready ? (stage && !stageCover ? model.images.tiles.A || null : null) : mold ? sceneFull : null;
   const fallback = !stage ? (ready ? cutout : scene) : null;
 
   return (
@@ -94,7 +98,7 @@ export function ProductCard({
         )}
         {pane ? (
           <a href={href} tabIndex={-1} className="sps-card__pane">
-            <Image src={pane} alt={`${modelName(model, lang)} — ${ready ? t.cardOnSite : ui.alt.scene}`} fill sizes={PANE_SIZES} style={{ objectFit: 'cover' }} {...inset} />
+            <Image src={pane} alt={`${modelName(model, lang)} — ${ready ? t.cardOnSite : ui.alt.scene}`} fill sizes={PANE_SIZES} quality={90} style={{ objectFit: 'cover' }} {...inset} />
             <span className="sps-card__panechip" aria-hidden="true">
               {ready ? t.cardOnSite : t.cardResult}
             </span>

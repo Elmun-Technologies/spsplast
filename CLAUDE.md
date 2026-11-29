@@ -677,6 +677,13 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   Bosilgan nusxalarda №016 dan boshlab raqamlar ikkitaga farq qiladi.
 - **Tayyor mahsulot rasmi grafit fonda** (`.sps-card--ready`, `.hm-secs--ready`, `.rd-gal__*`, `.rc--ready`): mahsulotlar och
   (krem, oq beton) — och fonda ko'rinmay qolardi; rasm `contain` (kesilmaydi).
+- **"Natija" sahnalari tiniq (2026-11-29, egasi: sifat birinchi o'rinda)** — keep them:
+  - Kartochkadagi natija oynasi `sceneSm` (720 px) ni `sizes=200px` bilan olardi: tor-baland oynada yotiq sahna `cover` bilan
+    ~2–4× cho'zilib xira chiqardi. Endi to'liq `scene`, `PANE_SIZES` = 50vw / 55vw / 480px, `quality={90}` (`ProductCard.tsx`).
+  - Sahna eng uzun tomoni 1400 → **2000** (`SCENE_W`, `build_models_2027.py`; kichik manba kattalashtirilmaydi).
+  - 34 ta fasad/termopanel `public/3d/<id>/r_04.jpg` (1400 px, ustida "STONE PROFY SERVICE" suv belgisi — xiralik shundan) o'rniga
+    katalog agentining tiniqlashtirilgan 2300 px sahnasi (`krea_tiniq`, oq/qora hoshiya kesilgan). Fayl nomi o'zgarmagan → baza sync
+    kerak emas. `fsd-009`, `pl-006/007/008` tiniq versiyasi BOSHQA naqshni ko'rsatgani uchun almashtirilmadi.
 - **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
   37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan
   (`*-qolip.webp`, fonsiz, 1200 px; eski `-qolip-3d` yo'llari `catalog-keep-2026-11-29.txt` da). Faqat render bo'lgan yoki
