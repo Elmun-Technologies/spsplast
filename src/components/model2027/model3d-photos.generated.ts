@@ -50,96 +50,52 @@ export const MODEL3D_PHOTOS: Record<string, string[]> = {
     "r_12.jpg"
   ],
   "fsd-001": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-002": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-003": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-004": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-005": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-006": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-007": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-008": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-009": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "fsd-010": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-011": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-012": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "fsd-013": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "fsd-014": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-015": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "fsd-016": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "kpl-001": [
     "r_04.jpg"
@@ -187,14 +143,10 @@ export const MODEL3D_PHOTOS: Record<string, string[]> = {
     "r_04.jpg"
   ],
   "krn-005": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "krn-006": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "krn-007": [
     "r_04.jpg"
@@ -229,9 +181,7 @@ export const MODEL3D_PHOTOS: Record<string, string[]> = {
     "r_04.jpg"
   ],
   "pl-002": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "pl-003": [
     "r_03.jpg",
@@ -239,12 +189,7 @@ export const MODEL3D_PHOTOS: Record<string, string[]> = {
     "r_05.jpg"
   ],
   "pl-004": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "pl-005": [
     "r_03.jpg",
@@ -252,24 +197,16 @@ export const MODEL3D_PHOTOS: Record<string, string[]> = {
     "r_05.jpg"
   ],
   "pl-006": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "pl-007": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "pl-008": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "pl-009": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "pl-010": [
     "r_03.jpg",
@@ -282,9 +219,7 @@ export const MODEL3D_PHOTOS: Record<string, string[]> = {
     "r_05.jpg"
   ],
   "pl-012": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "pl-013": [
     "r_03.jpg",
@@ -295,14 +230,10 @@ export const MODEL3D_PHOTOS: Record<string, string[]> = {
     "r_04.jpg"
   ],
   "pl-015": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "pl-016": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "s01": [
     "r_04.jpg"
@@ -334,12 +265,7 @@ export const MODEL3D_PHOTOS: Record<string, string[]> = {
     "r_12.jpg"
   ],
   "sl-002": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "sl-003": [
     "r_04.jpg",
@@ -348,10 +274,7 @@ export const MODEL3D_PHOTOS: Record<string, string[]> = {
     "r_12.jpg"
   ],
   "sl-004": [
-    "r_04.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "t01": [
     "r_03.jpg",
@@ -927,76 +850,40 @@ export const MODEL3D_PHOTOS: Record<string, string[]> = {
     "r_08.jpg"
   ],
   "tp-001": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "tp-002": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "tp-003": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "tp-004": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "tp-005": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "tp-006": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "tp-007": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "tp-008": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "tp-009": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "tp-010": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "tp-011": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg"
+    "r_04.jpg"
   ],
   "tp-012": [
-    "r_03.jpg",
-    "r_04.jpg",
-    "r_05.jpg",
-    "r_10.jpg",
-    "r_11.jpg",
-    "r_12.jpg"
+    "r_04.jpg"
   ],
   "z01": [
     "r_04.jpg",

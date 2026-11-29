@@ -23,6 +23,7 @@
     "catalog3d:build": "python3 scripts/extract/build_3d_catalog_2027.py",
     "3d:dark": "node scripts/3d/dark-viewer.mjs",
     "3d:tering": "node scripts/3d/build-tering.mjs",
+    "3d:fasad": "python3 scripts/3d/fasad/gen3d_fasad.py scripts/3d/fasad/items.json scripts/3d/fasad/hm public/3d public/3d",
     "audit:a11y": "node scripts/audit-a11y.mjs",
     "audit:seo": "node scripts/audit-seo-dom.mjs",
     "audit": "node scripts/audit-seo-dom.mjs && node scripts/audit-a11y.mjs",
