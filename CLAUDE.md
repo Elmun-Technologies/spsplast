@@ -684,13 +684,14 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Model sahifasi sahnasi KVADRAT oynada `cover`: yotiq rasm balandlik bo'yicha to'ldiriladi → 2x ekranda ~1400 px balandlik kerak.
     Shuning uchun `sizes="(max-width: 1100px) 150vw, 1150px"` va `deviceSizes` ga 2560 qo'shilgan; `r_04` asl renderning TO'LIQ kadri
     (kesilmagan — balandlik yo'qolmasin). Termopanel va 120×40 dekor asl renderlari atigi 1800×1273: bundan tiniq bo'lmaydi,
-    kattaroq (3508 px) render kelsa `r_04.jpg` ni almashtiring. **30×60 termopanellar (TP-001…004)** — egasining 3000–4000 px li
-    oq fasadli renderi (`30x60_{Kirpich,Gladkiy,Beeline,Kuba}_render.png`; pastdagi "Chaos Corona" yozuvi kesilgan). Manba xaritasi: sessiya fayli `fqlive/sahna_asl_manba.json` (repoda emas).
+    kattaroq (3508 px) render kelsa `r_04.jpg` ni almashtiring. Manba xaritasi: sessiya fayli `fqlive/sahna_asl_manba.json` (repoda emas).
   - 48 ta fasad/termopanel/dekor `public/3d/<id>/r_04.jpg` 1400 px, suv belgili va AI bilan qayta ishlangan nusxa edi (dekor naqshlari
     buzilgan). Endi **egasining asl renderidan** (1800–3508 px, bosma PDF ham shundan) to'liq kadr, hech qanday AI
     ishlovisiz; 2600 px dan kattasi kichraytirilgan. Fayl nomi o'zgarmagan → baza sync kerak emas.
     **AI bilan "tiniqlashtirilgan" nusxalarni (krea va h.k.) ISHLATMANG** — egasi rad etdi: deraza/parda va g'isht choklari chaplanadi.
-    `fsd-009`, `pl-006/007/008`, `tp-012` uchun asl render topilmadi — eski holicha.
+    **Sahna = bosma katalogdagi sahna** (egasi, 2026-11-29: "katalogda qanaqa bo'lsa, shunaqa"): har mahsulotga katalog beti
+    (`fsd/focus.py` + `sc/NNN.jpg`) ishlatgan asl render, mahsulot markazda. Oq fasadli `30x60_*_render.png` larni QO'YMANG (egasi rad etdi).
+    `pl-006/007/008` — asl render yo'q, katalog kesmasining o'zi (1420×2040).
   - Saytdagi fasad PDF endi rasterlanmagan: vektor matn + rasmlar 2000 px q82 (`compress_catalog.py --max 2000 --q 82`).
 - **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
   37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan
