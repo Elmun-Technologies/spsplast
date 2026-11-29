@@ -90,3 +90,10 @@ test('2026-11-26 uchrashuv: Rim chiqarildi (301 → bo‘lim), Antara/Versache 2
   assert.match(read('src/components/catalog2027/ProductCard.tsx'), /section === 'trotuar' \? 'PP' : 'PP \/ ABS'/);
   assert.match(read('src/components/model2027/ModelClient.tsx'), /materialValuePaving/);
 });
+
+test('2026-11-29 kubik: Windows В qolipi 320 g (Royal 2 bilan bitta kubik qolipi)', () => {
+  const v = bySlug.get('81-vindovs').molds.find((x) => x.l === 'V');
+  assert.equal(v.size, '100×100×25');
+  assert.equal(v.g, 320);
+  assert.equal(bySlug.get('64-royal-2').molds.find((x) => x.l === 'V').g, 320);
+});

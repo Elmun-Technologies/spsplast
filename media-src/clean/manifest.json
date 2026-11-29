@@ -785,13 +785,13 @@
  },
  "trotuar-64-royal-2-mold-a": {
   "src": "media-src/live/t69-qolip.jpg",
+  "defringe": "soya→alfa",
   "status": "fallback",
   "method": "floodfill fuzz 14%",
-  "cover": 0.6969,
+  "cover": 0.5154,
   "edge": 0.0,
   "note": "",
-  "sha": "4d18959bf6792527",
-  "defringe": "soya→alfa"
+  "sha": "bab266358f350565"
  },
  "trotuar-65-farovon-mold-a": {
   "src": "media-src/live/t70-qolip.jpg",
@@ -953,12 +953,12 @@
  },
  "trotuar-81-vindovs-mold-a": {
   "src": "media-src/live/t84-qolip.jpg",
-  "status": "fallback",
-  "method": "floodfill fuzz 14%",
-  "cover": 0.5808,
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.4636,
   "edge": 0.0,
-  "note": "",
-  "sha": "f504c3d88138bed1"
+  "note": "2 qolip (asl surat, isnet niqobi ×0.80) + kubik qolipi (egasi surati, PNG alfa) — kompozitsiya niqobi; images:bg qayta yasamasin",
+  "sha": "049e7bd2cd59b0a5"
  },
  "trotuar-82-orxideya-mold-a": {
   "src": "media-src/live/t85-qolip.jpg",

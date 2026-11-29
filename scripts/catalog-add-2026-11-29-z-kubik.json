@@ -1,0 +1,12 @@
+{
+  "comment": "2026-11-29, egasi: Royal 2 va Windows to'plamidagi В 100×100×25 kubik qolipi (4 katakli, naqshli) — bitta qolip; qolip surati media-src/ref/kubik-100x100-4yacheyka.png. Qolip rasmlari (t69/t84-qolip.jpg) endi uchta qolip bilan. Windows В og'irligi Royal 2 dagidek 320 g.",
+  "patch": {
+    "81-vindovs": {
+      "molds": [
+        { "l": "A", "size": "160×300×30", "depth": "30", "g": 215 },
+        { "l": "B", "size": "190×260×30", "depth": "30", "g": 150 },
+        { "l": "V", "size": "100×100×25", "depth": "25", "g": 320 }
+      ]
+    }
+  }
+}

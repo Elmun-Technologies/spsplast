@@ -143,6 +143,40 @@ _fx = pdf.copy_foreign(_mo.pages[0].as_form_xobject()); _nm = _mp.add_resource(_
 _mp.Contents = pdf.make_stream(b'q\n' + _mp.Contents.read_bytes() + b'\nQ\nq\n/' + str(_nm)[1:].encode() + b' Do\nQ\n')
 print('material beti: olib tashlangan matn bloklari', _n)
 
+# 8) Kubik (2026-11-29, egasi surati): Royal 2 (idx 105) va Windows (idx 111) — jadvaldagi В 100×100×25 qolipi rasmda va eskizda yo'q edi.
+#    Qolip rasmi = asl 2 qolip (kichraytirilgan) + egasining kubik qolipi surati, eskizga kubik kvadrati, Windows В og'irligi 320 г (Royal 2 dagidek).
+GID['г'] = '04E7'
+for _idx, _n, _x in ((105, 't69', 140.0), (111, 't84', 110.0)):
+    _imgs = []
+    def _walk(res, d=0):
+        for k_, v_ in res.get('/XObject', {}).items():
+            if v_.get('/Subtype') == '/Image' and d >= 1 and int(v_.Width) > 400: _imgs.append(v_)   # sahna — sahifa darajasida, QR/logo — kichik
+            elif v_.get('/Subtype') == '/Form' and d < 3 and '/Resources' in v_: _walk(v_.Resources, d + 1)
+    _walk(pdf.pages[_idx].Resources); assert len(_imgs) == 1, (_idx, len(_imgs))
+    _path = f'/tmp/pdfw/kub_{_n}_{VAR}.jpg'; _hh, _ww = cv2.imread(_path).shape[:2]
+    assert abs(_ww / _hh - int(_imgs[0].Width) / int(_imgs[0].Height)) < 0.01, (_n, _ww, _hh)
+    setimg(_imgs[0], _path, _ww, _hh)
+    # eskiz: tashqi ingichka + ichki qalin chiziq (asl eskiz uslubi), ustida qizil o'lcham 100, ostida «h 25»
+    _s, _y, _o = 13.9, 330.6 - 13.9, 1.8
+    _svg = (f'<rect x="{_x-_o}" y="{_y-_o}" width="{_s+2*_o}" height="{_s+2*_o}" rx=".9" stroke="#17171a" stroke-width=".37" fill="none"/>'
+            f'<rect x="{_x}" y="{_y}" width="{_s}" height="{_s}" stroke="#17171a" stroke-width=".74" fill="none"/>'
+            f'<path d="M{_x} {_y-_o-3.2}H{_x+_s}M{_x} {_y-_o-4.7}V{_y-_o-1.7}M{_x+_s} {_y-_o-4.7}V{_y-_o-1.7}" stroke="#a33b3b" stroke-width=".3"/>')
+    _lab = lambda x, base, fs, wt, col, t: (f'<div style="position:absolute;left:{x}pt;top:{base - 0.86378 * fs:.2f}pt;font:{wt} {fs}pt/{fs}pt I;color:{col};white-space:nowrap">{t}</div>')
+    _h = (f'<svg style="position:absolute;left:0;top:0" width="595.28pt" height="419.53pt" viewBox="0 0 595.28 419.53">{_svg}</svg>'
+          + _lab(_x + _s / 2 - 4.1, _y - _o - 4.4, 4.86, 700, '#a33b3b', '100') + _lab(_x - _o, 338.73, 4.09, 600, 'rgb(93,90,86)', 'h 25'))
+    open('kub.html', 'w').write(f'<!doctype html><meta charset="utf-8"><style>{_faces}@page{{size:595.28pt 419.53pt;margin:0}}*{{margin:0;padding:0}}'
+                                f'body{{-webkit-print-color-adjust:exact;print-color-adjust:exact;position:relative;width:595.28pt;height:419.53pt;overflow:hidden}}</style><body>{_h}</body>')
+    subprocess.run(['node', '-e', """
+const {chromium}=require('/home/claude/spsplast/node_modules/playwright');(async()=>{const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium-1254/chrome-linux64/chrome'});const p=await b.newPage();
+await p.goto('file:///tmp/pdfw/kub.html',{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
+await p.pdf({path:'/tmp/pdfw/kub.pdf',printBackground:true,preferCSSPageSize:true});await b.close()})()"""], check=True)
+    _ko = pikepdf.open('kub.pdf'); _kp = pdf.pages[_idx]
+    _fx = pdf.copy_foreign(_ko.pages[0].as_form_xobject()); _nm = _kp.add_resource(_fx, Name.XObject, prefix='Kb')
+    _old = b''.join(x.read_bytes() for x in (_kp.Contents if isinstance(_kp.Contents, pikepdf.Array) else [_kp.Contents]))
+    _kp.Contents = pdf.make_stream(b'q\n' + _old + b'\nQ\nq\n/' + str(_nm)[1:].encode() + b' Do\nQ\n')
+edit(111, lambda fs, g: fs == '8.3900003' and g == ['05B6'], '320 г')
+print('kubik: Royal 2, Windows')
+
 # 6) Rim beti
 del pdf.pages[7]
 print('fix8: betlar', len(pdf.pages))
