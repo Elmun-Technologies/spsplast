@@ -1,0 +1,229 @@
+{
+ "comment": "2026-11-30: paving modellarining ruscha (va inglizcha) nomlari bosma katalog bo'yicha. `patch` — noto'g'ri transliteratsiya/eski nomlar (Керпич → Кирпич, Сафир → Сапфир, Марокко → Марокаш, Вегас → Вегас 1, Ромбик ески → старый …); `ruNames` — bo'sh qolganlar. Slug (URL) o'zgarmaydi.",
+ "ruNames": {
+  "59-kostochka": "Косточка",
+  "86-aleya-3": "Алея 3",
+  "polosa": "Полоса",
+  "kaliforniya-g": "Калифорния Г",
+  "shashka": "Шашка",
+  "bumerang": "Бумеранг",
+  "vegas-2-shershaviy": "Вегас 2 (шершавый)",
+  "ornament-18-36": "Орнамент 18×36",
+  "48-mozaika": "Мозаика",
+  "52-ona-bola-1": "Она-бола 1",
+  "76-ona-bola-2": "Она-бола 2",
+  "65-farovon": "Фаровон"
+ },
+ "patch": {
+  "67-safir": {
+   "name": {
+    "uz": "Safir",
+    "ru": "Сапфир",
+    "en": "Sapphire"
+   }
+  },
+  "72-marokesh": {
+   "name": {
+    "uz": "Marokesh",
+    "ru": "Марокаш",
+    "en": "Marokash"
+   }
+  },
+  "73-marokesh-2": {
+   "name": {
+    "uz": "Marokesh 2",
+    "ru": "Марокаш 2",
+    "en": "Marokash 2"
+   }
+  },
+  "62-vegas": {
+   "name": {
+    "uz": "Vegas 1",
+    "ru": "Вегас 1",
+    "en": "Vegas 1"
+   }
+  },
+  "87-magna-kubik-bilan": {
+   "name": {
+    "uz": "Magna kubik bilan",
+    "ru": "Магна с кубиком",
+    "en": "Magna with cube"
+   }
+  },
+  "22-uzor-50-25": {
+   "name": {
+    "uz": "Uzor 50×25",
+    "ru": "Узор 50×25",
+    "en": "Uzor 50×25"
+   }
+  },
+  "35-uzor-20-20": {
+   "name": {
+    "uz": "Uzor 20×20",
+    "ru": "Узор 20×20",
+    "en": "Uzor 20×20"
+   }
+  },
+  "45-gladkiy-18-36": {
+   "name": {
+    "uz": "Gladkiy 18×36",
+    "ru": "Гладкий 18×36",
+    "en": "Smooth 18×36"
+   }
+  },
+  "37-rombik-eski": {
+   "name": {
+    "uz": "Rombik eski",
+    "ru": "Ромбик старый",
+    "en": "Rombik old"
+   }
+  },
+  "38-rombik-yangi": {
+   "name": {
+    "uz": "Rombik yangi",
+    "ru": "Ромбик новый",
+    "en": "Rombik new"
+   }
+  },
+  "dubay-aylana-okrujnost": {
+   "name": {
+    "uz": "Dubay aylana (okrujnost)",
+    "ru": "Дубай окружность",
+    "en": "Dubay circle"
+   }
+  },
+  "19-eksklyuziv": {
+   "name": {
+    "uz": "Eksklyuziv",
+    "ru": "Эксклюзив",
+    "en": "Exclusive"
+   }
+  },
+  "29-eksklyuziv-30-30-4-sakkiz-qirra": {
+   "name": {
+    "uz": "Eksklyuziv 30×30 ×4 (sakkiz qirra)",
+    "ru": "Эксклюзив 30×30 ×4",
+    "en": "Exclusive 30×30 ×4"
+   }
+  },
+  "42-kerpich-10-20-5": {
+   "name": {
+    "uz": "Kerpich 10×20×5",
+    "ru": "Кирпич 10×20×5",
+    "en": "Brick 10×20×5"
+   }
+  },
+  "43-kerpich-10-20-7": {
+   "name": {
+    "uz": "Kerpich 10×20×7",
+    "ru": "Кирпич 10×20×7",
+    "en": "Brick 10×20×7"
+   }
+  },
+  "88-parket-yog-och-naqshli": {
+   "name": {
+    "uz": "Parket yog‘och naqshli",
+    "ru": "Паркет под дерево с узором",
+    "en": "Wood-pattern parquet"
+   }
+  },
+  "60-3d": {
+   "name": {
+    "uz": "3D",
+    "ru": "3D",
+    "en": "3D"
+   }
+  },
+  "61-4d": {
+   "name": {
+    "uz": "4D",
+    "ru": "4D",
+    "en": "4D"
+   }
+  },
+  "31-aleya-shershavoe": {
+   "name": {
+    "uz": "Aleya shershavoe",
+    "ru": "Алея шершавая",
+    "en": "Aleya textured"
+   }
+  },
+  "84-vetnam": {
+   "name": {
+    "uz": "Vetnam",
+    "ru": "Вьетнам",
+    "en": "Vietnam"
+   }
+  },
+  "74-nikolay-gladkiy": {
+   "name": {
+    "uz": "Nikolay gladkiy",
+    "ru": "Николай гладкий",
+    "en": "Nikolay smooth"
+   }
+  },
+  "75-nikolay-shershavoe": {
+   "name": {
+    "uz": "Nikolay shershavoe",
+    "ru": "Николай шершавый",
+    "en": "Nikolay textured"
+   }
+  },
+  "79-palma": {
+   "name": {
+    "uz": "Palma",
+    "ru": "Пальма",
+    "en": "Palma"
+   }
+  },
+  "63-royal-1": {
+   "name": {
+    "uz": "Royal 1",
+    "ru": "Рояль 1",
+    "en": "Royal 1"
+   }
+  },
+  "64-royal-2": {
+   "name": {
+    "uz": "Royal 2",
+    "ru": "Рояль 2",
+    "en": "Royal 2"
+   }
+  },
+  "30-aleya": {
+   "name": {
+    "uz": "Aleya",
+    "ru": "Алея 1",
+    "en": "Aleya 1"
+   }
+  },
+  "20-travertin-40-40": {
+   "name": {
+    "uz": "Travertin 40×40",
+    "ru": "Травертино 40×40",
+    "en": "Travertino 40×40"
+   }
+  },
+  "41-dubay-yaltiroq": {
+   "name": {
+    "uz": "Dubay yaltiroq",
+    "ru": "Дубай глянец",
+    "en": "Dubay glossy"
+   }
+  },
+  "39-dubay-toshli": {
+   "name": {
+    "uz": "Dubay toshli",
+    "ru": "Дубай каменный",
+    "en": "Dubay stone"
+   }
+  },
+  "40-dubay-shershaviy": {
+   "name": {
+    "uz": "Dubay shershaviy",
+    "ru": "Дубай шершавый",
+    "en": "Dubay textured"
+   }
+  }
+ }
+}
