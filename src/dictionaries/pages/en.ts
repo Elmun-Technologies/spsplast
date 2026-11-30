@@ -63,7 +63,7 @@ export const pagesEn: PagesDictionary = {
       sliderNext: 'Next',
       sliderGoTo: 'Slide',
       slides: [
-        { eyebrow: 'Collection 2027', title: 'New molds: Natsional, Terrazzo, Antara', text: 'New models from the printed catalog — mold, finished tile and laid view.', cta: 'See what’s new' },
+        { eyebrow: 'Collection 2027', title: 'New molds: Terrazzo, Natsional, Antara', text: 'New models from the printed catalog — mold, finished tile and laid view.', cta: 'See what’s new' },
         { eyebrow: 'Paving', title: 'Plastic molds for paving tiles', text: 'Patterned, smooth and textured models. We calculate the mold count for your daily output.', cta: 'Paving molds' },
         { eyebrow: 'Facade & thermal panels', title: 'Facade, thermal panel and decor molds', text: 'Cornices, pilasters, mouldings and facade decor — the whole facade from one factory.', cta: 'Facade molds' },
         { eyebrow: 'Ready products', title: 'No mold needed — we deliver finished products', text: 'Concrete benches, facade tiles, thermal panels and euro fences, ready from the factory.', cta: 'Ready products' },

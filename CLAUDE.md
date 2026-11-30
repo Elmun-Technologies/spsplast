@@ -556,7 +556,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   Fayl nomi o'zgarmagan → bazaga sync kerak emas. Ochiq: sayt yorlig'i bu rasmni "haqiqiy surat" deydi (bosma katalog renderlari bilan bir xil holat).
 - **Terratsso №1 / №2 / №3 (2026-11-24, novinka)**: `scripts/catalog-add-2026-11-24-terratsso.json` (`add`, deploy'da o'zi tushadi). Chuqurlik
   uchalasida **50 mm** (egasi; kartochkadagi 45 xato edi). Qolip suratlari mijoz kartochkalaridan kesilgan (~450 px, 2× kattalashtirilgan — xiraroq;
-  asl surat kelsa `media-src/live/terratsso-N-qolip.jpg` ni almashtiring). Terilgan surat faqat №2 da.
+  asl surat kelsa `media-src/live/terratsso-N-qolip.jpg` ni almashtiring). Terilgan surat faqat №2 da (egasining surati); №1 va №3 natijasi
+  (2026-11-30) — qolip suratidagi fakturadan relyef + `scripts/3d/sahna` render (`nv=terr1` / `terr3`, ranglar №2 suratidan; DB: `catalog-add-2026-11-30-terratsso-sahna.json`).
+  Egasining haqiqiy terilgan surati kelsa — shu `-sahna.jpg` larni almashtiring.
 - **Novinkalar nomi/o'lchami (2026-11-24, `tests/catalogPatch2027.test.js`)**: egasining ro'yxati — `scripts/catalog-add-2026-11-24-z-nomlar.json`
   ning **`patch`** kaliti: mavjud mahsulotning `name/subtitle/note/kg/molds/tiles/sizeEstimated` maydonlarini USTIDAN yozadi (bazada `catalog-sync.ts`,
   statik katalogda `apply_patches()` — ikkalasidagi `PATCHABLE` bir xil bo'lishi shart). `add` mavjud slug'ni o'tkazib yuboradi, shuning uchun
@@ -693,7 +695,7 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   Terratsso **№017** (20-bet), undan keyingi 105 model yana +1 (Монако №018 … Вегас 2 №122), bet raqamlari +2. Jami **130 bet**, 42.6 MB.
   Bosilgan nusxalarda №016 dan boshlab raqamlar ikkitaga farq qiladi.
 - **Bosh sahifa v2 (2026-11-30, egasi: santehnika-online uslubi)**: `src/app/[lang]/page.tsx` + `src/components/home/{HeroSlider,HomeShelf}.tsx`,
-  CSS `.hm2-*`. Tartib: aylanuvchi banner (4 slayd, `HERO_IMAGES` — haqiqiy terilgan rasmlar) + 2 promo (Kolleksiya 2027 → `#yangi`, PDF) →
+  CSS `.hm2-*`. Tartib: aylanuvchi banner (4 slayd, `HERO_IMAGES` — haqiqiy terilgan rasmlar) + 2 promo (Kolleksiya 2027 → `#yangi`, PDF); 1-slayd — Terratsso №1 sahnasi (Natsional 3 sahnasi bannerga kichik) →
   H1 + bo'lim plitkalari (`TILE_MODEL` — naqshli qolip kesmasi) → polkalar (yangi / afzalliklar / ommabop / ulgurji+eksport bannerlari / fasad /
   tayyor) → natijalar galereyasi (`GALLERY`, faqat 3D bo'lmagan sahnalar) → uch qadam + kalkulyator → sharhlar → kompaniya haqida.
   Matnlar `pages.home.v2` (3 tilda). Header bosh sahifada ham qidiruv + bo'lim tablari bilan (`forkView` faqat tayyor bo'limlar yo'q bo'lsa).

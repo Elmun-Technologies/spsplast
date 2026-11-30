@@ -63,7 +63,8 @@ const hasLiveScene = (m: Model) => !!m.images.scene && !isRenderImage(m.images.s
 
 /** Bosh sahifa banneri: haqiqiy terilgan rasmlar (egasi tasdiqlagan sahnalar), `pos` — kadrning ko'rinadigan qismi. */
 const HERO_IMAGES = [
-  { img: '/catalog/2027/trotuar-natsional-3-scene.webp', pos: '50% 55%' },
+  // Kolleksiya 2027 — Terratsso №1 (1700×2400 sahna). Natsional 3 sahnasi kichik (1200×896), bannerda xira edi (egasi, 2026-11-30).
+  { img: '/catalog/2027/trotuar-terratsso-1-scene.webp', pos: '50% 100%' },
   { img: '/catalog/2027/trotuar-meandr-30-30-scene.webp', pos: '50% 62%' },
   { img: '/catalog/2027/termopanel-tp-009-25x50-brilliant-scene-3d.webp', pos: '50% 45%' },
   { img: '/catalog/2027/tayyor-skameyka-royal-tayyor-foto.webp', pos: '50% 50%' },
@@ -177,7 +178,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
           <HeroSlider slides={slides} labels={{ prev: v.sliderPrev, next: v.sliderNext, goTo: v.sliderGoTo }} />
           <div className="hm2-promos">
             <a className="hm2-promo" href="#yangi">
-              <Image src="/catalog/2027/trotuar-terratsso-2-scene-sm.webp" alt="" fill sizes="(max-width: 760px) 50vw, 420px" className="cover" />
+              <Image src="/catalog/2027/trotuar-girih-scene.webp" alt="" fill sizes="(max-width: 760px) 50vw, 440px" quality={90} className="cover" />
               <span className="hm2-promo__body">
                 <span className="hm2-promo__label">{v.promoNewLabel}</span>
                 <b>{v.promoNewTitle}</b>
@@ -185,7 +186,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
               </span>
             </a>
             <a className="hm2-promo hm2-promo--ink" href={flipHref(lang)}>
-              <Image src="/catalog/2027/trotuar-girih-scene-sm.webp" alt="" fill sizes="(max-width: 760px) 50vw, 420px" className="cover" />
+              <Image src="/catalog/2027/trotuar-versache-setka-bordyur-scene.webp" alt="" fill sizes="(max-width: 760px) 50vw, 440px" quality={90} className="cover" />
               <span className="hm2-promo__body">
                 <span className="hm2-promo__label">
                   <Icon.download width={14} height={14} strokeWidth={2} aria-hidden="true" /> {v.promoPdfLabel}

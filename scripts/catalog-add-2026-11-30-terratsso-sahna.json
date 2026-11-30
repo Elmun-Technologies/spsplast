@@ -1,0 +1,18 @@
+{
+  "comment": "2026-11-30, egasi: Terratsso №1 va №3 da natija (terilgan) rasmi yo'q edi. Qolip suratidagi faktura (tarang chiziqlar + silliq ramka) dan relyef olinib, scripts/3d/sahna (nv=terr1 / terr3) bilan render qilingan; ranglar Terratsso №2 ning haqiqiy suratidan. Manba: media-src/live/terratsso-{1,3}-sahna.jpg.",
+  "add": [],
+  "refresh": {
+    "terratsso-1": {
+      "scene": "/catalog/2027/trotuar-terratsso-1-scene.webp",
+      "sceneSm": "/catalog/2027/trotuar-terratsso-1-scene-sm.webp",
+      "molds": { "A": "/catalog/2027/trotuar-terratsso-1-mold-a.webp" },
+      "tiles": {}
+    },
+    "terratsso-3": {
+      "scene": "/catalog/2027/trotuar-terratsso-3-scene.webp",
+      "sceneSm": "/catalog/2027/trotuar-terratsso-3-scene-sm.webp",
+      "molds": { "A": "/catalog/2027/trotuar-terratsso-3-mold-a.webp" },
+      "tiles": {}
+    }
+  }
+}
