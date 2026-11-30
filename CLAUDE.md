@@ -672,6 +672,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   natija = **egasining haqiqiy terilgan surati** (`media-src/ref/natsional-1/terilgan.png`; bir rangli kulrang, terilishi Natsional 2 dagidek) —
   3D renderni almashtirmang. Qolip jarayoni: `scripts/3d/sahna/natsional1-2026-11-30/README.md`; PDF: `scripts/pdf/fix9-2026-11-30.py` (out7 → out9: 6-bet qolip+sahna, 3-bet «Коллекция 2027»
   katakchasi). Niqob `kompozitsiya alfa` (sha bilan — `images:bg` qayta yasamaydi). Fayl nomlari o'zgarmagan → baza sync kerak emas.
+- **Национал 3 (2026-11-30, egasi)**: `natsional-3` — 3 qolip to'plami (sakkiz burchakli naqshli kvadrat + xoch + 2 katakli arqonli qora plitka),
+  `scripts/catalog-add-2026-11-30-natsional-3.json` (`after: girih`). Qolip rasmi egasining 3 suratidan: perspektiva to'g'rilangan, akslar va qo'l
+  olingan, kvadrat tubi takrorlanuvchi naqshdan qayta yig'ilgan, **katalog grafit toni** (mat, ~75 kulrang; yaltiroq qora EMAS — egasi rad etdi),
+  niqob «kompozitsiya alfa». Natija = egasi bergan sahna (oq plitkalarda naqsh bor). O'lchamlari hali noma'lum («уточняется»).
+  PDF: `scripts/pdf/fix10-2026-11-30.py` (out9 → out10) — Сланец beti nusxasidan №005 bet, keyingi barcha model/bet raqamlari +1 (Вегас 2 = №121,
+  129 bet; raqam glifi shriftda bo'lmasa — Терраццо — qatlam bilan), «Коллекция 2027» 17 katakcha (qizil katak 1 ustun). Bosilgan nusxalarda №005 dan boshlab raqamlar farq qiladi.
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan
