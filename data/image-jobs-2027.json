@@ -334,6 +334,18 @@
   "kind": "live"
  },
  {
+  "src": "media-src/live/terratsso-1-sahna.jpg",
+  "dst": "public/catalog/2027/trotuar-terratsso-1-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/terratsso-1-sahna.jpg",
+  "dst": "public/catalog/2027/trotuar-terratsso-1-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
   "src": "media-src/live/terratsso-2-qolip.jpg",
   "dst": "public/catalog/2027/trotuar-terratsso-2-mold-a.webp",
   "w": 1200,
@@ -355,6 +367,18 @@
   "src": "media-src/live/terratsso-3-qolip.jpg",
   "dst": "public/catalog/2027/trotuar-terratsso-3-mold-a.webp",
   "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/terratsso-3-sahna.jpg",
+  "dst": "public/catalog/2027/trotuar-terratsso-3-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/terratsso-3-sahna.jpg",
+  "dst": "public/catalog/2027/trotuar-terratsso-3-scene-sm.webp",
+  "w": 720,
   "kind": "live"
  },
  {

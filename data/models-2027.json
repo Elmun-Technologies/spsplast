@@ -797,8 +797,8 @@
    "specs": [],
    "sizeEstimated": false,
    "images": {
-    "scene": null,
-    "sceneSm": null,
+    "scene": "/catalog/2027/trotuar-terratsso-1-scene.webp",
+    "sceneSm": "/catalog/2027/trotuar-terratsso-1-scene-sm.webp",
     "molds": {
      "A": "/catalog/2027/trotuar-terratsso-1-mold-a.webp"
     },
@@ -885,8 +885,8 @@
    "specs": [],
    "sizeEstimated": false,
    "images": {
-    "scene": null,
-    "sceneSm": null,
+    "scene": "/catalog/2027/trotuar-terratsso-3-scene.webp",
+    "sceneSm": "/catalog/2027/trotuar-terratsso-3-scene-sm.webp",
     "molds": {
      "A": "/catalog/2027/trotuar-terratsso-3-mold-a.webp"
     },

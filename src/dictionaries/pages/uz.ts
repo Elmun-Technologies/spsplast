@@ -65,7 +65,7 @@ export const pagesUz = {
       sliderNext: 'Keyingi',
       sliderGoTo: 'Slayd',
       slides: [
-        { eyebrow: 'Kolleksiya 2027', title: 'Yangi qoliplar: Natsional, Terratsso, Antara', text: 'Bosma katalogdagi yangi modellar — qolip, tayyor plitka va terilgan ko‘rinishi bilan.', cta: 'Yangiliklarni ko‘rish' },
+        { eyebrow: 'Kolleksiya 2027', title: 'Yangi qoliplar: Terratsso, Natsional, Antara', text: 'Bosma katalogdagi yangi modellar — qolip, tayyor plitka va terilgan ko‘rinishi bilan.', cta: 'Yangiliklarni ko‘rish' },
         { eyebrow: 'Trotuar plitkasi', title: 'Trotuar plitkasi uchun plastik qoliplar', text: 'Naqshli, silliq va relyefli modellar. Kunlik hajmingizga qolip sonini hisoblab beramiz.', cta: 'Trotuar qoliplari' },
         { eyebrow: 'Fasad va termopanel', title: 'Fasad, termopanel va dekor qoliplari', text: 'Karniz, pilyastr, tyaga va fasad dekori — uyning butun fasadi uchun bitta zavoddan.', cta: 'Fasad qoliplari' },
         { eyebrow: 'Tayyor mahsulotlar', title: 'Qolip shart emas — tayyorini yetkazamiz', text: 'Beton skameykalar, fasad plitkasi, termopanel va yevrozaborlar zavoddan tayyor holda.', cta: 'Tayyor mahsulotlar' },
