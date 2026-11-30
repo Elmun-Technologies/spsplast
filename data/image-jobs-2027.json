@@ -1714,6 +1714,18 @@
   "kind": "live"
  },
  {
+  "src": "media-src/live/gidroponika-eko-gazon-sahna.jpg",
+  "dst": "public/catalog/2027/trotuar-gidroponika-eko-gazon-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/gidroponika-eko-gazon-sahna.jpg",
+  "dst": "public/catalog/2027/trotuar-gidroponika-eko-gazon-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
   "src": "media-src/live/gidroponika-patnisi-qolip.jpg",
   "dst": "public/catalog/2027/trotuar-gidroponika-patnisi-mold-a.webp",
   "w": 1200,

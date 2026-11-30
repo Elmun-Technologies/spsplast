@@ -667,6 +667,11 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   Windows В og'irligi «—» → 320 г (`fix8` 8-qadam; sayt: `catalog-add-2026-11-29-z-kubik.json` patch). Windows niqobi = «kompozitsiya alfa»
   (isnet kubikni tashlab yuborardi, floodfill oq hoshiya qoldirardi) — manifestda sha bilan, `images:bg` qayta yasamaydi.
   Royal 2 natija rasmida kubik hali yo'q (egasining terilgan rasmi kerak).
+- **Natsional 1 (`kristall`) — haqiqiy qolip (2026-11-30, egasi: "qolipi ham, natijasi ham boshqa")**: eski rasm bosma katalog renderi edi
+  (naqsh boshqa). Endi qolip = egasining 3 ta surati (`media-src/ref/natsional-1/`, perspektiva to'g'rilangan kompozitsiya; B eskizdagidek tik),
+  natija = **egasining haqiqiy terilgan surati** (`media-src/ref/natsional-1/terilgan.png`; bir rangli kulrang, terilishi Natsional 2 dagidek) —
+  3D renderni almashtirmang. Qolip jarayoni: `scripts/3d/sahna/natsional1-2026-11-30/README.md`; PDF: `scripts/pdf/fix9-2026-11-30.py` (out7 → out9: 6-bet qolip+sahna, 3-bet «Коллекция 2027»
+  katakchasi). Niqob `kompozitsiya alfa` (sha bilan — `images:bg` qayta yasamaydi). Fayl nomlari o'zgarmagan → baza sync kerak emas.
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan

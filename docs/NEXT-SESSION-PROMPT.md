@@ -17,6 +17,7 @@
 > - **2026-11-24**: bosma katalog novinkalari (№001–016) qayta nomlangan (Антара, Национал 1/4, Лабиринт, Дорожка, Паркет, Кадам,
 >   Бордюр Версаче + Бордюр Версаче сетка (№016, alohida model); Terratsso №1–3 = №017, h 50) — sayt (`patch`, slug o'zgarmagan) va veb PDF (130 bet) bir xil. Tafsilot: `CLAUDE.md` → "Novinkalar nomi/o'lchami".
 >   Ochiq: bordyur va №001/007/013–015 o'lchamlari; bosma (150–200 MB) asl PDF alohida yangilanishi kerak.
+> - **2026-11-30**: Natsional 1 — qolip rasmi egasining haqiqiy suratlaridan, natija = egasining haqiqiy terilgan surati, sayt + veb/MAX PDF (6-bet, «Коллекция 2027» katakchasi). Navbatda: Azaliya 1/2 qolip cho'zilishi, Aziya 3 yulduzi, Eksklyuziv qolipi, 4D/Marokash/Shashka ranglari.
 > - **2026-11-29**: kubik qolipi Royal 2 / Windows qolip rasmlari, eskizi va PDF'iga qo'shildi (Windows В 320 g). Royal 2 natijasida kubik — egasidan terilgan rasm kutilmoqda.
 > - **2026-11-27**: 7 ta yangi qolip — Gidroponika patnisi (trotuar), Silliq/Naqshli ustun qopqog‘i (zabor), 4 ta g‘isht (fasad); o'lchamlari egasidan kutilmoqda.
 > - **2026-11-26 (tun) — mijoz bilan katalog uchrashuvi**: trotuar qoliplari faqat PP (sayt + PDF), Rim olib tashlandi (301 → bo'lim; PDF 128 bet,

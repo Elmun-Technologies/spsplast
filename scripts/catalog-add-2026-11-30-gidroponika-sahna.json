@@ -1,0 +1,13 @@
+{
+  "comment": "2026-11-30, egasi: Гидропоника (эко-газон) uchun haqiqiy terilgan surat (oq panjara plitkalar maysada) — 3D render o'rniga. Rasm media-src/live/gidroponika-eko-gazon-sahna.jpg dan.",
+  "applyStatic": true,
+  "add": [],
+  "refresh": {
+    "gidroponika-eko-gazon": {
+      "scene": "/catalog/2027/trotuar-gidroponika-eko-gazon-scene.webp",
+      "sceneSm": "/catalog/2027/trotuar-gidroponika-eko-gazon-scene-sm.webp",
+      "molds": { "A": "/catalog/2027/trotuar-gidroponika-eko-gazon-mold-a.webp" },
+      "tiles": {}
+    }
+  }
+}
