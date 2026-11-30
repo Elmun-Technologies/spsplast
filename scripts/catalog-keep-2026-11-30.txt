@@ -1,0 +1,3 @@
+# Eski Gidroponika (eko-gazon) 3D sahnasi: prod baza catalog-add-2026-11-30-gidroponika-sahna.json sync qilinguncha kerak.
+/catalog/2027/trotuar-gidroponika-eko-gazon-scene-3d.webp
+/catalog/2027/trotuar-gidroponika-eko-gazon-scene-sm-3d.webp
