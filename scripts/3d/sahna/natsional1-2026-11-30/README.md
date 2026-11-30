@@ -1,5 +1,7 @@
 # Natsional 1 (`kristall`): haqiqiy qolip suratidan qolip rasmi va "natija" (2026-11-30)
 
+> **Yangilanish (o'sha kuni):** natija uchun egasi haqiqiy terilgan surat berdi (`media-src/ref/natsional-1/terilgan.png`). Endi sayt va PDF shu suratni ko'rsatadi. Quyidagi 2–3-bosqichlar (relyef va render) faqat tarix uchun qoldirilgan.
+
 Manba: egasining 4 ta surati (`media-src/ref/natsional-1/`). Bir martalik jarayon. Ishchi papka `/tmp/n1` repoda yo'q.
 
 1. **Qolip rasmi.**

@@ -1,5 +1,5 @@
 # fix9.py — out7_<VAR>.pdf -> out9_<VAR>.pdf. 2026-11-30: Natsional 1 (6-bet) — qolip = egasining 3 ta haqiqiy surati
-# (perspektiva to'g'rilangan kompozitsiya), natija = shu suratlardan olingan naqsh bilan 3D render (terilishi Natsional 2 dagidek).
+# (perspektiva to'g'rilangan kompozitsiya), natija = egasining haqiqiy terilgan surati (0.708 ga o'ngdan kesilgan; MAX 1700x2400 Lanczos).
 import pikepdf, sys, cv2
 from pikepdf import Name
 VAR = sys.argv[1]
@@ -22,7 +22,7 @@ assert 'НАЦИОНАЛ 1' in str(pg) or True
 im = imgs(pg); assert len(im) == 2, len(im)
 for d, o in im:
     setimg(o, f'/tmp/n1/nat1_{"mold" if d >= 1 else "scene"}_{VAR}.jpg')
-# «Коллекция 2027» (3-bet): 3-katakcha = Национал 1 (p9/assets.py dagi kesim: sahnaning 6–94% x 16–86%)
+# «Коллекция 2027» (3-bet): 3-katakcha = Национал 1 (haqiqiy suratning plitkali pastki-o'ng qismi: 510,1067–1700,2400 @1700x2400)
 th = pdf.pages[2].Resources.XObject['/X26']; assert int(th.Width) in (300, 520), int(th.Width)
 setimg(th, f'/tmp/n1/nv03_{VAR}.jpg')
 pdf.save(f'/tmp/pdfw/out9_{VAR}.pdf', linearize=True, object_stream_mode=pikepdf.ObjectStreamMode.generate)
