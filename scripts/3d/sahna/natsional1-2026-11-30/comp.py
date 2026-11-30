@@ -1,3 +1,5 @@
+import sys
+GAMMA=float(sys.argv[1]);TGT=float(sys.argv[2]);TINT=-float(sys.argv[3])
 import cv2, numpy as np
 P=40
 spec={'a1_3263':(1440,1440,0.050),'b2_3262':(1220,1720,0.052),'c4_3261':(1400,1400,0.052)}
@@ -11,8 +13,13 @@ def neutral(img,a):
     # rangsiz (qora PP), quyosh soyasini yumshatish: CLAHE + soyalarni ko'tarish
     L=cv2.cvtColor(img,cv2.COLOR_BGR2GRAY)
     L=cv2.createCLAHE(clipLimit=1.2,tileGridSize=(8,8)).apply(L).astype(np.float32)/255
-    L=np.power(L,1.0)
-    return np.dstack([L*255]*3)
+    # qora PP: soyalar chuqurroq, yaltiroq qirralar saqlanadi (S-egri), ozgina sovuq tus
+    L=np.clip(L,0,1)
+    S=L*L*(3-2*L)              # smoothstep
+    L=0.55*L+0.45*S
+    L=np.power(L,GAMMA)
+    out=np.dstack([L*255*(1-TINT),L*255,L*255*(1+TINT*0.6)])  # BGR: biroz ko'kish (sovuq) qora
+    return out
 parts={}
 for f,(w,h,rf) in spec.items():
     im=cv2.imread(f+'_w.png'); a=rrect(w,h,rf*min(w,h))
@@ -24,7 +31,7 @@ for f,(w,h,rf) in spec.items():
     a=np.where(band,a*keep,a); a=cv2.GaussianBlur(a,(0,0),0.8)
     parts[f]=(neutral(im,a),a)
 # brightness match: scale each so median of mold = common
-med={f:np.median(p[0][p[1]>0.99].mean(1)) for f,p in parts.items()}; tgt=72.0
+med={f:np.median(p[0][p[1]>0.99].mean(1)) for f,p in parts.items()}; tgt=TGT
 tgt_override=72
 for f in parts: parts[f]=(np.clip(parts[f][0]*tgt/med[f],0,255),parts[f][1]); print(f,round(med[f],1))
 np.save('tgt.npy',tgt)
@@ -57,10 +64,10 @@ W,H=2864,2550
 u=min((W*0.94)/((405+307)*1.787+40),(H*0.94)/((393+307)*1.787+40))
 # account pads roughly: iterate
 c,a=compose(W,H,u*0.98)
-cv2.imwrite('nat1_mold_max.jpg',np.clip(c,0,255).astype(np.uint8),[cv2.IMWRITE_JPEG_QUALITY,95])
+cv2.imwrite('nat1_mold_max'+sys.argv[4]+'.jpg',np.clip(c,0,255).astype(np.uint8),[cv2.IMWRITE_JPEG_QUALITY,95])
 c2,a2=compose(1100,979,u*0.98*1100/2864)
-cv2.imwrite('nat1_mold_web.jpg',np.clip(c2,0,255).astype(np.uint8),[cv2.IMWRITE_JPEG_QUALITY,90])
+cv2.imwrite('nat1_mold_web'+sys.argv[4]+'.jpg',np.clip(c2,0,255).astype(np.uint8),[cv2.IMWRITE_JPEG_QUALITY,90])
 # site live photo: same layout on white, 2400 wide-ish (alpha saved for mask)
 c3,a3=compose(2400,2137,u*0.98*2400/2864)
-cv2.imwrite('kristall-qolip.jpg',np.clip(c3,0,255).astype(np.uint8),[cv2.IMWRITE_JPEG_QUALITY,93])
-cv2.imwrite('kristall-qolip-alpha.png',(a3*255).astype(np.uint8))
+cv2.imwrite('kristall-qolip'+sys.argv[4]+'.jpg',np.clip(c3,0,255).astype(np.uint8),[cv2.IMWRITE_JPEG_QUALITY,93])
+cv2.imwrite('kristall-qolip-alpha'+sys.argv[4]+'.png',(a3*255).astype(np.uint8))
