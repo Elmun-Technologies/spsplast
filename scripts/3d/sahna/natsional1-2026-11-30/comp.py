@@ -8,9 +8,11 @@ def rrect(w,h,r,ss=4):
     for cx,cy in ((x0+R,y0+R),(x1-R,y0+R),(x1-R,y1-R),(x0+R,y1-R)): cv2.circle(m,(cx,cy),R,255,-1)
     return cv2.resize(m,(w+2*P,h+2*P),interpolation=cv2.INTER_AREA).astype(np.float32)/255
 def neutral(img,a):
-    f=img.astype(np.float32); sel=a>0.99
-    mean=f[sel].mean(0); g=mean.mean(); f=f*(g/mean)       # gray-world on mold only
-    return f
+    # rangsiz (qora PP), quyosh soyasini yumshatish: CLAHE + soyalarni ko'tarish
+    L=cv2.cvtColor(img,cv2.COLOR_BGR2GRAY)
+    L=cv2.createCLAHE(clipLimit=1.2,tileGridSize=(8,8)).apply(L).astype(np.float32)/255
+    L=np.power(L,1.0)
+    return np.dstack([L*255]*3)
 parts={}
 for f,(w,h,rf) in spec.items():
     im=cv2.imread(f+'_w.png'); a=rrect(w,h,rf*min(w,h))
@@ -22,7 +24,8 @@ for f,(w,h,rf) in spec.items():
     a=np.where(band,a*keep,a); a=cv2.GaussianBlur(a,(0,0),0.8)
     parts[f]=(neutral(im,a),a)
 # brightness match: scale each so median of mold = common
-med={f:np.median(p[0][p[1]>0.99].mean(1)) for f,p in parts.items()}; tgt=np.mean(list(med.values()))
+med={f:np.median(p[0][p[1]>0.99].mean(1)) for f,p in parts.items()}; tgt=72.0
+tgt_override=72
 for f in parts: parts[f]=(np.clip(parts[f][0]*tgt/med[f],0,255),parts[f][1]); print(f,round(med[f],1))
 np.save('tgt.npy',tgt)
 def scaled(f,side_px):
@@ -30,7 +33,7 @@ def scaled(f,side_px):
     nw,nh=int(round(img.shape[1]*s)),int(round(img.shape[0]*s))
     return cv2.resize(img,(nw,nh),interpolation=cv2.INTER_AREA),cv2.resize(a,(nw,nh),interpolation=cv2.INTER_AREA)
 def compose(W,H,u,bg=255,shadow=True,alpha_out=False):
-    A=scaled('a1_3263',724*u); B=scaled('b2_3262',715*u); C=scaled('c4_3261',683*u)
+    A=scaled('a1_3263',405*u*1.787); B=scaled('b2_3262',393*u*1.787); C=scaled('c4_3261',307*u*1.787)
     gap=int(40*u); pad=int(P*724*u/1440)
     wA=A[0].shape[1]; colw=max(B[0].shape[1],C[0].shape[1])
     tw=wA+colw-2*pad+gap; th=max(A[0].shape[0], B[0].shape[0]+C[0].shape[0]-2*pad+gap)
@@ -51,7 +54,7 @@ def compose(W,H,u,bg=255,shadow=True,alpha_out=False):
     print('layout',tw,th,W,H)
     return canvas,alpha
 W,H=2864,2550
-u=min((W*0.94)/(724+683+40),(H*0.94)/(715+683+40))
+u=min((W*0.94)/((405+307)*1.787+40),(H*0.94)/((393+307)*1.787+40))
 # account pads roughly: iterate
 c,a=compose(W,H,u*0.98)
 cv2.imwrite('nat1_mold_max.jpg',np.clip(c,0,255).astype(np.uint8),[cv2.IMWRITE_JPEG_QUALITY,95])
