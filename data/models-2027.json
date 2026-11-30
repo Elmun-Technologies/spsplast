@@ -238,6 +238,36 @@
    }
   },
   {
+   "key": "natsional-3",
+   "code": null,
+   "slug": "natsional-3",
+   "section": "trotuar",
+   "name": {
+    "uz": "Natsional 3",
+    "ru": "Национал 3",
+    "en": "Natsional 3"
+   },
+   "subtitle": {
+    "uz": "3 qolip to‘plami",
+    "ru": "Комплект из 3 форм",
+    "en": "Set of 3 molds"
+   },
+   "note": null,
+   "kg": null,
+   "molds": [],
+   "tiles": [],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/trotuar-natsional-3-scene.webp",
+    "sceneSm": "/catalog/2027/trotuar-natsional-3-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/trotuar-natsional-3-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
    "key": "qrim-valday-sayani",
    "code": null,
    "slug": "qrim-valday-sayani",
