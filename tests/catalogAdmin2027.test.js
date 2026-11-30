@@ -67,7 +67,9 @@ test('2. Filtrlar: rasmsiz, ruscha nomsiz, qidiruv (kod/nom), bo\'lim', async ()
 
 test('3. To\'liqlik: rasm — kritik, tarjima/o\'lcham — ogohlantirish', async () => {
   const { catalog } = await setup();
-  const withImg = models.find((m) => m.images.scene && !m.name.ru); // ruscha nomi yo'q, rasmli model
+  // ruscha nomi yo'q, rasmli model (2026-11-30 dan katalogdagi barcha rasmli modellarning ruscha nomi bor — nom olib tashlanadi)
+  const src = models.find((m) => m.images.scene);
+  const withImg = { ...src, name: { ...src.name, ru: null } };
   const c = catalog.completeness(withImg);
   assert.ok(c.publishable);
   assert.ok(c.checks.find((x) => x.key === 'ru' && !x.ok));

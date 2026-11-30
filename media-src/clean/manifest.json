@@ -1202,6 +1202,15 @@
   "note": "3D render: Versache bordyur qolipi (tubida yurakcha tasmasi, faskada zanjir) — naqsh haqiqiy qolip surati bo'yicha; niqob = render alfa kanali",
   "sha": "f746423edddd55d3"
  },
+ "trotuar-natsional-3-mold-a": {
+  "src": "media-src/live/natsional-3-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6756,
+  "edge": 0.0,
+  "note": "3 qolip (kvadrat, xoch, 2 katakli arqon) — egasining suratlari (2026-11-30, perspektiva to'g'rilangan, akslar olingan, katalog grafit toni); niqob = kompozitsiya alfa; images:bg qayta yasamasin",
+  "sha": "3a37ed3fdd6adeef"
+ },
  "trotuar-okean-25-50-mold-a": {
   "src": "media-src/live/okean-25-50-qolip.jpg",
   "status": "fallback",

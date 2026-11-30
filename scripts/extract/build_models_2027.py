@@ -779,6 +779,22 @@ def apply_patches(models):
     return n
 
 
+def apply_ru_names(models):
+    """`ruNames` (scripts/catalog-add-*.json): bosma katalogdagi ruscha nom — faqat bo'sh bo'lsa (bazada catalog-sync.ts
+    ham faqat bo'sh `name.ru` ga yozadi). `patch` dan oldin qo'llanadi, shuning uchun patch ustun."""
+    by_slug = {m["slug"]: m for m in models}
+    n = 0
+    for fn in sorted(os.listdir(os.path.join(ROOT, "scripts"))):
+        if not (fn.startswith("catalog-add-") and fn.endswith(".json")):
+            continue
+        for slug, ru in json.load(open(os.path.join(ROOT, "scripts", fn), encoding="utf-8")).get("ruNames", {}).items():
+            m = by_slug.get(slug)
+            if m and not (m.get("name") or {}).get("ru"):
+                m["name"] = {**(m.get("name") or {}), "ru": ru}
+                n += 1
+    return n
+
+
 def apply_retire(models):
     """`retire` (scripts/catalog-add-*.json): {"eski-slug": "qoladigan-slug" | null} — bir xil qolip ikki marta kiritilgan
     bo'lsa bittasi katalogdan olinadi va sahifasi qoladiganiga 301 bo'ladi; `null` — bo'lim sahifasiga 301
@@ -866,6 +882,7 @@ def main():
         a = m.pop("_after", None)
         if a in pop:
             m["_pop"] = pop[a] + 0.5
+    apply_ru_names(models)
     apply_patches(models)
     models, retired = apply_retire(models)
     # Zanjir: oldin shu modelga ko'chirilgan eski manzillar ham yangi joyga to'g'ridan-to'g'ri 301 bo'lsin.
