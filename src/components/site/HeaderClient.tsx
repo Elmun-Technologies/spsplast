@@ -83,10 +83,11 @@ export function HeaderClient({
   const catalogHref = `/${lang}/catalog`;
   // "Katalog" tabi faqat umumiy katalogda faol; bo'lim sahifasida bo'lim tabi faol.
   const catalogActive = pathname === catalogHref;
-  // Bosh sahifa (tanlov ekrani) — tablar yo'q. /ready da qolip emas, tayyor mahsulot bo'limlari tab bo'ladi (2026-11-23).
+  // /ready da qolip emas, tayyor mahsulot bo'limlari tab bo'ladi (2026-11-23). Bosh sahifada ham tablar + qidiruv
+  // (2026-11-30, santehnika-online uslubi); tablar yo'q holat faqat tayyor bo'limlari hali bo'lmaganda.
   const readyHref = `/${lang}/ready`;
   const readyView = pathname === readyHref || pathname.startsWith(`${readyHref}/`);
-  const forkView = pathname === `/${lang}` || (readyView && readySections.length === 0);
+  const forkView = readyView && readySections.length === 0;
   // Katalog ro'yxati (umumiy, bo'lim, teg) sahifalarida ro'yxat ustida o'z qidiruvi bor — header qidiruvi takrorlanmaydi.
   const rest = pathname.startsWith(`${catalogHref}/`) ? pathname.slice(catalogHref.length + 1) : null;
   const listView =

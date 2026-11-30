@@ -30,6 +30,9 @@ const REVEAL = [
   'main .hm-calc',
   'main .hm-checks > li',
   'main .hm-who__card',
+  'main .hm2-adv > li',
+  'main .hm2-gal',
+  'main .hm2-banner',
   // SEO sahifalari
   'main .geo-steps > li',
   'main .seo-guide__block',

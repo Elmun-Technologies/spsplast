@@ -692,6 +692,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   **3-tahrir (o'sha kuni)**: bordyurlar ikki betga ajratildi — 18-bet №015 Бордюр Версаче, 19-bet **№016 Бордюр Версаче сетка** (to'liq yangi bet);
   Terratsso **№017** (20-bet), undan keyingi 105 model yana +1 (Монако №018 … Вегас 2 №122), bet raqamlari +2. Jami **130 bet**, 42.6 MB.
   Bosilgan nusxalarda №016 dan boshlab raqamlar ikkitaga farq qiladi.
+- **Bosh sahifa v2 (2026-11-30, egasi: santehnika-online uslubi)**: `src/app/[lang]/page.tsx` + `src/components/home/{HeroSlider,HomeShelf}.tsx`,
+  CSS `.hm2-*`. Tartib: aylanuvchi banner (4 slayd, `HERO_IMAGES` — haqiqiy terilgan rasmlar) + 2 promo (Kolleksiya 2027 → `#yangi`, PDF) →
+  H1 + bo'lim plitkalari (`TILE_MODEL` — naqshli qolip kesmasi) → polkalar (yangi / afzalliklar / ommabop / ulgurji+eksport bannerlari / fasad /
+  tayyor) → natijalar galereyasi (`GALLERY`, faqat 3D bo'lmagan sahnalar) → uch qadam + kalkulyator → sharhlar → kompaniya haqida.
+  Matnlar `pages.home.v2` (3 tilda). Header bosh sahifada ham qidiruv + bo'lim tablari bilan (`forkView` faqat tayyor bo'limlar yo'q bo'lsa).
+  Model soni ko'rsatilmaydi (egasi qarori). Eski `home.split` kalitlari lug'atda qoldi (admin matn tahrirlari buzilmasin), sahifada ishlatilmaydi.
 - **Tayyor mahsulot rasmi grafit fonda** (`.sps-card--ready`, `.hm-secs--ready`, `.rd-gal__*`, `.rc--ready`): mahsulotlar och
   (krem, oq beton) — och fonda ko'rinmay qolardi; rasm `contain` (kesilmaydi).
 - **"Natija" sahnalari tiniq (2026-11-29, egasi: sifat birinchi o'rinda)** — keep them:
