@@ -8,9 +8,9 @@ import type { Locale } from '@/lib/i18n';
  */
 export const CATALOG_PDFS = [
   { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261201c' },
-  { key: 'fasad', file: '/catalog/pdf/sps-katalog-fasad.pdf?v=20261201' },
+  { key: 'fasad', file: '/catalog/pdf/sps-katalog-fasad.pdf?v=20261202' },
   // Tayyor fasad mahsulotlari (bosma "FASAD MAHSULOT" 2027, 108 bet) — faqat /ready sahifalarida
-  { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261201' },
+  { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261202' },
   { key: 'skameyka', file: '/catalog/pdf/sps-katalog-skameyka.pdf?v=20261116' },
 ] as const;
 
