@@ -49,7 +49,7 @@ order = f'''<section class="pg od"><div class="od-l"><div class="kick">ЗАКА�
 <p>QR-код на странице модели открывает 3D-просмотр: форму можно повернуть и рассмотреть со всех сторон.</p>
 <div class="q"><img src="{VAR}/q3d.png"><span>{SITE}/3d<br><em>КАТАЛОГ 3D-МОДЕЛЕЙ</em></span></div></div></div></section>'''
 
-ct = [('+998 33 338 77 72', 'ПРОДАЖИ'), ('+998 33 888 77 72', 'ПРОДАЖИ'), ('+998 78 777 00 07', 'ОФИС'), ('@spsplast.uz', 'INSTAGRAM')]
+ct = [('+998 33 888 77 72', 'ПРОДАЖИ'), ('+998 78 777 00 07', 'ОФИС'), ('@spsplast.uz', 'INSTAGRAM')]
 qr = [('qwa', 'WHATSAPP', '+998 98 300 77 72'), ('qtg', 'TELEGRAM', '@spsplastuz'), ('qsite', 'САЙТ', SITE)]
 contact = f'''<section class="pg en"><div class="en-l"><img class="logo" src="{VAR}/logo.png"><div class="kick" style="margin-top:7mm">КОНТАКТЫ</div>
 <h2 class="fh">Рассчитаем<br>ваш заказ<i>.</i></h2>

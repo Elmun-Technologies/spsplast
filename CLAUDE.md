@@ -686,6 +686,10 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   Terratsso raqami fix10 qatlamida edi — eski qatlam olib, yangisi qo'yiladi. Altay (6 katakli) o'rniga kelishi kutilmoqda (rasm/o'lcham yo'q).
   Национал 3 o'lchamlari (egasi, 2026-12-01): A 300×300 · Б 170×170 · В 200×170 — sayt `catalog-add-2026-12-01-z-natsional-3.json` (patch),
   PDF 8-bet `scripts/pdf/fix13-2026-12-01.py` (out12 → out13, qatlam). Qalinlik va 1 m² dagi soni hali yo'q.
+- **Telefonlar (2026-12-01, egasi)**: `+998 33 338 77 72` ishlatilmaydi. Savdo raqamlari faqat `+998 98 300 77 72` (asosiy, WhatsApp) va
+  `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
+  Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet
+  (`fix-telefon-fasad-2026-12-01.py`: qator o'chadi, pastdagilar ko'tariladi, «spsplast.com» → «spsplast.uz»). Test: `tests/foundation2027.test.js`.
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan
