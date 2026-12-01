@@ -23,9 +23,12 @@ test('patch: sync skripti va extractor bir xil maydonlarni yangilaydi', () => {
 test('patch: har bir tuzatish mavjud modelga tegishli va statik katalogda qo‘llangan', () => {
   let n = 0;
   const last = new Map(); // bir slug bir necha faylda bo'lsa — oxirgisi ustun (fayllar nom bo'yicha tartibda)
+  // keyinroq `retire` bilan katalogdan chiqarilgan model (masalan Кирпич 7 см, 2026-12-01) — eski patch'i tekshirilmaydi
+  const retired = new Set(files.flatMap((f) => Object.keys(JSON.parse(read(`scripts/${f}`)).retire ?? {})));
   for (const f of files) {
     const patch = JSON.parse(read(`scripts/${f}`)).patch ?? {};
     for (const [slug, raw] of Object.entries(patch)) {
+      if (retired.has(slug)) { assert.ok(!bySlug.has(slug), `${slug} retire qilingan, lekin katalogda qolgan`); continue; }
       assert.ok(bySlug.has(slug), `${f}: ${slug} katalogda yo‘q`);
       last.set(slug, { ...(last.get(slug) ?? {}), ...raw });
       n++;
