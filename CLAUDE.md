@@ -706,6 +706,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 - **Терраццо raqamsiz (2026-12-01, egasi: «№1 №2 №3 kabi raqamlash kerak emas»)**: saytda nomlar o'lcham bilan — Терраццо 40×40 / 40×20 /
   20×20 (`catalog-add-2026-12-01-z-terratsso-nomlar.json`, `patch`; slug `terratsso-1/2/3` o'zgarmagan). PDF 20-bet sarlavhasi «КОМПЛЕКТ ИЗ 3 ФОРМ»:
   `fix19-2026-12-01.py` (out18 → out19). Model nomlariga «№N» qo'shmang.
+- **Katalogda model raqamlari yo'q (2026-12-01, egasi: «raqamlar kerak emas», butun katalogdan)**: barcha model betlaridan «№ 0NN» olib
+  tashlandi, logo o'ng chetga surildi; «Коллекция 2027» katakchalarida raqam yo'q, «Заказ» betida «назовите модель». `fix20-2026-12-01.py`
+  (out19 → out20), pages9. Bet raqamlari (pastda) qoladi. Yangi bet terganda «№» qo'ymang.
 - **Telefonlar (2026-12-01, egasi)**: `+998 33 338 77 72` ishlatilmaydi. Savdo raqamlari faqat `+998 98 300 77 72` (asosiy, WhatsApp) va
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet

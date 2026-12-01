@@ -32,7 +32,7 @@ about = f'''<section class="pg ab"><div class="ab-l"><div class="kick">О КОМ
 <div class="ab-ex"><span>ЭКСПОРТ В 8 СТРАН</span>{EXPORT}</div></div></section>'''
 
 NVIMG = [19, 1, 2, 3, 4, 18, 6] + list(range(8, 18))   # 19 = Алтай (2026-12-01, egasi: 2027 novinkasi, birinchi; red katak 1 ustun)   # 07 = Сланец — olib tashlandi (egasi, 2026-12-01: bunday model yo'q)   # 18 = Миллион (2026-11-30 «Национал 3»; nomi 2026-12-01)   # nvNN.jpg — eski tartib (05 = Rim, olib tashlandi 2026-11-26)
-cells = ''.join(f'<div class="cc"><img src="{VAR}/nv{NVIMG[i - 1]:02d}.jpg"><em>№ {i:03d}</em><b>{n}</b></div>' for i, n in enumerate(NV, 1))
+cells = ''.join(f'<div class="cc"><img src="{VAR}/nv{NVIMG[i - 1]:02d}.jpg"><b>{n}</b></div>' for i, n in enumerate(NV, 1))
 coll = f'''<section class="pg co"><div class="co-l"><div class="kick">НОВИНКИ</div><h2 class="co-h">Коллекция<br><span>2027</span></h2>
 <p class="co-p">Новые формы сезона — в начале каталога: национальные орнаменты, плиты крупного формата, тактильная плитка и бордюры.</p>
 <div class="co-key">{TAB.format(c=' nt-key', a='НОВИНКА')}<p>Страницы новинок отмечены<br>этим знаком.</p></div>
@@ -40,8 +40,8 @@ coll = f'''<section class="pg co"><div class="co-l"><div class="kick">НОВИН
 <div class="co-g">{cells}<div class="cc cc-r"><b>Новые<br>формы<br>сезона</b><span>→</span></div></div></section>'''
 
 order = f'''<section class="pg od"><div class="od-l"><div class="kick">ЗАКАЗ</div><h2 class="fh">Как заказать<br>формы<i>.</i></h2><div class="olist">
-<div><i>01</i><b>ВЫБЕРИТЕ МОДЕЛЬ</b><p>В каталоге или на сайте {SITE}. Номер модели указан на каждой странице.</p></div>
-<div><i>02</i><b>ОСТАВЬТЕ ЗАЯВКУ</b><p>Позвоните или напишите в Telegram / WhatsApp. Назовите номер модели и площадь — менеджер рассчитает количество форм и стоимость.</p></div>
+<div><i>01</i><b>ВЫБЕРИТЕ МОДЕЛЬ</b><p>В каталоге или на сайте {SITE}. Название модели указано на каждой странице.</p></div>
+<div><i>02</i><b>ОСТАВЬТЕ ЗАЯВКУ</b><p>Позвоните или напишите в Telegram / WhatsApp. Назовите модель и площадь — менеджер рассчитает количество форм и стоимость.</p></div>
 <div><i>03</i><b>ОТГРУЗКА С ЗАВОДА</b><p>Формы комплектуются и отгружаются со склада в Ташкенте.</p></div>
 <div><i>04</i><b>ДОСТАВКА</b><p>По Узбекистану и в страны СНГ — с инвойсом и упаковочным листом.</p></div></div>
 <div class="od-n">Цены в каталоге не указаны: стоимость зависит от модели, материала формы и объёма заказа.</div></div>
@@ -142,7 +142,7 @@ img{display:block}
 .co-g{position:absolute;left:72mm;top:10mm;width:128mm;display:grid;grid-template-columns:repeat(6,1fr);gap:3.2mm 1.6mm}
 .cc img{width:100%;height:29.5mm;object-fit:cover}
 .cc em{display:block;line-height:1;font-style:normal;font-size:4.1pt;font-weight:700;letter-spacing:.12em;color:#E5262A;margin-top:1.5mm}
-.cc b{display:block;font-size:4.6pt;line-height:1.25;font-weight:700;letter-spacing:.06em;margin-top:.6mm;height:4.2mm}
+.cc b{display:block;font-size:4.6pt;line-height:1.25;font-weight:700;letter-spacing:.06em;margin-top:1.8mm;height:4.2mm}
 .cc-r{background:#E5262A;height:29.5mm;padding:3mm 2.4mm;position:relative;grid-column:span 1}
 .cc-r b{font-size:6.6pt;line-height:1.18;letter-spacing:0;font-weight:800;margin:0;height:auto}
 .cc-r span{position:absolute;left:2.4mm;bottom:1.6mm;font-size:11pt;font-weight:600}
