@@ -160,7 +160,7 @@ content should not be indexed (since 2026-11-12 all 7 sections have models).
    "Zayafka qoldirish", "Zayafka ro'yxati", "Ulgurji va hamkorlik".
 2. **The word "yaratish" (any form) is banned in Uzbek copy** — use "ishlab chiqarilgan".
    Enforced by `tests/models2027.test.js` and `tests/foundation2027.test.js`.
-3. Approved numbers only: 20 yil tajriba, 18 000 m²/oy, 740+ obyekt, 8 eksport davlati,
+3. Approved numbers only: 20 yil tajriba, 18 000 m²/oy, 740+ obyekt, 9 eksport davlati (2026-12-01: + Afg‘oniston; admin → Sozlamalar qiymati ustun),
    catalog counts from `data/models-2027.json` (never hardcode 152 in UI).
 4. Business-pending values are **never shown as `[...]` on the site** (decision 2026-10-18,
    UI audit: they made the site look fake). Use honest neutral copy ("Menejer bilan
@@ -713,6 +713,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet
   (`fix-telefon-fasad-2026-12-01.py`: qator o'chadi, pastdagilar ko'tariladi, «spsplast.com» → «spsplast.uz»). Test: `tests/foundation2027.test.js`.
+- **Yevrozabor qoliplari (2026-12-01, egasi: «maksimal sifat», `scripts/catalog-add-2026-12-01-yevrozabor.json`)**: 9 ta yangi zabor qolipi
+  (Milli arka / doira / labirint, Ornament, G‘isht, G‘isht meandr, Tosh, Plitnyak, Tosh bloklar) + Z03 Reykalar rasmi — hammasi zavoddagi asl DSC
+  suratlaridan (6000 px, perspektiva to‘g‘rilangan). Sahna = qolip relyefidan qurilgan beton seksiya (`scripts/3d/yevrozabor-2026-12-01/`, AI emas).
+  Z01/Z02/Z04–Z09 ning faqat eski suv belgili rasmi bor — egasi surat bermaguncha o‘zgartirilmadi. Kod (Z..) yangi qoliplarga berilmagan.
+  Saytda zabor bo‘limi endi o‘z PDF'iga ulangan: `yevrozabor` (`sps-yevrozabor-qoliplari.pdf`, `scripts/pdf/yevrozabor-2026-12-01.py`), skameyka — alohida.
+  Eksport: **9 davlat** (Afg‘oniston qo‘shildi) — `integrations.ts` fallback; admin → Sozlamalar'da 8 yozilgan bo‘lsa, o‘sha ustun.
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan

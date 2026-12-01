@@ -113,7 +113,7 @@ export const ru: UiDictionary = {
     error: 'Не удалось открыть каталог. Скачайте PDF:',
     hint: 'Потяните за угол или используйте стрелки',
     note: '',
-    tabs: { trotuar: 'Тротуарная плитка', fasad: 'Формы для фасада', 'fasad-mahsulot': 'Готовый фасад', skameyka: 'Скамейки и еврозабор' },
+    tabs: { trotuar: 'Тротуарная плитка', fasad: 'Формы для фасада', 'fasad-mahsulot': 'Готовый фасад', skameyka: 'Скамейки и еврозабор', yevrozabor: 'Формы для еврозаборов' },
   },
   catalog: {
     found: 'моделей найдено',

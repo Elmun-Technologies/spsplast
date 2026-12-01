@@ -1496,6 +1496,87 @@
   "note": "",
   "sha": "638417acf9efcfc4"
  },
+ "zabor-yevrozabor-gisht-meandr-mold-a": {
+  "src": "media-src/live/yevrozabor-gisht-meandr-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "f42ff5a649cfa351"
+ },
+ "zabor-yevrozabor-gisht-mold-a": {
+  "src": "media-src/live/yevrozabor-gisht-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "7349e9806e99f414"
+ },
+ "zabor-yevrozabor-milli-arka-mold-a": {
+  "src": "media-src/live/yevrozabor-milli-arka-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "595ce8feb91762c7"
+ },
+ "zabor-yevrozabor-milli-doira-mold-a": {
+  "src": "media-src/live/yevrozabor-milli-doira-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "834e2d727764d2ab"
+ },
+ "zabor-yevrozabor-milli-labirint-mold-a": {
+  "src": "media-src/live/yevrozabor-milli-labirint-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "94e18aa5b7ddf6ac"
+ },
+ "zabor-yevrozabor-ornament-mold-a": {
+  "src": "media-src/live/yevrozabor-ornament-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "4a3e8781e72aca16"
+ },
+ "zabor-yevrozabor-plitnyak-mold-a": {
+  "src": "media-src/live/yevrozabor-plitnyak-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "1e9c8f967e0432c1"
+ },
+ "zabor-yevrozabor-tosh-bloklar-mold-a": {
+  "src": "media-src/live/yevrozabor-tosh-bloklar-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "f85b68f6da64b976"
+ },
+ "zabor-yevrozabor-tosh-mold-a": {
+  "src": "media-src/live/yevrozabor-tosh-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "104f168359d5c7b1"
+ },
  "zabor-z01-yevrozabor-okovka-mold-a": {
   "src": "media-src/live/Z01-qolip.jpg",
   "status": "ok",
@@ -1515,13 +1596,13 @@
   "sha": "dd7fe620f83fecbb"
  },
  "zabor-z03-yevrozabor-reykalar-mold-a": {
-  "src": "media-src/live/Z03-qolip.jpg",
+  "src": "media-src/live/z03-yevrozabor-reykalar-qolip.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.2923,
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
   "edge": 0.0,
-  "note": "",
-  "sha": "6f307f96f56ffb7e"
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "0d0e86db7de558b9"
  },
  "zabor-z04-yevrozabor-tolqinli-tosh-mold-a": {
   "src": "media-src/live/Z04-qolip.jpg",

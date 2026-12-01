@@ -12,6 +12,8 @@ export const CATALOG_PDFS = [
   // Tayyor fasad mahsulotlari (bosma "FASAD MAHSULOT" 2027, 108 bet) — faqat /ready sahifalarida
   { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261201' },
   { key: 'skameyka', file: '/catalog/pdf/sps-katalog-skameyka.pdf?v=20261116' },
+  // 2026-12-01: yevrozabor qoliplari (A4 yotiq, zavoddagi asl qolip suratlari + qolip relyefidan qurilgan seksiya)
+  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261201' },
 ] as const;
 
 export type CatalogKey = (typeof CATALOG_PDFS)[number]['key'];
@@ -21,7 +23,8 @@ export const isCatalogKey = (v: string | undefined | null): v is CatalogKey => C
 /** Bo'lim (data nomi) → qaysi katalog PDF'i unga mos. */
 export function catalogKeyForSection(section: string): CatalogKey {
   if (section === 'trotuar') return 'trotuar';
-  if (section === 'zabor' || section === 'skameyka') return 'skameyka';
+  if (section === 'zabor') return 'yevrozabor';
+  if (section === 'skameyka') return 'skameyka';
   return 'fasad';
 }
 
