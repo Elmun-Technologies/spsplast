@@ -1,0 +1,18 @@
+{
+  "comment": "2026-12-01, egasi: Национал 3 o'lchamlari — 30×30, 17×17, 20×17 (sm). Qalinlik va 1 m² dagi soni hali berilmagan.",
+  "add": [],
+  "patch": {
+    "natsional-3": {
+      "molds": [
+        { "l": "A", "size": "300×300", "depth": null, "g": null },
+        { "l": "B", "size": "170×170", "depth": null, "g": null },
+        { "l": "V", "size": "200×170", "depth": null, "g": null }
+      ],
+      "tiles": [
+        { "l": "A", "size": "300×300", "per": null, "cap": null },
+        { "l": "B", "size": "170×170", "per": null, "cap": null },
+        { "l": "V", "size": "200×170", "per": null, "cap": null }
+      ]
+    }
+  }
+}

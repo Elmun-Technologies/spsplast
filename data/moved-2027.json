@@ -550,6 +550,17 @@
     null
    ],
    "name": "Korka 15×30"
+  },
+  {
+   "from": [
+    "trotuar",
+    "slanets"
+   ],
+   "to": [
+    "trotuar",
+    null
+   ],
+   "name": "Slanets"
   }
  ]
 }
