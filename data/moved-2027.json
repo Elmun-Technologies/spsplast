@@ -554,6 +554,17 @@
   {
    "from": [
     "trotuar",
+    "43-kerpich-10-20-7"
+   ],
+   "to": [
+    "trotuar",
+    "42-kerpich-10-20-5"
+   ],
+   "name": "Kerpich 10×20×7"
+  },
+  {
+   "from": [
+    "trotuar",
     "slanets"
    ],
    "to": [

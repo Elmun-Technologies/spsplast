@@ -243,9 +243,9 @@
    "slug": "natsional-3",
    "section": "trotuar",
    "name": {
-    "uz": "Natsional 3",
-    "ru": "Национал 3",
-    "en": "Natsional 3"
+    "uz": "Million",
+    "ru": "Миллион",
+    "en": "Million"
    },
    "subtitle": {
     "uz": "3 qolip to‘plami",
@@ -3074,49 +3074,6 @@
     "sceneSm": "/catalog/2027/trotuar-41-dubay-yaltiroq-scene-sm.webp",
     "molds": {
      "A": "/catalog/2027/trotuar-41-dubay-yaltiroq-mold-a.webp"
-    },
-    "tiles": {}
-   }
-  },
-  {
-   "key": "t43",
-   "code": "43",
-   "slug": "43-kerpich-10-20-7",
-   "section": "trotuar",
-   "name": {
-    "uz": "Kerpich 10×20×7",
-    "ru": "Кирпич 10×20×7",
-    "en": "Brick 10×20×7"
-   },
-   "subtitle": {
-    "uz": null,
-    "ru": null,
-    "en": null
-   },
-   "kg": "7,6",
-   "molds": [
-    {
-     "l": "A",
-     "size": "100×200",
-     "depth": "70",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "100×200",
-     "per": "50",
-     "cap": null
-    }
-   ],
-   "specs": [],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/trotuar-43-kerpich-10-20-7-scene.webp",
-    "sceneSm": "/catalog/2027/trotuar-43-kerpich-10-20-7-scene-sm.webp",
-    "molds": {
-     "A": "/catalog/2027/trotuar-43-kerpich-10-20-7-mold-a.webp"
     },
     "tiles": {}
    }

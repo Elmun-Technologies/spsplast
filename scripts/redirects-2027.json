@@ -752,6 +752,21 @@
    "statusCode": 301
   },
   {
+   "source": "/uz/catalog/paving/43-kerpich-10-20-7",
+   "destination": "/uz/catalog/paving/42-kerpich-10-20-5",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/paving/43-kerpich-10-20-7",
+   "destination": "/ru/catalog/paving/42-kerpich-10-20-5",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/paving/43-kerpich-10-20-7",
+   "destination": "/en/catalog/paving/42-kerpich-10-20-5",
+   "statusCode": 301
+  },
+  {
    "source": "/uz/catalog/paving/slanets",
    "destination": "/uz/catalog/paving",
    "statusCode": 301

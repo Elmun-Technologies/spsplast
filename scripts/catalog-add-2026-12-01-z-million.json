@@ -1,0 +1,9 @@
+{
+  "comment": "2026-12-01, egasi: «Национал 3» ning haqiqiy nomi — Миллион. Slug (URL) natsional-3 o'zgarmaydi (boshqa nomlar tuzatishidek).",
+  "add": [],
+  "patch": {
+    "natsional-3": {
+      "name": { "uz": "Million", "ru": "Миллион", "en": "Million" }
+    }
+  }
+}
