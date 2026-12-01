@@ -823,9 +823,9 @@
    "slug": "terratsso-1",
    "section": "trotuar",
    "name": {
-    "uz": "Terratsso №1",
-    "ru": "Терраццо №1",
-    "en": "Terrazzo No. 1"
+    "uz": "Terratsso 40×40",
+    "ru": "Терраццо 40×40",
+    "en": "Terrazzo 40×40"
    },
    "subtitle": {
     "uz": null,
@@ -867,9 +867,9 @@
    "slug": "terratsso-2",
    "section": "trotuar",
    "name": {
-    "uz": "Terratsso №2",
-    "ru": "Терраццо №2",
-    "en": "Terrazzo No. 2"
+    "uz": "Terratsso 40×20",
+    "ru": "Терраццо 40×20",
+    "en": "Terrazzo 40×20"
    },
    "subtitle": {
     "uz": null,
@@ -911,9 +911,9 @@
    "slug": "terratsso-3",
    "section": "trotuar",
    "name": {
-    "uz": "Terratsso №3",
-    "ru": "Терраццо №3",
-    "en": "Terrazzo No. 3"
+    "uz": "Terratsso 20×20",
+    "ru": "Терраццо 20×20",
+    "en": "Terrazzo 20×20"
    },
    "subtitle": {
     "uz": null,

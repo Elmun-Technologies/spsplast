@@ -703,6 +703,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   qolip vazni noma'lum. Rasmlar: `media-src/live/altay-qolip.jpg` (mijoz kartochkasidagi surat, oq fon → floodfill niqob) va `altay-sahna.jpg`
   (egasining terilgan rasmi). PDF: `fix18-2026-12-01.py` (out17 → out18) — yangi 4-bet №001 (to'liq bet, sayt QR), keyingi barcha model/bet
   raqamlari +1 (Вегас 2 = №120, **128 bet**), «Коллекция 2027» 17 katak (pages9 `NV` boshida АЛТАЙ, qizil katak 1 ustun).
+- **Терраццо raqamsiz (2026-12-01, egasi: «№1 №2 №3 kabi raqamlash kerak emas»)**: saytda nomlar o'lcham bilan — Терраццо 40×40 / 40×20 /
+  20×20 (`catalog-add-2026-12-01-z-terratsso-nomlar.json`, `patch`; slug `terratsso-1/2/3` o'zgarmagan). PDF 20-bet sarlavhasi «КОМПЛЕКТ ИЗ 3 ФОРМ»:
+  `fix19-2026-12-01.py` (out18 → out19). Model nomlariga «№N» qo'shmang.
 - **Telefonlar (2026-12-01, egasi)**: `+998 33 338 77 72` ishlatilmaydi. Savdo raqamlari faqat `+998 98 300 77 72` (asosiy, WhatsApp) va
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet
