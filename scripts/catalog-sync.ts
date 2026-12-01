@@ -5,7 +5,8 @@
  *   (fayl berilmasa — scripts/catalog-add-2026-11-16.json, `catalog:sync-2026-11-16` bilan bir xil)
  *
  * - `add`    → saytda yo'q mahsulotlar (nashrda). `section` berilmasa — trotuar; `novinka: true` — trotuar boshida
- *   (fayldagi tartibda), qolganlari oxirida. Boshqa bo'lim (masalan `tayyor_fasad`) — o'z bo'limining oxiriga.
+ *   (fayldagi tartibda; yangi faylning novinkasi avvalgilardan ham yuqorida — statik katalogda buni `top: true`
+ *   bildiradi), qolganlari oxirida. Boshqa bo'lim (masalan `tayyor_fasad`) — o'z bo'limining oxiriga.
  *   Mavjud slug'lar o'zgartirilmaydi.
  * - `images` → rasmsiz turgan modellarga rasm (faqat rasmi bo'sh bo'lsa).
  *   `after: "<slug>"` — tartibda shu mahsulotdan keyin (novinka surilishisiz).

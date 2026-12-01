@@ -698,6 +698,11 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 - **Рокки natijasi qolipdan (2026-12-01, egasi)**: 2026-11-26 da qo'yilgan «Limestone and taupe» rasmida boshqa plitka (Farovonga
   o'xshash) edi — endi `scripts/3d/sahna/rokki-2026-12-01/` (GLB shakli/terilishi + qolip suratidan relyef) → `public/3d/t63/r_04.jpg`, PDF 102-bet (`fix17`).
   Farovon (`65-farovon`) ga egasi aytmaguncha tegilmaydi.
+- **Алтай — 2027 novinkasi, birinchi (2026-12-01, egasi)**: `scripts/catalog-add-2026-12-01-altay.json` (`add`, `novinka` + **`top: true`** —
+  statik katalogda ham eng boshida; bazada catalog-sync yangi novinkani baribir tepaga qo'yadi). 9 katakli qolip, 200×100×40, 1 m² ga 6 qolip,
+  qolip vazni noma'lum. Rasmlar: `media-src/live/altay-qolip.jpg` (mijoz kartochkasidagi surat, oq fon → floodfill niqob) va `altay-sahna.jpg`
+  (egasining terilgan rasmi). PDF: `fix18-2026-12-01.py` (out17 → out18) — yangi 4-bet №001 (to'liq bet, sayt QR), keyingi barcha model/bet
+  raqamlari +1 (Вегас 2 = №120, **128 bet**), «Коллекция 2027» 17 katak (pages9 `NV` boshida АЛТАЙ, qizil katak 1 ustun).
 - **Telefonlar (2026-12-01, egasi)**: `+998 33 338 77 72` ishlatilmaydi. Savdo raqamlari faqat `+998 98 300 77 72` (asosiy, WhatsApp) va
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet
