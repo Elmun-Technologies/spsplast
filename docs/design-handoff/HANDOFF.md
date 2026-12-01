@@ -40,7 +40,7 @@ sps-design-handoff/
 - PP va ABS qachon tanlanishi `[TEXNOLOG TAVSIYASI]`
 
 ### Kontaktlar
-- Savdo: +998 98 300 77 72 (asosiy, WhatsApp), +998 33 338 77 72, +998 33 888 77 72 · Ofis: +998 78 777 00 07
+- Savdo: +998 98 300 77 72 (asosiy, WhatsApp), +998 33 888 77 72 (338 77 72 — ishlatilmaydi, egasi 2026-12-01) · Ofis: +998 78 777 00 07
 - Telegram @spsplastuz · Instagram @spsplast.uz
 - Manzil: Toshkent, Uchtepa tumani, Xalqa yo'li ko'chasi, 7A · koordinata 41.299833, 69.150472
 - Ish vaqti: Du–Sha 09:00–18:00 (UTC+5)

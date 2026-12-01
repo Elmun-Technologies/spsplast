@@ -18,7 +18,7 @@ export const CONTACTS_2027 = {
   sales: [
     { display: main, raw: raw(main), main: true, whatsapp: true },
     ...[settingValue('phone_sales2'), settingValue('phone_sales3')]
-      .filter(Boolean)
+      .filter((p, i, all) => p && raw(p) !== raw(main) && all.findIndex((x) => raw(x) === raw(p)) === i)
       .map((p) => ({ display: p, raw: raw(p), main: false, whatsapp: false })),
   ],
   office: { display: settingValue('phone_office'), raw: raw(settingValue('phone_office')) },

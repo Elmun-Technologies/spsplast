@@ -68,7 +68,9 @@ test('kontaktlar HANDOFF 1-bo\'lim bilan mos', async () => {
   const mod = await import(path.join(ROOT, 'src/lib/contacts2027.ts'));
   const c = mod.CONTACTS_2027;
   assert.equal(c.mainPhoneRaw, '+998983007772');
-  assert.equal(c.sales.length, 3);
+  assert.equal(c.sales.length, 2);
+  // egasi 2026-12-01: +998 33 338 77 72 ishlatilmaydi, faqat 888 77 72
+  assert.deepEqual(c.sales.map((x) => x.raw), ['+998983007772', '+998338887772']);
   assert.equal(c.office.raw, '+998787770007');
   assert.equal(c.telegramHandle, '@spsplastuz');
 });
