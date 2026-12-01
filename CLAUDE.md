@@ -692,6 +692,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 - **Кирпич 7 см olib tashlandi (2026-12-01, egasi: «hozir yo'q»)**: saytda `retire: {"43-kerpich-10-20-7": "42-kerpich-10-20-5"}`
   (`catalog-add-2026-12-01-z-kirpich-7.json`, 301 → Кирпич 5 см). PDF'da 57-bet o'chirildi, Парус №054 dan boshlab model va bet raqamlari −1
   (Вегас 2 = №119, **127 bet**): `fix16-2026-12-01.py` (out15 → out16). `catalogPatch2027` testi retire qilingan modelning eski patch'ini o'tkazib yuboradi.
+- **Kubik izi — Рояль 2 va Виндовс natijasi (2026-12-01, egasi: «kubikchalar izli bo'lishi kerak»)**: egasining terilgan rasmlaridagi
+  100×100 kubiklarga qolip naqshi perspektivaga moslab qo'yildi (AI emas): `scripts/3d/sahna/kubik-izi-2026-12-01/` → `public/3d/t69|t84/r_04.jpg`
+  (fayl nomi o'zgarmagan → baza sync kerak emas). PDF 104 va 110-betlar: `fix17-2026-12-01.py` (out16 → out17).
 - **Telefonlar (2026-12-01, egasi)**: `+998 33 338 77 72` ishlatilmaydi. Savdo raqamlari faqat `+998 98 300 77 72` (asosiy, WhatsApp) va
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet
