@@ -680,6 +680,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   niqob «kompozitsiya alfa». Natija = egasi bergan sahna (oq plitkalarda naqsh bor). O'lchamlari hali noma'lum («уточняется»).
   PDF: `scripts/pdf/fix10-2026-11-30.py` (out9 → out10) — Сланец beti nusxasidan №005 bet, keyingi barcha model/bet raqamlari +1 (Вегас 2 = №121,
   129 bet; raqam glifi shriftda bo'lmasa — Терраццо — qatlam bilan), «Коллекция 2027» 17 katakcha (qizil katak 1 ustun). Bosilgan nusxalarda №005 dan boshlab raqamlar farq qiladi.
+- **Сланец olib tashlandi (2026-12-01, egasi: «bizda bunday model yo'q»)**: saytda `retire: {"slanets": null}`
+  (`scripts/catalog-add-2026-12-01-z-slanets.json`, 301 → bo'lim); PDF'da 10-bet o'chirildi, Лабиринт №007 dan boshlab model va bet raqamlari −1
+  (Вегас 2 = №120, **128 bet**), «Коллекция 2027» — 16 katakcha (qizil katak 2 ustun): `scripts/pdf/fix12-2026-12-01.py` (out10 → out12).
+  Terratsso raqami fix10 qatlamida edi — eski qatlam olib, yangisi qo'yiladi. Altay (6 katakli) o'rniga kelishi kutilmoqda (rasm/o'lcham yo'q).
+  Национал 3 o'lchamlari (egasi, 2026-12-01): A 300×300 · Б 170×170 · В 200×170 — sayt `catalog-add-2026-12-01-z-natsional-3.json` (patch),
+  PDF 8-bet `scripts/pdf/fix13-2026-12-01.py` (out12 → out13, qatlam). Qalinlik va 1 m² dagi soni hali yo'q.
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan

@@ -254,8 +254,46 @@
    },
    "note": null,
    "kg": null,
-   "molds": [],
-   "tiles": [],
+   "molds": [
+    {
+     "l": "A",
+     "size": "300×300",
+     "depth": null,
+     "g": null
+    },
+    {
+     "l": "B",
+     "size": "170×170",
+     "depth": null,
+     "g": null
+    },
+    {
+     "l": "V",
+     "size": "200×170",
+     "depth": null,
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "300×300",
+     "per": null,
+     "cap": null
+    },
+    {
+     "l": "B",
+     "size": "170×170",
+     "per": null,
+     "cap": null
+    },
+    {
+     "l": "V",
+     "size": "200×170",
+     "per": null,
+     "cap": null
+    }
+   ],
    "specs": [],
    "sizeEstimated": false,
    "images": {
@@ -331,36 +369,6 @@
     "sceneSm": "/catalog/2027/trotuar-qrim-valday-sayani-scene-sm.webp",
     "molds": {
      "A": "/catalog/2027/trotuar-qrim-valday-sayani-mold-a.webp"
-    },
-    "tiles": {}
-   }
-  },
-  {
-   "key": "slanets",
-   "code": null,
-   "slug": "slanets",
-   "section": "trotuar",
-   "name": {
-    "uz": "Slanets",
-    "ru": "Сланец",
-    "en": "Slate"
-   },
-   "subtitle": {
-    "uz": "3 qolip to‘plami",
-    "ru": "Комплект из 3 форм",
-    "en": "Set of 3 molds"
-   },
-   "note": null,
-   "kg": null,
-   "molds": [],
-   "tiles": [],
-   "specs": [],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/trotuar-slanets-scene.webp",
-    "sceneSm": "/catalog/2027/trotuar-slanets-scene-sm.webp",
-    "molds": {
-     "A": "/catalog/2027/trotuar-slanets-mold-a.webp"
     },
     "tiles": {}
    }

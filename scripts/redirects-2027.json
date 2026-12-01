@@ -752,6 +752,21 @@
    "statusCode": 301
   },
   {
+   "source": "/uz/catalog/paving/slanets",
+   "destination": "/uz/catalog/paving",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/paving/slanets",
+   "destination": "/ru/catalog/paving",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/paving/slanets",
+   "destination": "/en/catalog/paving",
+   "statusCode": 301
+  },
+  {
    "source": "/uz/product/g001-floriya",
    "destination": "/uz/catalog/paving/15-floriya",
    "statusCode": 301

@@ -1,0 +1,7 @@
+{
+  "comment": "2026-12-01, egasi: «Сланец» — SPS da bunday model yo'q (bosma katalogga xato kiritilgan). Statik katalogdan va bazadan chiqadi (archived), sahifasi 301 bilan bo'lim sahifasiga. PDF'da ham olib tashlandi (scripts/pdf/fix12-2026-12-01.py).",
+  "add": [],
+  "retire": {
+    "slanets": null
+  }
+}

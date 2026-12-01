@@ -1311,16 +1311,6 @@
   "sha": "4d574aeb2e914668",
   "defringe": "soya→alfa"
  },
- "trotuar-slanets-mold-a": {
-  "src": "media-src/live/slanets-qolip.jpg",
-  "status": "fallback",
-  "method": "floodfill fuzz 14%",
-  "cover": 0.5028,
-  "edge": 0.0,
-  "note": "",
-  "sha": "a6b6cb42e1fba67f",
-  "defringe": "soya→alfa"
- },
  "trotuar-taktil-chiziq-30-30-mold-a": {
   "src": "media-src/live/taktil-chiziq-30-30-qolip.jpg",
   "status": "fallback",

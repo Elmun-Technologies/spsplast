@@ -4,7 +4,7 @@
 import sys, os, subprocess
 VAR = sys.argv[1]
 SITE = 'spsplast.uz'
-NV = ['АНТАРА', 'АНТАРА 2', 'НАЦИОНАЛ 1', 'НАЦИОНАЛ 2', 'НАЦИОНАЛ 3', 'КРЫМ · ВАЛДАЙ · САЯНЫ', 'СЛАНЕЦ', 'ЛАБИРИНТ', 'ДОРОЖКА КРУГЛАЯ',
+NV = ['АНТАРА', 'АНТАРА 2', 'НАЦИОНАЛ 1', 'НАЦИОНАЛ 2', 'НАЦИОНАЛ 3', 'КРЫМ · ВАЛДАЙ · САЯНЫ', 'ЛАБИРИНТ', 'ДОРОЖКА КРУГЛАЯ',
       'ДОРОЖКА ПОЛОСА', 'ПЛЕТЁНКА', 'ПАРКЕТ', 'СПИЛ ДЕРЕВА', 'КАДАМ', 'БОРДЮР ВЕРСАЧЕ', 'БОРДЮР ВЕРСАЧЕ СЕТКА', 'ТЕРРАЦЦО']
 TAB = '<div class="nt{c}"><s>{a}</s><b>2027</b><u>КОЛЛЕКЦИЯ</u></div>'
 
@@ -31,7 +31,7 @@ about = f'''<section class="pg ab"><div class="ab-l"><div class="kick">О КОМ
 <div><i>03</i><b>Под ваш проект</b><p>Изготовим форму по вашему образцу или чертежу.</p></div></div>
 <div class="ab-ex"><span>ЭКСПОРТ В 8 СТРАН</span>{EXPORT}</div></div></section>'''
 
-NVIMG = [1, 2, 3, 4, 18] + list(range(6, 18))   # 18 = Национал 3 (2026-11-30)   # nvNN.jpg — eski tartib (05 = Rim, olib tashlandi 2026-11-26)
+NVIMG = [1, 2, 3, 4, 18, 6] + list(range(8, 18))   # 07 = Сланец — olib tashlandi (egasi, 2026-12-01: bunday model yo'q)   # 18 = Национал 3 (2026-11-30)   # nvNN.jpg — eski tartib (05 = Rim, olib tashlandi 2026-11-26)
 cells = ''.join(f'<div class="cc"><img src="{VAR}/nv{NVIMG[i - 1]:02d}.jpg"><em>№ {i:03d}</em><b>{n}</b></div>' for i, n in enumerate(NV, 1))
 coll = f'''<section class="pg co"><div class="co-l"><div class="kick">НОВИНКИ</div><h2 class="co-h">Коллекция<br><span>2027</span></h2>
 <p class="co-p">Новые формы сезона — в начале каталога: национальные орнаменты, плиты крупного формата, тактильная плитка и бордюры.</p>
@@ -143,8 +143,8 @@ img{display:block}
 .cc img{width:100%;height:29.5mm;object-fit:cover}
 .cc em{display:block;line-height:1;font-style:normal;font-size:4.1pt;font-weight:700;letter-spacing:.12em;color:#E5262A;margin-top:1.5mm}
 .cc b{display:block;font-size:4.6pt;line-height:1.25;font-weight:700;letter-spacing:.06em;margin-top:.6mm;height:4.2mm}
-.cc-r{background:#E5262A;height:29.5mm;padding:3mm 2.4mm;position:relative}
-.cc-r b{font-size:5.6pt;line-height:1.18;letter-spacing:0;font-weight:800;margin:0;height:auto}
+.cc-r{background:#E5262A;height:29.5mm;padding:3mm 2.4mm;position:relative;grid-column:span 2}
+.cc-r b{font-size:6.6pt;line-height:1.18;letter-spacing:0;font-weight:800;margin:0;height:auto}
 .cc-r span{position:absolute;left:2.4mm;bottom:1.6mm;font-size:11pt;font-weight:600}
 /* buyurtma */
 .od-l{position:absolute;left:0;top:0;width:126mm;height:148mm;padding:13mm 0 0 12mm}
