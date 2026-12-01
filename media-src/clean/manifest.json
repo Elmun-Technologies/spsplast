@@ -1028,6 +1028,16 @@
   "sha": "539cfab4546caeb2",
   "defringe": "soya→alfa"
  },
+ "trotuar-altay-mold-a": {
+  "src": "media-src/live/altay-qolip.jpg",
+  "defringe": "soya→alfa",
+  "status": "fallback",
+  "method": "floodfill fuzz 14%",
+  "cover": 0.7332,
+  "edge": 0.0,
+  "note": "",
+  "sha": "79678b0f0902ef93"
+ },
  "trotuar-antara-1-mold-a": {
   "src": "media-src/live/antara-1-qolip.jpg",
   "status": "fallback",

@@ -14,6 +14,54 @@
  ],
  "models": [
   {
+   "key": "altay",
+   "code": null,
+   "slug": "altay",
+   "section": "trotuar",
+   "name": {
+    "uz": "Altay",
+    "ru": "Алтай",
+    "en": "Altay"
+   },
+   "subtitle": {
+    "uz": "Tabiiy tosh fakturasi · 9 katak",
+    "ru": "Фактура натурального камня · 9 ячеек",
+    "en": "Natural stone texture · 9 cavities"
+   },
+   "note": {
+    "uz": "Yuzasi yengil relyefli tabiiy tosh fakturasi. Klassik bruschatka formati, 40 mm qalinlik: bitta qolipda 9 dona, 1 m² ga 6 qolip. Yo‘lak, hovli, terrasa va avtoturargohlar uchun.",
+    "ru": "Фактура натурального камня с лёгким рельефом поверхности. Классический формат брусчатки толщиной 40 мм: 9 кирпичиков в одной форме, 6 форм на 1 м². Для дорожек, дворов, террас и парковочных зон.",
+    "en": "Natural stone texture with a light surface relief. Classic paver format, 40 mm thick: 9 pavers per mold, 6 molds per m². For paths, yards, terraces and parking areas."
+   },
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": "200×100×40",
+     "depth": "40",
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "200×100×40",
+     "per": "6",
+     "cap": 9
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/trotuar-altay-scene.webp",
+    "sceneSm": "/catalog/2027/trotuar-altay-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/trotuar-altay-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
    "key": "oltiburchak-galka",
    "code": null,
    "slug": "oltiburchak-galka",
@@ -775,9 +823,9 @@
    "slug": "terratsso-1",
    "section": "trotuar",
    "name": {
-    "uz": "Terratsso №1",
-    "ru": "Терраццо №1",
-    "en": "Terrazzo No. 1"
+    "uz": "Terratsso 40×40",
+    "ru": "Терраццо 40×40",
+    "en": "Terrazzo 40×40"
    },
    "subtitle": {
     "uz": null,
@@ -819,9 +867,9 @@
    "slug": "terratsso-2",
    "section": "trotuar",
    "name": {
-    "uz": "Terratsso №2",
-    "ru": "Терраццо №2",
-    "en": "Terrazzo No. 2"
+    "uz": "Terratsso 40×20",
+    "ru": "Терраццо 40×20",
+    "en": "Terrazzo 40×20"
    },
    "subtitle": {
     "uz": null,
@@ -863,9 +911,9 @@
    "slug": "terratsso-3",
    "section": "trotuar",
    "name": {
-    "uz": "Terratsso №3",
-    "ru": "Терраццо №3",
-    "en": "Terrazzo No. 3"
+    "uz": "Terratsso 20×20",
+    "ru": "Терраццо 20×20",
+    "en": "Terrazzo 20×20"
    },
    "subtitle": {
     "uz": null,
