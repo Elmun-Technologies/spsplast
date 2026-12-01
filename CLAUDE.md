@@ -686,6 +686,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   Terratsso raqami fix10 qatlamida edi — eski qatlam olib, yangisi qo'yiladi. Altay (6 katakli) o'rniga kelishi kutilmoqda (rasm/o'lcham yo'q).
   Национал 3 o'lchamlari (egasi, 2026-12-01): A 300×300 · Б 170×170 · В 200×170 — sayt `catalog-add-2026-12-01-z-natsional-3.json` (patch),
   PDF 8-bet `scripts/pdf/fix13-2026-12-01.py` (out12 → out13, qatlam). Qalinlik va 1 m² dagi soni hali yo'q.
+- **Миллион (2026-12-01, egasi)**: «Национал 3» ning haqiqiy nomi — **Миллион** (uz/en Million). Slug `natsional-3` o'zgarmagan (fayl nomlari
+  ham), nom `scripts/catalog-add-2026-12-01-z-million.json` (`patch`). PDF: 8-bet sarlavha/yorliq qatlami va 3-bet «Коллекция 2027» katakchasi —
+  `fix15-2026-12-01.py` (out14 → out15), `pages9` `NV` ro'yxati.
 - **Telefonlar (2026-12-01, egasi)**: `+998 33 338 77 72` ishlatilmaydi. Savdo raqamlari faqat `+998 98 300 77 72` (asosiy, WhatsApp) va
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet
