@@ -690,6 +690,18 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet
   (`fix-telefon-fasad-2026-12-01.py`: qator o'chadi, pastdagilar ko'tariladi, «spsplast.com» → «spsplast.uz»). Test: `tests/foundation2027.test.js`.
+- **Fasad kataloglari — raqamsiz, .uz, haqiqiy dekor qoliplari (2026-12-02, `scripts/pdf/fasad-2026-12-02/`, README)**: ikkala fasad
+  PDF'ida (qolip 72 bet, «FASAD MAHSULOT» 108 bet) model raqamlari «№ 0NN» yo'q (logo raqam o'rniga — o'ng chetga, chap yarim rastrda),
+  mundarijada ham; «spsplast.com» → «spsplast.uz» (matn glif darajasida — Chromium Type3 gliflari + `donor.pdf`, pdftotext toza),
+  barcha QR → `https://spsplast.uz/...`; vaqtinchalik `spsplast.2.29.137.243.sslip.io` QR'lari (qolip 70–72, mahsulot 3, 6, 105–108)
+  sayt sahifalariga; mahsulot katalogidagi QR osti «SPSPLAST.COM» (katta harf, 80 bet) ham .uz. Orqa muqovadagi «Chaos Corona» yozuvi olindi.
+  **Dekor qoliplari (2-o'tish, `rerender/`, README jadvali)**: egasining suratlari faqat NAMUNA — betga surat qo'ymang (egasi rad etdi:
+  «o'zim ham qo'ya olardim», yaltirash qolgan). FSD-001/002 asl dizayner renderi (STL) haqiqiy qolipga mos — qaytarildi; FSD-008
+  (olti burchakli piramida chuqurcha, 34,6 mm qadam) va FSD-016 (6 qator 2·3·2·2·3·2, pona yuzli g'isht) suratlardan o'lchanib qayta
+  qurildi va katalog uslubida render qilindi (qolip beti, ИЗДЕЛИЕ, sahna, mahsulot katalogi p41/p49, sayt rasmlari, 3D GLB). IMG_3928–3930 dagi g'isht
+  qolipida «KORUN PLAST» belgisi bor — boshqa ishlab chiqaruvchi, ishlatilmadi. Veb nusxalar: qolip `--max 1900 --q 80`, mahsulot
+  `--max 1800 --q 80` (ikkalasi ~38 MB). Tayyor mahsulot kartochka rasmi (`tayyor-*-scene.webp`) 1100 → 2000 px gacha
+  (`scripts/extract/ready_hires_2026_12_02.py`, fayl nomi o'zgarmagan → baza sync kerak emas).
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan
