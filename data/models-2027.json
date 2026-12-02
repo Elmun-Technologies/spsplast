@@ -8272,9 +8272,9 @@
    "slug": "s02-skameyka-oyogi-2",
    "section": "skameyka",
    "name": {
-    "uz": "Skameyka oyog‘i 2",
-    "ru": "Ножка скамейки 2",
-    "en": "Bench leg 2"
+    "uz": "Skameyka yon qismi «Klassik»",
+    "ru": "Боковина скамейки «Классик»",
+    "en": "Bench side «Classic»"
    },
    "subtitle": {
     "uz": null,
@@ -8360,9 +8360,9 @@
    "slug": "s04-skameyka-oyogi-4",
    "section": "skameyka",
    "name": {
-    "uz": "Skameyka oyog‘i 4",
-    "ru": "Ножка скамейки 4",
-    "en": "Bench leg 4"
+    "uz": "Skameyka yon qismi «Usimlik»",
+    "ru": "Боковина скамейки «Усимлик»",
+    "en": "Bench side «Usimlik»"
    },
    "subtitle": {
     "uz": null,
@@ -8392,11 +8392,9 @@
     "scene": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-qolip.webp"
+     "A": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-mold-a.webp"
     },
-    "tiles": {
-     "A": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-mahsulot.webp"
-    }
+    "tiles": {}
    }
   },
   {
@@ -8491,9 +8489,9 @@
    "slug": "s07-skameyka-oyogi-7",
    "section": "skameyka",
    "name": {
-    "uz": "Skameyka oyog‘i 7",
-    "ru": "Ножка скамейки 7",
-    "en": "Bench leg 7"
+    "uz": "Skameyka yon qismi «Panjara»",
+    "ru": "Боковина скамейки «Панжара»",
+    "en": "Bench side «Panjara»"
    },
    "subtitle": {
     "uz": null,
@@ -8523,11 +8521,9 @@
     "scene": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-scene-3d.webp",
     "sceneSm": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-qolip.webp"
+     "A": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-mold-a.webp"
     },
-    "tiles": {
-     "A": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-mahsulot-3d.webp"
-    }
+    "tiles": {}
    }
   },
   {
@@ -16749,7 +16745,7 @@
     "scene": "/catalog/2027/skameyka-skameyka-royal-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-skameyka-royal-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-skameyka-royal-qolip.webp"
+     "A": "/catalog/2027/skameyka-skameyka-royal-mold-a.webp"
     },
     "tiles": {
      "A": "/catalog/2027/skameyka-skameyka-royal-mahsulot.webp"
@@ -16863,7 +16859,7 @@
     "scene": "/catalog/2027/skameyka-skameyka-komfort-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-skameyka-komfort-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-skameyka-komfort-qolip.webp"
+     "A": "/catalog/2027/skameyka-skameyka-komfort-mold-a.webp"
     },
     "tiles": {
      "A": "/catalog/2027/skameyka-skameyka-komfort-mahsulot.webp"
@@ -16977,7 +16973,7 @@
     "scene": "/catalog/2027/skameyka-skameyka-modern-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-skameyka-modern-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-skameyka-modern-qolip.webp"
+     "A": "/catalog/2027/skameyka-skameyka-modern-mold-a.webp"
     },
     "tiles": {
      "A": "/catalog/2027/skameyka-skameyka-modern-mahsulot.webp"

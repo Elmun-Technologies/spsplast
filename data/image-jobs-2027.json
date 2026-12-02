@@ -1690,6 +1690,30 @@
   "kind": "live"
  },
  {
+  "src": "media-src/live/s04-skameyka-oyogi-4-qolip.jpg",
+  "dst": "public/catalog/2027/skameyka-s04-skameyka-oyogi-4-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/s04-skameyka-oyogi-4-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-s04-skameyka-oyogi-4-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/s04-skameyka-oyogi-4-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-s04-skameyka-oyogi-4-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/s07-skameyka-oyogi-7-qolip.jpg",
+  "dst": "public/catalog/2027/skameyka-s07-skameyka-oyogi-7-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
   "src": "media-src/live/Z01-qolip.jpg",
   "dst": "public/catalog/2027/zabor-z01-yevrozabor-okovka-mold-a.webp",
   "w": 1200,
@@ -2094,6 +2118,60 @@
  {
   "src": "media-src/live/sahara-aleya-sahna.jpg",
   "dst": "public/catalog/2027/trotuar-sahara-aleya-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-royal-qolip.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-royal-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-royal-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-royal-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-royal-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-royal-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-komfort-qolip.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-komfort-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-komfort-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-komfort-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-komfort-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-komfort-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-modern-qolip.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-modern-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-modern-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-modern-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-modern-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-modern-scene-sm.webp",
   "w": 720,
   "kind": "live"
  },

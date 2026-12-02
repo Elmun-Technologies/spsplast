@@ -401,14 +401,12 @@
  ],
  "refresh": {
   "z03-yevrozabor-reykalar": {
-   "images": {
-    "scene": "/catalog/2027/zabor-z03-yevrozabor-reykalar-scene.webp",
-    "sceneSm": "/catalog/2027/zabor-z03-yevrozabor-reykalar-scene-sm.webp",
-    "molds": {
-     "A": "/catalog/2027/zabor-z03-yevrozabor-reykalar-mold-a.webp"
-    },
-    "tiles": {}
-   }
+   "scene": "/catalog/2027/zabor-z03-yevrozabor-reykalar-scene.webp",
+   "sceneSm": "/catalog/2027/zabor-z03-yevrozabor-reykalar-scene-sm.webp",
+   "molds": {
+    "A": "/catalog/2027/zabor-z03-yevrozabor-reykalar-mold-a.webp"
+   },
+   "tiles": {}
   }
  }
 }
