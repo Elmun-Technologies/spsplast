@@ -4,10 +4,8 @@ W,H=4000,1096; INS=30
 for p in sorted(glob.glob(src+'/*.png')):
     n=os.path.basename(p)[:-4]
     if n=='kirpich_rect2_qora': continue
-    im=cv2.imread(p)
-    h,w=im.shape[:2]
-    im=im[int(INS*h/1096):h-int(INS*h/1096), INS:w-INS]
-    im=cv2.resize(im,(W,H),interpolation=cv2.INTER_LANCZOS4)
+    im=cv2.imread(p)                     # r1d: allaqachon qirqilgan, 4000x1096, soya tasmasi olingan
+    if n.endswith('_qora'): im=cv2.imread(p.replace('/r1d/','/r3/').replace('r1d/','r3/'))  # tomchi/aks tozalangan
     if n=='milli_arka_qora': im=cv2.rotate(im,cv2.ROTATE_180)
     if n.endswith('_oq'):
         f=im.astype(np.float32)

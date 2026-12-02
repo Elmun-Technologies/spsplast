@@ -1,9 +1,10 @@
 import cv2,numpy as np,sys
 def bcast(im):
-    g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY).astype(np.float32)
+    g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY)
+    g=cv2.medianBlur(g,7).astype(np.float32)   # yaltiroq qora sirt: tirnalish/aks chiziqlari relyef emas
     k=cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(25,25))
     base=cv2.GaussianBlur(cv2.morphologyEx(g,cv2.MORPH_OPEN,k),(0,0),20)
-    hp=cv2.GaussianBlur(g-base,(0,0),1.2)
+    hp=cv2.GaussianBlur(g-base,(0,0),2.0)
     hp=np.clip(hp/np.percentile(hp,99.5),0,1)
     sh=0.90+1.0*hp-0.5*cv2.GaussianBlur(hp,(0,0),5)
     h,w=g.shape; r=np.random.default_rng(3)
@@ -13,8 +14,8 @@ def bcast(im):
     return np.clip(lum[...,None]*np.array([168,174,178],np.float32),0,255).astype(np.uint8)
 im=cv2.imread('/home/claude/agent/zb/r2/kirpich_rect_qora.png')
 c=bcast(cv2.flip(im,0))
-# cavity crop measured from cast run: L163 R3904 T83 B984 (on flipped)
-c=c[83+6:984-6,163+6:3904-6]
+# r2 (clean.py) endi r3 asosida, 4000x1096
+c=c[(1096-1075)+4:(1096-78)-8, 25+8:3895-8]   # qolip bo‘shlig‘i r3 da: L25 T78 R3895 B1075 (vertikal aksdan keyin)
 cv2.imwrite('/home/claude/agent/zb/cast/kirpich_rect_qora.png',cv2.resize(c,(3800,1000),interpolation=cv2.INTER_LANCZOS4))
 # arka: arch up, mirrored horizontally
 im=cv2.imread('/home/claude/agent/zb/r2/milli_arka_qora.png')

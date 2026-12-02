@@ -1,7 +1,7 @@
 import cv2,numpy as np,sys
 name=sys.argv[1]; out=sys.argv[2]; ang=float(sys.argv[3]) if len(sys.argv)>3 else -24
-im=cv2.imread(f'/home/claude/agent/zb/r2/{name}.png')
-if name=='milli_arka_qora': im=cv2.flip(im,0)
+im=cv2.imread(f'/home/claude/agent/zb/r3/{name}.png')
+pass
 h,w=im.shape[:2]
 # rounded-corner alpha
 a=np.zeros((h,w),np.uint8); r=45
