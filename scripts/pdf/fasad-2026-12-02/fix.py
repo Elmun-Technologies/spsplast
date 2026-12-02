@@ -1,6 +1,7 @@
 # Fasad catalogs fix (2026-12-02): model numbers off + logo to the right, spsplast.com -> spsplast.uz (text + QR),
-# temporary sslip QR -> real site URLs, contents page without model numbers, decor mold photos (qolip), render stamp off.
-# usage: fixfasad.py qolip|mahsulot <in.pdf> <out.pdf> <donor.pdf> [decor_dir]
+# temporary sslip QR -> real site URLs, contents page without model numbers, render stamp off.
+# Decor pages (FSD-001/002/008/016): rerender/ (accurate renders; the raw phone photos are no longer pasted).
+# usage: fix.py qolip|mahsulot <in.pdf> <out.pdf> <donor.pdf>
 import sys, re, io, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, pikepdf, qrcode
@@ -24,7 +25,7 @@ def put_jpeg(xo, im):
     xo.Width, xo.Height = im.size
 
 # ---------- 1. text: domain + «Номер модели» ----------
-PAIRS = [('spsplast.com', 'spsplast.uz'), ('Номер модели указан', 'Код модели указан')]
+PAIRS = [('spsplast.com', 'spsplast.uz'), ('SPSPLAST.COM', 'SPSPLAST.UZ'), ('Номер модели указан', 'Код модели указан')]
 for pn, pg in enumerate(pdf.pages, 1):
     for obj, res, _ in ptxt.containers(pg):
         n = glyphs.edit_container(pdf, obj, res, lib, PAIRS)
@@ -118,11 +119,6 @@ def move_logo(im, right_px):
     out[y0:y1, nx0:nx1] = clean[y0:y1, nx0:nx1] * (1 - alpha[:, :, None]) + 255 * alpha[:, :, None]
     return Image.fromarray(np.clip(out, 0, 255).round().astype(np.uint8)), (P, best[0], dx, hb)
 
-DECOR = {}
-if KIND == 'qolip' and DEC:
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    import decor
-    DECOR = {23: ('m_fsd001.jpg', 0.88, True), 25: ('m_fsd002.jpg', 0.88, True), 30: ('m_fsd008.jpg', 0.88, False), 38: ('m_fsd016.jpg', 0.72, False)}
 
 rights = []
 model_pages = []
@@ -154,10 +150,6 @@ for pn in model_pages:
     xo = big[0]
     im = PdfImage(xo).as_pil_image().convert('RGB')
     im2, info = move_logo(im, RIGHT_PT * PXPT)
-    if pn in DECOR:
-        f, fw, wb = DECOR[pn]
-        im2 = decor.compose(im2, os.path.join(DEC, f), fw, wb, 0.72)
-        log.append(f'p{pn}: decor mold photo {f}')
     put_jpeg(xo, im2)
     log.append(f'p{pn}: number+№ removed, logo moved {info}')
 

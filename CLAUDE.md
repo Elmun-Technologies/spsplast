@@ -694,8 +694,11 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   PDF'ida (qolip 72 bet, «FASAD MAHSULOT» 108 bet) model raqamlari «№ 0NN» yo'q (logo raqam o'rniga — o'ng chetga, chap yarim rastrda),
   mundarijada ham; «spsplast.com» → «spsplast.uz» (matn glif darajasida — Chromium Type3 gliflari + `donor.pdf`, pdftotext toza),
   barcha QR → `https://spsplast.uz/...`; vaqtinchalik `spsplast.2.29.137.243.sslip.io` QR'lari (qolip 70–72, mahsulot 3, 6, 105–108)
-  sayt sahifalariga. Qolip katalogida FSD-001/002/008/016 betlarida 3D render o'rniga egasining haqiqiy qolip surati (Drive,
-  2026-12-01; perspektiva to'g'rilangan, AI yo'q), orqa muqovadagi «Chaos Corona» render yozuvi olindi. IMG_3928–3930 dagi g'isht
+  sayt sahifalariga; mahsulot katalogidagi QR osti «SPSPLAST.COM» (katta harf, 80 bet) ham .uz. Orqa muqovadagi «Chaos Corona» yozuvi olindi.
+  **Dekor qoliplari (2-o'tish, `rerender/`, README jadvali)**: egasining suratlari faqat NAMUNA — betga surat qo'ymang (egasi rad etdi:
+  «o'zim ham qo'ya olardim», yaltirash qolgan). FSD-001/002 asl dizayner renderi (STL) haqiqiy qolipga mos — qaytarildi; FSD-008
+  (olti burchakli piramida chuqurcha, 34,6 mm qadam) va FSD-016 (6 qator 2·3·2·2·3·2, pona yuzli g'isht) suratlardan o'lchanib qayta
+  qurildi va katalog uslubida render qilindi (qolip beti, ИЗДЕЛИЕ, sahna, mahsulot katalogi p41/p49, sayt rasmlari, 3D GLB). IMG_3928–3930 dagi g'isht
   qolipida «KORUN PLAST» belgisi bor — boshqa ishlab chiqaruvchi, ishlatilmadi. Veb nusxalar: qolip `--max 1900 --q 80`, mahsulot
   `--max 1800 --q 80` (ikkalasi ~38 MB). Tayyor mahsulot kartochka rasmi (`tayyor-*-scene.webp`) 1100 → 2000 px gacha
   (`scripts/extract/ready_hires_2026_12_02.py`, fayl nomi o'zgarmagan → baza sync kerak emas).
