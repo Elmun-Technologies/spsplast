@@ -1,7 +1,9 @@
-# Yevrozabor qoliplari katalogi (2026-12-01): fasad qolip katalogi uslubida, A4 yotiq. VAR = max | web
+# Yevrozabor va skameyka qoliplari katalogi (2026-12-02): fasad qolip katalogi uslubida, A4 yotiq. VAR = max | web
+# 2026-12-02, egasi: alohida skameyka katalogi yo'q — skameyka qoliplari shu katalogda (6 model, zavoddagi asl suratlar).
 import sys, os, subprocess, qrcode, cv2
 VAR=sys.argv[1]; Z='/home/claude/agent/zb'; D=f'{Z}/cat/{VAR}'; os.makedirs(D,exist_ok=True)
-SITE='spsplast.uz'; COL='#3E535C'
+SITE='spsplast.uz'; COL='#3E535C'; COLB='#5E4C3E'
+K='/home/claude/agent/skw'
 EXPORT='Россия · Казахстан · Беларусь · Кыргызстан · Таджикистан · Азербайджан · Армения · Грузия · Афганистан'
 # key, RU name, uz/latin label for chip, slug, scheme(highlight rows top->bottom), material, code
 M=[
@@ -16,21 +18,33 @@ M=[
  ('reyka_oq','Рейки','reyka','z03-yevrozabor-reykalar','1111','Полипропилен · АБС','Z03'),
  ('qoya_tosh_oq','Каменные блоки','qoya_tosh','yevrozabor-tosh-bloklar','1111','Полипропилен · АБС',''),
 ]
+# skameyka: key, RU nomi, slug, kod, tavsif (bosma skameyka katalogidan), o'lcham (sayt ma'lumoti; yo'q bo'lsa — qator chiqmaydi)
+B=[
+ ('klassik','Классик','s02-skameyka-oyogi-2','S02','Акантовый орнамент в двойной рамке, розетки на ножках и на спинке. Под волнообразное сиденье.','760×800'),
+ ('usimlik','Усимлик','s04-skameyka-oyogi-4','S04','Плотная растительная вязь по всей боковине, двойной кант по контуру. Под волнообразное сиденье.','780×800'),
+ ('panjara','Панжара','s07-skameyka-oyogi-7','S07','Ромбическая решётка в центре, завитки и волюты на ножках и на спинке.','730×800'),
+ ('royal','Роял','skameyka-royal','','Высокая спинка и подлокотник в одной отливке. Крупный лиственный орнамент, жемчужный пояс по краю.',None),
+ ('komfort','Комфорт','skameyka-komfort','','Боковина с подлокотником и сквозным проёмом. Орнамент по всему контуру ножек и спинки.',None),
+ ('modern','Модерн','skameyka-modern','','Z-образная боковина без передней ножки. Национальный орнамент по контуру, гладкое поле в центре.',None),
+]
 def img(src,dst,w,q):
     im=cv2.imread(src); h=int(im.shape[0]*w/im.shape[1]) if im.shape[1]>w else im.shape[0]
     if im.shape[1]>w: im=cv2.resize(im,(w,h),interpolation=cv2.INTER_AREA)
     cv2.imwrite(dst,im,[cv2.IMWRITE_JPEG_QUALITY,q]); return os.path.basename(dst)
-SW,TW,IW,Q=(1800,1600,900,95) if VAR=='max' else (1150,1000,560,84)
+SW,TW,IW,Q=(2400,1600,900,95) if VAR=='max' else (1400,1100,600,86)
 def qr(url,dst):
     q=qrcode.QRCode(border=0,box_size=12,error_correction=qrcode.constants.ERROR_CORRECT_M); q.add_data(url); q.make()
     q.make_image(fill_color='#17171a',back_color='white').save(dst)
 for k,n,s,slug,*_ in M:
-    img(f'{Z}/sc/{s}.jpg',f'{D}/sc-{s}.jpg',SW,Q); img(f'{Z}/studio/{k}.jpg',f'{D}/st-{k}.jpg',TW,Q)
+    img(f'{Z}/sc3/{s}.jpg',f'{D}/sc-{s}.jpg',SW,Q); img(f'{Z}/studio/{k}.jpg',f'{D}/st-{k}.jpg',TW,Q)
     img(f'{Z}/inset/{k}.jpg',f'{D}/in-{k}.jpg',IW,Q); qr(f'https://{SITE}/ru/catalog/fence/{slug}',f'{D}/qr-{s}.png')
     c=cv2.imread(f'{Z}/cast/{k}.png',cv2.IMREAD_UNCHANGED)
     if c.shape[2]==4:
         bg=c[...,:3].astype(float)*0+ [232,236,238]; a=c[...,3:]/255; c=(c[...,:3]*a+bg*(1-a)).astype('uint8')
     cv2.imwrite(f'{D}/ov-{s}.jpg',cv2.resize(c,(1400 if VAR=='max' else 800,int((1400 if VAR=='max' else 800)*c.shape[0]/c.shape[1])),interpolation=cv2.INTER_AREA),[cv2.IMWRITE_JPEG_QUALITY,Q])
+for k,n,slug,*_ in B:
+    img(f'{K}/sc/{k}.jpg',f'{D}/bsc-{k}.jpg',SW,Q); img(f'{K}/studio/{k}.jpg',f'{D}/bst-{k}.jpg',TW,Q)
+    qr(f'https://{SITE}/ru/catalog/bench/{slug}',f'{D}/bqr-{k}.png')
 for f in ['logo-white.png','logo.png','qwa.png','qtg.png','qsite.png']:
     subprocess.run(['cp',f'/tmp/pdfw/p9/max/{f}',D])
 img(f'/tmp/pdfw/p9/max/factory.jpg',f'{D}/factory.jpg',2400 if VAR=='max' else 1400,Q)
@@ -47,6 +61,12 @@ def scheme(h):
 <rect x="86" y="4" width="6" height="88" fill="#c9c3ba" stroke="#17171a" stroke-width=".6"/>{rows}
 <line x1="14" y1="98" x2="86" y2="98" stroke="#17171a" stroke-width=".4"/><text x="50" y="103" font-size="4.6" text-anchor="middle">1900</text>
 <line x1="96" y1="10" x2="96" y2="90" stroke="#17171a" stroke-width=".4"/><text x="98" y="52" font-size="4.2" transform="rotate(90 98 52)" text-anchor="middle">4 × 500</text></svg>'''
+def bench_svg(small=False):
+    # skameyka: ikki boковина (ajratilgan) + reykalar — sxema
+    col='#5E4C3E'
+    side=lambda x: f'<path d="M{x} 20 L{x+6} 20 L{x+8} 52 L{x+20} 52 L{x+22} 80 L{x+16} 80 L{x+14} 60 L{x+4} 60 L{x+2} 80 L{x-4} 80 L{x} 52 Z" fill="{col}" stroke="#17171a" stroke-width=".6"/>'
+    sl=''.join(f'<rect x="12" y="{y}" width="76" height="3.2" rx=".6" fill="#d9b48a" stroke="#17171a" stroke-width=".35"/>' for y in (22,27,32,37,49,54))
+    return f'<svg viewBox="0 0 100 92" class="sch">{sl}{side(14)}{side(72)}<text x="50" y="90" font-size="5" text-anchor="middle">2 боковины + рейки</text></svg>'
 FD='/tmp/pdfw/node_modules/@fontsource/inter/files'
 FACES=''.join(f"@font-face{{font-family:InterC;font-weight:{w};src:url(file://{FD}/inter-{sub}-{w}-normal.woff2) format('woff2');unicode-range:{ur}}}"
  for w in (400,500,600,700,800) for sub,ur in (('latin','U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2116,U+2192,U+00D7'),('cyrillic','U+0400-045F')))
@@ -100,40 +120,73 @@ html,body{font-family:InterC,sans-serif;-webkit-font-smoothing:antialiased;color
 .qrs{display:flex;gap:7mm;margin-top:9mm}.qrs div{width:24mm;text-align:center}.qrs img{width:24mm;background:#fff;padding:1.6mm;display:block}
 .qrs span{display:block;font-size:5pt;letter-spacing:.24em;color:#E5262A;font-weight:700;margin-top:2mm}.qrs b{display:block;font-size:6.6pt;font-weight:600;margin-top:1mm}
 .addr{position:absolute;left:13mm;bottom:14mm;font-size:8.4pt;line-height:1.5}.addr span{display:block;font-size:5pt;letter-spacing:.26em;color:#E5262A;font-weight:700;margin-bottom:1.4mm}
+
+.cvR img.t{position:absolute;left:0;top:0;width:100%;height:126mm;object-fit:cover}
+.cvR img.b{position:absolute;left:0;top:127.5mm;width:100%;height:82.5mm;object-fit:cover;object-position:50% 62%}
+.cvc{position:absolute;left:0;background:#E5262A;color:#fff;font-size:6.4pt;letter-spacing:.26em;font-weight:700;padding:2.1mm 5mm 2.1mm 6mm}
+.cvc.c1{top:112mm}.cvc.c2{top:196mm}
+.bp .hd,.bp .chip{background:'''+COLB+'''}
+.bp .sp{top:160mm;width:54mm}.bp .sp div{padding:1.2mm 0 1.7mm}.bp .sp b{font-size:8.2pt;margin-top:1mm}.bp .sp b.d{font-size:7pt;line-height:1.4;font-weight:500}
+.ovb .L{padding:16mm 14mm}.ovb .R{background:#1d1f22;padding:11mm 9mm}
+.bsk{width:62mm;margin-top:7mm;background:#F6F3EF;padding:3mm}.bsk .sch{width:100%;height:auto}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:4mm 4mm;height:100%}.bgrid div{position:relative}
+.bgrid img{width:100%;height:54mm;object-fit:cover;display:block}
+.bgrid b{position:absolute;left:0;bottom:0;background:'''+COLB+''';color:#fff;font-size:6pt;letter-spacing:.22em;padding:1.4mm 3mm;font-weight:700}
+.bgrid span{position:absolute;right:2mm;top:1.6mm;color:#fff;font-size:8pt;font-weight:800;opacity:.85}
+.ovb .pn{left:131mm}
 '''
 pages=[]
-pages.append(f'''<section class="pg cv"><div class="L"><img class="logo" src="logo-white.png"><div class="k2">ФОРМЫ ДЛЯ ЕВРОЗАБОРОВ</div><h1>КАТАЛОГ</h1>
-<p class="l">Пластиковые формы для бетонных панелей еврозабора — напрямую с завода в Ташкенте. Реальные формы с нашего производства.</p>
+# muqova: o'ngda zabor seksiyasi (yuqori) + haqiqiy skameyka surati (past)
+pages.append(f"""<section class="pg cv"><div class="L"><img class="logo" src="logo-white.png"><div class="k2">ФОРМЫ ДЛЯ ЕВРОЗАБОРОВ И САДОВЫХ СКАМЕЕК</div><h1>КАТАЛОГ</h1>
+<p class="l">Пластиковые формы для бетонных панелей еврозабора и боковин садовых скамеек — напрямую с завода в Ташкенте. Все формы в каталоге сфотографированы на нашем производстве.</p>
 <div class="facts"><div><b>20<em>лет</em></b><span>ОПЫТА</span></div><div><b>18 000<em>м²</em></b><span>В МЕСЯЦ</span></div><div><b>740+</b><span>ОБЪЕКТОВ</span></div><div><b>9<em>стран</em></b><span>ЭКСПОРТ</span></div></div>
-<div class="ex"><span>ЭКСПОРТ</span>{EXPORT}</div></div><div class="R"><img class="bg" src="sc-milli_arka.jpg"><div class="site">{SITE}</div></div></section>''')
-pages.append(f'''<section class="pg ab"><div class="L"><div class="kick">О КОМПАНИИ</div><h2 class="fh">Завод<br>в Ташкенте<i>.</i></h2>
+<div class="ex"><span>ЭКСПОРТ</span>{EXPORT}</div></div><div class="R cvR"><img class="t" src="sc-milli_arka.jpg"><img class="b" src="bsc-klassik.jpg"><div class="site">{SITE}</div>
+<div class="cvc c1">ЕВРОЗАБОРЫ</div><div class="cvc c2">САДОВЫЕ СКАМЕЙКИ</div></div></section>""")
+pages.append(f"""<section class="pg ab"><div class="L"><div class="kick">О КОМПАНИИ</div><h2 class="fh">Завод<br>в Ташкенте<i>.</i></h2>
 <p class="fp">Stone Profy Servise (SPS) 20 лет производит пластиковые формы для тротуарной плитки, фасадного декора, еврозаборов и малых архитектурных форм. Собственное производство из полипропилена (PP) и ABS-пластика: вы покупаете у завода, без посредников.</p>
 <div class="stats"><div><b>20<em>лет</em></b><span>ОПЫТА</span></div><div><b>18 000<em>м²</em></b><span>В МЕСЯЦ</span></div><div><b>740+</b><span>ОБЪЕКТОВ</span></div><div><b>9<em>стран</em></b><span>ЭКСПОРТ</span></div></div>
-<div class="cl"><div><i>01</i>Формы из полипропилена (PP) и ABS-пластика</div><div><i>02</i>Панель 500 мм по высоте, толщина 50 мм</div><div><i>03</i>Секция — 4 панели между бетонными столбами</div><div><i>04</i>Панели разных форм можно сочетать в одной секции</div></div></div>
-<div class="R"><img src="dsc128.jpg"><div class="t"><div class="kick">НА НАШЕМ ЗАВОДЕ</div><b>Формы на фото — с производства SPS</b><p>Все формы в каталоге сфотографированы на нашем заводе. Изображения забора на правых страницах построены по рельефу этих форм.</p>
-<div class="kick" style="margin-top:6mm">ЭКСПОРТ В 9 СТРАН</div><p style="margin-top:1.6mm">{EXPORT}</p></div></div></section>''')
+<div class="cl"><div><i>01</i>Формы из полипропилена (PP) и ABS-пластика</div><div><i>02</i>Еврозабор: панель 500 мм по высоте, толщина 50 мм, секция — 4 панели</div><div><i>03</i>Панели разных форм можно сочетать в одной секции</div><div><i>04</i>Скамейка: две бетонные боковины и деревянные рейки</div></div></div>
+<div class="R"><img src="dsc128.jpg"><div class="t"><div class="kick">НА НАШЕМ ЗАВОДЕ</div><b>Формы на фото — с производства SPS</b><p>Все формы в каталоге сфотографированы на нашем заводе. Изображения забора построены по рельефу этих форм; скамейки — фотографии готовых изделий из наших форм.</p>
+<div class="kick" style="margin-top:6mm">ЭКСПОРТ В 9 СТРАН</div><p style="margin-top:1.6mm">{EXPORT}</p></div></div></section>""")
 cells=''.join(f'<div><img src="ov-{s}.jpg"><b>{n.upper()}</b></div>' for k,n,s,*_ in M)
-pages.append(f'''<section class="pg ov"><div class="h"><div><div class="kick">МОДЕЛЬНЫЙ РЯД</div><h2 class="fh" style="margin-bottom:0">Формы для еврозаборов<i>.</i></h2></div>
-<p class="fp" style="width:95mm">Бетонные панели 500 мм с рельефом. Ниже — вид готовой панели из каждой формы.</p></div><div class="ovg">{cells}</div></section>''')
+pages.append(f"""<section class="pg ov"><div class="h"><div><div class="kick">РАЗДЕЛ 1 · МОДЕЛЬНЫЙ РЯД</div><h2 class="fh" style="margin-bottom:0">Формы для еврозаборов<i>.</i></h2></div>
+<p class="fp" style="width:95mm">Бетонные панели 500 мм с рельефом. Ниже — вид готовой панели из каждой формы.</p></div><div class="ovg">{cells}</div></section>""")
+pn=4
 for i,(k,n,s,slug,h,mat,code) in enumerate(M):
-    pn=4+i
     cd=f'<div class="cd">{code}</div>' if code else ''
-    pages.append(f'''<section class="pg"><div class="L"><div class="hd"><h2>{n.upper()}</h2><p>ЕВРОЗАБОР · ПАНЕЛЬ 500×1900</p>{cd}<img src="logo-white.png"></div>
+    pages.append(f"""<section class="pg"><div class="L"><div class="hd"><h2>{n.upper()}</h2><p>ЕВРОЗАБОР · ПАНЕЛЬ 500×1900</p>{cd}<img src="logo-white.png"></div>
 <img class="st" src="st-{k}.jpg"><div class="dv"></div><div class="sk"><span>Секция, мм</span>{scheme(h)}</div>
 <div class="sp"><div class="two"><div><span>РАЗМЕР, ММ</span><b>500×1900</b></div><div><span>ТОЛЩИНА</span><b>50 мм</b></div></div>
 <div><span>ИЗДЕЛИЕ</span><b>Бетонная панель еврозабора</b></div><div><span>МАТЕРИАЛ ФОРМЫ</span><b>{mat}</b></div></div>
 <div class="qr"><img src="qr-{s}.png"><span>НА САЙТЕ</span></div><div class="pn">{pn:03d}</div></div>
-<div class="R"><img class="bg" src="sc-{s}.jpg"><div class="chip">ЕВРОЗАБОР · {n.upper()}</div><div class="ins"><img src="in-{k}.jpg"><span>ПАНЕЛЬ</span></div></div></section>''')
-pages.append(f'''<section class="pg en"><div class="L"><div class="kick">ЗАКАЗ</div><h2 class="fh">Как заказать<br>формы<i>.</i></h2><div class="olist">
+<div class="R"><img class="bg" src="sc-{s}.jpg"><div class="chip">ЕВРОЗАБОР · {n.upper()}</div><div class="ins"><img src="in-{k}.jpg"><span>ПАНЕЛЬ</span></div></div></section>""")
+    pn+=1
+bc=''.join(f'<div><img src="bst-{k}.jpg"><b>{n.upper()}</b>{f"<span>{c}</span>" if c else ""}</div>' for k,n,slug,c,*_ in B)
+pages.append(f"""<section class="pg ovb"><div class="L"><div class="kick">РАЗДЕЛ 2 · МОДЕЛЬНЫЙ РЯД</div><h2 class="fh">Формы для садовых<br>скамеек<i>.</i></h2>
+<p class="fp">Форма отливает боковину скамейки из бетона. Скамейка собирается из двух одинаковых боковин и деревянных реек сиденья и спинки — рейки крепятся к боковинам болтами.</p>
+<div class="bsk">{bench_svg()}</div>
+<div class="cl" style="margin-top:6mm"><div><i>01</i>Две боковины на одну скамейку</div><div><i>02</i>Белый бетон — рельеф формы переходит на изделие без потерь</div><div><i>03</i>Длину скамейки задают рейки</div></div><div class="pn">{pn:03d}</div></div>
+<div class="R"><div class="bgrid">{bc}</div></div></section>""")
+pn+=1
+for k,n,slug,code,desc,size in B:
+    cd=f'<div class="cd">{code}</div>' if code else ''
+    sz=(f'<div class="two"><div><span>РАЗМЕР ФОРМЫ, ММ</span><b>{size}</b></div><div><span>ГЛУБИНА</span><b>60 мм</b></div></div>') if size else ''
+    pages.append(f"""<section class="pg bp"><div class="L"><div class="hd"><h2>{n.upper()}</h2><p>САДОВАЯ СКАМЕЙКА · БОКОВИНА</p>{cd}<img src="logo-white.png"></div>
+<img class="st" src="bst-{k}.jpg"><div class="dv"></div><div class="sk"><span>Скамейка</span>{bench_svg(True)}</div>
+<div class="sp">{sz}<div><span>ОПИСАНИЕ</span><b class="d">{desc}</b></div><div class="two"><div><span>ИЗДЕЛИЕ</span><b>Боковина · 2 шт.</b></div><div><span>ФОРМА</span><b>PP · ABS</b></div></div></div>
+<div class="qr"><img src="bqr-{k}.png"><span>НА САЙТЕ</span></div><div class="pn">{pn:03d}</div></div>
+<div class="R"><img class="bg" src="bsc-{k}.jpg"><div class="chip">{'ФОРМА' if k=='panjara' else 'СКАМЕЙКА'} · {n.upper()}</div></div></section>""")
+    pn+=1
+pages.append(f"""<section class="pg en"><div class="L"><div class="kick">ЗАКАЗ</div><h2 class="fh">Как заказать<br>формы<i>.</i></h2><div class="olist">
 <div><i>01</i><b>ВЫБЕРИТЕ МОДЕЛЬ</b><p>В каталоге или на сайте {SITE}. Название модели указано на каждой странице.</p></div>
-<div><i>02</i><b>ОСТАВЬТЕ ЗАЯВКУ</b><p>Позвоните или напишите в Telegram / WhatsApp. Назовите модели и длину забора — менеджер рассчитает количество форм и стоимость.</p></div>
+<div><i>02</i><b>ОСТАВЬТЕ ЗАЯВКУ</b><p>Позвоните или напишите в Telegram / WhatsApp. Назовите модели, длину забора или количество скамеек — менеджер рассчитает количество форм и стоимость.</p></div>
 <div><i>03</i><b>ОТГРУЗКА С ЗАВОДА</b><p>Формы комплектуются и отгружаются со склада в Ташкенте.</p></div>
 <div><i>04</i><b>ДОСТАВКА</b><p>По Узбекистану и в страны СНГ — с инвойсом и упаковочным листом.</p></div></div>
 <p class="note">Цены в каталоге не указаны: стоимость зависит от модели, материала формы и объёма заказа.</p></div>
 <div class="R"><img src="logo-white.png" style="height:13mm"><div class="kick" style="margin-top:9mm">КОНТАКТЫ</div><div class="big">+998 98 300 77 72</div><div class="sm">ОТДЕЛ ПРОДАЖ · ЗВОНОК И WHATSAPP</div>
 <div class="ctl"><div><b>+998 33 888 77 72</b><span>ПРОДАЖИ</span></div><div><b>+998 78 777 00 07</b><span>ОФИС</span></div><div><b>@spsplast.uz</b><span>INSTAGRAM</span></div></div>
 <div class="qrs"><div><img src="qwa.png"><span>WHATSAPP</span></div><div><img src="qtg.png"><span>TELEGRAM</span></div><div><img src="qsite.png"><span>САЙТ</span><b>{SITE}</b></div></div>
-<div class="addr"><span>АДРЕС ЗАВОДА</span>Ташкент, Учтепинский район, ул. Халка йули, 7A<br>Пн–Сб · 09:00–18:00</div></div></section>''')
+<div class="addr"><span>АДРЕС ЗАВОДА</span>Ташкент, Учтепинский район, ул. Халка йули, 7A<br>Пн–Сб · 09:00–18:00</div></div></section>""")
 html=f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(pages)}</body></html>'
 open(f'{D}/cat.html','w').write(html)
 js=f"""import {{ chromium }} from '/home/claude/spsplast/node_modules/playwright/index.mjs';

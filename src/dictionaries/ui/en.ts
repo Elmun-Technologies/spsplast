@@ -113,7 +113,7 @@ export const en: UiDictionary = {
     error: 'Could not open the flipbook. Download the PDF instead:',
     hint: 'Drag a corner or use the arrow keys',
     note: 'Catalogues are in Russian.',
-    tabs: { trotuar: 'Paving tiles', fasad: 'Facade molds', 'fasad-mahsulot': 'Ready facade products', skameyka: 'Benches and fence', yevrozabor: 'Euro fence molds' },
+    tabs: { trotuar: 'Paving tiles', fasad: 'Facade molds', 'fasad-mahsulot': 'Ready facade products', yevrozabor: 'Euro fences and benches' },
   },
   catalog: {
     found: 'models found',
