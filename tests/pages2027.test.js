@@ -113,8 +113,8 @@ test('5. Saytda `[...]` placeholder ko\'rinmaydi (UI audit: "soxta" ko\'rinish)'
 test('6. Faqat tasdiqlangan raqamlar ishlatilgan (HANDOFF 1.5)', async () => {
   const { getSitePages: getPages } = await load('lib/pagesServer.ts'); // + seo/privacy (server lug'ati)
   const uz = JSON.stringify(getPages('uz'));
-  // Tasdiqlangan: 20 yil, 18 000 m²/oy, 740+ obyekt, 8 davlat
-  for (const claim of ['20', '18 000', '740+', '8']) {
+  // Tasdiqlangan: 20 yil, 18 000 m²/oy, 740+ obyekt, 9 davlat (2026-12-01: Afg‘oniston qo‘shildi)
+  for (const claim of ['20', '18 000', '740+', '9']) {
     assert.ok(uz.includes(claim), `tasdiqlangan raqam yo'q: ${claim}`);
   }
   // Bosh yuzlab "tajriba/quvvat/obyekt/davlat" da'volari bo'lmasligi kerak
@@ -194,7 +194,7 @@ test('13. Admin raqam/kontakt tokenlari almashtirilgan (`{countries}` saytda chi
     const json = JSON.stringify(p);
     assert.ok(!/\{(years|capacity|objects|countries|countryList|contactLine|addressLine|address)\}/.test(json), `${lang}: almashtirilmagan token`);
     assert.ok(json.includes('18 000') && json.includes('740+'), `${lang}: standart raqamlar yo'q`);
-    assert.strictEqual(p.home.stats[2].value, '8');
+    assert.strictEqual(p.home.stats[2].value, '9');
   }
   assert.ok(JSON.stringify(getPages('uz')).includes('+998 98 300 77 72'), 'kontakt qatori');
 });

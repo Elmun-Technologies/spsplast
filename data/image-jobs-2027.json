@@ -1690,6 +1690,30 @@
   "kind": "live"
  },
  {
+  "src": "media-src/live/s04-skameyka-oyogi-4-qolip.jpg",
+  "dst": "public/catalog/2027/skameyka-s04-skameyka-oyogi-4-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/s04-skameyka-oyogi-4-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-s04-skameyka-oyogi-4-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/s04-skameyka-oyogi-4-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-s04-skameyka-oyogi-4-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/s07-skameyka-oyogi-7-qolip.jpg",
+  "dst": "public/catalog/2027/skameyka-s07-skameyka-oyogi-7-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
   "src": "media-src/live/Z01-qolip.jpg",
   "dst": "public/catalog/2027/zabor-z01-yevrozabor-okovka-mold-a.webp",
   "w": 1200,
@@ -1702,9 +1726,21 @@
   "kind": "live"
  },
  {
-  "src": "media-src/live/Z03-qolip.jpg",
+  "src": "media-src/live/z03-yevrozabor-reykalar-qolip.jpg",
   "dst": "public/catalog/2027/zabor-z03-yevrozabor-reykalar-mold-a.webp",
   "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/z03-yevrozabor-reykalar-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-z03-yevrozabor-reykalar-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/z03-yevrozabor-reykalar-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-z03-yevrozabor-reykalar-scene-sm.webp",
+  "w": 720,
   "kind": "live"
  },
  {
@@ -1735,6 +1771,24 @@
   "src": "media-src/live/Z09-qolip.jpg",
   "dst": "public/catalog/2027/zabor-z09-yevrozabor-3d-romblar-mold-a.webp",
   "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-milli-arka-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-milli-arka-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-milli-arka-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-milli-arka-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-milli-arka-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-milli-arka-scene-sm.webp",
+  "w": 720,
   "kind": "live"
  },
  {
@@ -2068,6 +2122,60 @@
   "kind": "live"
  },
  {
+  "src": "media-src/live/skameyka-royal-qolip.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-royal-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-royal-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-royal-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-royal-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-royal-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-komfort-qolip.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-komfort-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-komfort-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-komfort-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-komfort-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-komfort-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-modern-qolip.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-modern-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-modern-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-modern-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/skameyka-modern-sahna.jpg",
+  "dst": "public/catalog/2027/skameyka-skameyka-modern-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
   "src": "media-src/live/silliq-ustun-qopqogi-qolip.jpg",
   "dst": "public/catalog/2027/zabor-silliq-ustun-qopqogi-mold-a.webp",
   "w": 1200,
@@ -2196,6 +2304,150 @@
  {
   "src": "media-src/live/pogonali-gisht-paneli-sahna.jpg",
   "dst": "public/catalog/2027/fasad-pogonali-gisht-paneli-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-milli-doira-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-milli-doira-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-milli-doira-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-milli-doira-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-milli-doira-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-milli-doira-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-milli-labirint-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-milli-labirint-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-milli-labirint-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-milli-labirint-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-milli-labirint-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-milli-labirint-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-ornament-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-ornament-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-ornament-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-ornament-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-ornament-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-ornament-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-gisht-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-gisht-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-gisht-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-gisht-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-gisht-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-gisht-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-gisht-meandr-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-gisht-meandr-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-gisht-meandr-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-gisht-meandr-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-gisht-meandr-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-gisht-meandr-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-tosh-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-tosh-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-tosh-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-tosh-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-tosh-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-tosh-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-plitnyak-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-plitnyak-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-plitnyak-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-plitnyak-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-plitnyak-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-plitnyak-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-tosh-bloklar-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-tosh-bloklar-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-tosh-bloklar-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-tosh-bloklar-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/yevrozabor-tosh-bloklar-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-yevrozabor-tosh-bloklar-scene-sm.webp",
   "w": 720,
   "kind": "live"
  },
@@ -3306,18 +3558,6 @@
  {
   "src": "public/3d/z02/r_04.jpg",
   "dst": "public/catalog/2027/zabor-z02-yevrozabor-gunchalar-scene-sm-3d.webp",
-  "w": 720,
-  "kind": "render"
- },
- {
-  "src": "public/3d/z03/r_04.jpg",
-  "dst": "public/catalog/2027/zabor-z03-yevrozabor-reykalar-scene-3d.webp",
-  "w": 2600,
-  "kind": "render"
- },
- {
-  "src": "public/3d/z03/r_04.jpg",
-  "dst": "public/catalog/2027/zabor-z03-yevrozabor-reykalar-scene-sm-3d.webp",
   "w": 720,
   "kind": "render"
  },

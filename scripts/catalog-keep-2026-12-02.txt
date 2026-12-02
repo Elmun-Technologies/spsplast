@@ -1,0 +1,6 @@
+# 2026-12-02: skameyka qolip rasmlari asl DSC kesmasiga almashdi (prod baza sync bo‘lguncha eski yo‘l kerak)
+/catalog/2027/skameyka-s04-skameyka-oyogi-4-qolip.webp
+/catalog/2027/skameyka-s07-skameyka-oyogi-7-qolip.webp
+/catalog/2027/skameyka-skameyka-royal-qolip.webp
+/catalog/2027/skameyka-skameyka-komfort-qolip.webp
+/catalog/2027/skameyka-skameyka-modern-qolip.webp
