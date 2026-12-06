@@ -758,6 +758,7 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Zabor, skameyka, dekor (`z*`, `s*`, `d*`) 3D modellari hali eski paketda (aniq xarita yo‘q).
   - Ochiq: telefonda (tik ekran) model-viewer kadri modelni chetidan kesadi (`camera-orbit … 72%`) — eski holat, barcha
     3D sahifalarga taalluqli; o‘zgartirilmagan.
+- **Fasad kataloglari: termopanel o'lchamlari birlashtirildi (2026-12-06, egasi)**: bir dizaynning 30×60 / 25×50 (/20×40) variantlari bitta betda (`scripts/pdf/fasad-2026-12-02/termo_merge.py`, README oxiri); qolip katalogi 68 bet, mahsulot katalogi 104 bet. Saytda termopanel modellari alohida URL bo'lib qoladi (`tp-0NN-<o'lcham>-<nom>`). Veb PDF: `compress_catalog.py --max 2000 --q 82`.
 - **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
   37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan
   (`*-qolip.webp`, fonsiz, 1200 px; eski `-qolip-3d` yo'llari `catalog-keep-2026-11-29.txt` da). Faqat render bo'lgan yoki

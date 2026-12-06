@@ -25,8 +25,8 @@ python3 fix.py qolip q0.pdf q1.pdf donor.pdf
 python3 rerender/patch_pdfs.py qolip q1.pdf SPS_fasad_qoliplar_katalogi_MAX.pdf <assets>   # pastga qarang
 python3 fix.py mahsulot <mahsulot_MAX.pdf> m1.pdf donor.pdf
 python3 rerender/patch_pdfs.py mahsulot m1.pdf SPS_fasad_mahsulot_katalogi_MAX.pdf <assets>
-python3 ../compress_catalog.py SPS_fasad_qoliplar_katalogi_MAX.pdf ../../../public/catalog/pdf/sps-katalog-fasad.pdf --max 1900 --q 80
-python3 ../compress_catalog.py SPS_fasad_mahsulot_katalogi_MAX.pdf ../../../public/catalog/pdf/sps-katalog-fasad-mahsulot.pdf --max 1800 --q 80
+python3 ../compress_catalog.py SPS_fasad_qoliplar_katalogi_MAX.pdf ../../../public/catalog/pdf/sps-katalog-fasad.pdf --max 2000 --q 82
+python3 ../compress_catalog.py SPS_fasad_mahsulot_katalogi_MAX.pdf ../../../public/catalog/pdf/sps-katalog-fasad-mahsulot.pdf --max 2000 --q 82
 ```
 Kirish PDF'lari (124–193 MB) va suratlar repoda yo'q. Suratlar: egasining Drive papkasi (55 ta HEIC, 2026-12-01).
 
@@ -59,3 +59,18 @@ qolip va mahsulot katalogdagi uslubda render qilindi (AI generatsiya / AI upscal
 
 ## Filyonka (faqat ko'rinish, 2026-12-06)
 `gen_hm.py filyonka` — IMG_3931–3934 dagi ramkali panel (tashqi yassi hoshiya, pog'onali + kovak halqa, botiq maydon). O'lcham (600×480) va profil balandligi (~14 mm) O'LCHANMAGAN — taxmin; kataloglarga va saytga QO'SHILMAGAN, faqat `filyonka_preview.jpg`.
+
+## Termopanel: bir dizayn = bir bet (2026-12-06, egasi)
+
+Bir dizaynning ikki o'lchami (30×60 / 25×50, «Гладкий» da 20×40 ham) bitta betga birlashtirildi: sarlavha ostida «30×60 · 25×50 · TP-001 · TP-007»,
+har o'lcham uchun spetsifikatsiya qatori, masshtabli ichma-ich eskiz (vektor, o'lchamlari bilan). 12 bet → 8 (qolip 72 → 68, mahsulot 108 → 104),
+mundarija, bo'lim betlari («N МОДЕЛЕЙ · СТР.»), muqovadagi «76» va pastki bet raqamlari yangilandi.
+Hamma qadamlardan KEYIN (fix.py + patch_pdfs.py + PL-004) ishlatiladi, ya'ni compress_catalog.py dan oldin:
+```
+python3 termo_merge.py qolip    SPS_fasad_qoliplar_katalogi_MAX.pdf  out_q.pdf donor.pdf   # 72 -> 68 bet
+python3 termo_merge.py mahsulot SPS_fasad_mahsulot_katalogi_MAX.pdf  out_m.pdf donor.pdf   # 108 -> 104 bet
+python3 verify.py qolip|mahsulot in.pdf out.pdf
+```
+Faraz (egasi tasdiqlashi kerak): КРУГЛАЯ / 3D / БРИЛЛИАНТ / ЛАБИРИНТ uchun 30×60 qatori = 300×600, 30 мм, 5,5 шт (25×50 faqat shu modellarda bor edi).
+КУБА bitta o'lchamli qoldi (3D 25×50 bilan juftligi tasdiqlanmagan). Birlashgan betdagi rasmlar faqat asosiy modeldan.
+Skript sahifa sonini qat'iy tekshiradi (72 / 108) — yangi bet qo'shilsa `KIND_CFG['npages']` ni yangilang.
