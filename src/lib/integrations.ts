@@ -133,10 +133,10 @@ export const INTEGRATION_FIELDS: IntegrationField[] = [
   { key: 'stat_years', label: 'Tajriba, yil', group: 'stats', pattern: /^\d{1,3}$/, placeholder: '20', fallback: '20', help: '"20 yil tajriba" — barcha sahifalarda.', where: '' },
   { key: 'stat_capacity', label: "Oylik quvvat, m²", group: 'stats', pattern: /^\d{1,3}( \d{3}){0,3}$/, placeholder: '18 000', fallback: '18 000', help: "Minglar bo'shliq bilan: 18 000.", where: '' },
   { key: 'stat_objects', label: 'Obyektlar soni', group: 'stats', pattern: /^\d{1,6}\+?$/, placeholder: '740+', fallback: '740+', help: '', where: '' },
-  { key: 'stat_countries', label: 'Eksport davlatlari soni', group: 'stats', pattern: /^\d{1,3}\+?$/, placeholder: '8', fallback: '8', help: "Masalan 12 yoki 10+. Ro'yxatni ham yangilang.", where: '' },
-  { key: 'export_countries_uz', label: "Davlatlar ro'yxati (UZ)", group: 'stats', pattern: SAFE_TEXT, placeholder: "Rossiya, Qozog'iston, …", fallback: "Rossiya, Qozog'iston, Qirg'iziston, Tojikiston, Ozarbayjon, Gruziya, Armaniston, Belarus", help: 'Ulgurji sahifasidagi eksport jadvali.', where: '' },
-  { key: 'export_countries_ru', label: "Davlatlar ro'yxati (RU)", group: 'stats', pattern: SAFE_TEXT, placeholder: 'Россия, Казахстан, …', fallback: 'Россия, Казахстан, Кыргызстан, Таджикистан, Азербайджан, Грузия, Армения, Беларусь', help: '', where: '' },
-  { key: 'export_countries_en', label: "Davlatlar ro'yxati (EN)", group: 'stats', pattern: SAFE_TEXT, placeholder: 'Russia, Kazakhstan, …', fallback: 'Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Azerbaijan, Georgia, Armenia, Belarus', help: '', where: '' },
+  { key: 'stat_countries', label: 'Eksport davlatlari soni', group: 'stats', pattern: /^\d{1,3}\+?$/, placeholder: '9', fallback: '9', help: "Masalan 12 yoki 10+. Ro'yxatni ham yangilang.", where: '' },
+  { key: 'export_countries_uz', label: "Davlatlar ro'yxati (UZ)", group: 'stats', pattern: SAFE_TEXT, placeholder: "Rossiya, Qozog'iston, …", fallback: "Rossiya, Qozog'iston, Qirg'iziston, Tojikiston, Ozarbayjon, Gruziya, Armaniston, Belarus, Afg‘oniston", help: 'Ulgurji sahifasidagi eksport jadvali.', where: '' },
+  { key: 'export_countries_ru', label: "Davlatlar ro'yxati (RU)", group: 'stats', pattern: SAFE_TEXT, placeholder: 'Россия, Казахстан, …', fallback: 'Россия, Казахстан, Кыргызстан, Таджикистан, Азербайджан, Грузия, Армения, Беларусь, Афганистан', help: '', where: '' },
+  { key: 'export_countries_en', label: "Davlatlar ro'yxati (EN)", group: 'stats', pattern: SAFE_TEXT, placeholder: 'Russia, Kazakhstan, …', fallback: 'Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Azerbaijan, Georgia, Armenia, Belarus, Afghanistan', help: '', where: '' },
   // --- Ishonch dalillari (audit 2026-11-02, 3-bosqich): faqat YouTube/Vimeo — CSP
   // frame-src shu ikkisiga ochiq, boshqa manzil bo'sh deb hisoblanadi (video.ts).
   {

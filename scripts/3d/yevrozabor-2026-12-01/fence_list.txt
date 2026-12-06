@@ -1,0 +1,10 @@
+milli_arka milli_arka_qora,milli_orta_oq,!milli_orta_oq,milli_labirint_oq 1
+milli_orta milli_labirint_oq,milli_orta_oq,!milli_orta_oq,milli_labirint_oq 0
+milli_labirint milli_labirint_oq,!milli_labirint_oq,milli_labirint_oq,!milli_labirint_oq 0
+naqsh_tor naqsh_tor_oq,naqsh_tor_oq,naqsh_tor_oq,naqsh_tor_oq 0
+kirpich_rect kirpich_rect_qora,kirpich_rect_qora,kirpich_rect_qora,kirpich_rect_qora 0
+koltsa_past koltsa_past_oq,koltsa_past_oq,koltsa_past_oq,koltsa_past_oq 0
+kamen_mozaika kamen_mozaika_oq,kamen_mozaika_oq,kamen_mozaika_oq,kamen_mozaika_oq 0
+plitnyak plitnyak_oq,plitnyak_oq,plitnyak_oq,plitnyak_oq 0
+reyka reyka_oq,reyka_oq,reyka_oq,reyka_oq 0
+qoya_tosh qoya_tosh_oq,qoya_tosh_oq,qoya_tosh_oq,qoya_tosh_oq 0

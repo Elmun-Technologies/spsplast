@@ -11,7 +11,10 @@ export const CATALOG_PDFS = [
   { key: 'fasad', file: '/catalog/pdf/sps-katalog-fasad.pdf?v=20261206b' },
   // Tayyor fasad mahsulotlari (bosma "FASAD MAHSULOT" 2027, 104 bet) — faqat /ready sahifalarida
   { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261206b' },
-  { key: 'skameyka', file: '/catalog/pdf/sps-katalog-skameyka.pdf?v=20261116' },
+  // 2026-12-01: yevrozabor qoliplari (A4 yotiq, zavoddagi asl qolip suratlari + qolip relyefidan qurilgan seksiya).
+  // 2026-12-02, egasi: alohida skameyka katalogi yo'q — skameyka qoliplari ham shu katalogda (eski
+  // sps-katalog-skameyka.pdf o'chirildi, 301 -> shu fayl: scripts/extract/build_redirects_2027.py).
+  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261202b' },
 ] as const;
 
 export type CatalogKey = (typeof CATALOG_PDFS)[number]['key'];
@@ -21,13 +24,14 @@ export const isCatalogKey = (v: string | undefined | null): v is CatalogKey => C
 /** Bo'lim (data nomi) → qaysi katalog PDF'i unga mos. */
 export function catalogKeyForSection(section: string): CatalogKey {
   if (section === 'trotuar') return 'trotuar';
-  if (section === 'zabor' || section === 'skameyka') return 'skameyka';
+  if (section === 'zabor' || section === 'skameyka') return 'yevrozabor';
   return 'fasad';
 }
 
-/** Tayyor mahsulot bo'limi → katalog: fasad elementlari — "FASAD MAHSULOT", skameyka/zabor — umumiy katalog. */
+/** Tayyor mahsulot bo'limi → katalog: fasad elementlari — "FASAD MAHSULOT", skameyka/zabor — shu elementlar quyiladigan
+ *  qoliplar katalogi (yevrozabor + skameyka; alohida tayyor-skameyka katalogi yo'q). */
 export function readyCatalogKey(section?: string): CatalogKey {
-  return section === 'tayyor_skameyka' || section === 'tayyor_zabor' ? 'skameyka' : 'fasad-mahsulot';
+  return section === 'tayyor_skameyka' || section === 'tayyor_zabor' ? 'yevrozabor' : 'fasad-mahsulot';
 }
 
 export const flipHref = (lang: Locale, key?: CatalogKey) => `/${lang}/catalog/flip${key ? `?c=${key}` : ''}`;

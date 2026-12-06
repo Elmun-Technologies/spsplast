@@ -1,0 +1,9 @@
+{
+  "comment": "2026-12-01 (egasi): «№1 №2 №3 kabi raqamlash kerak emas» — Терраццо qoliplari o'lchami bilan nomlanadi. Slug'lar (terratsso-1/2/3) o'zgarmaydi.",
+  "applyStatic": true,
+  "patch": {
+    "terratsso-1": { "name": { "uz": "Terratsso 40×40", "ru": "Терраццо 40×40", "en": "Terrazzo 40×40" } },
+    "terratsso-2": { "name": { "uz": "Terratsso 40×20", "ru": "Терраццо 40×20", "en": "Terrazzo 40×20" } },
+    "terratsso-3": { "name": { "uz": "Terratsso 20×20", "ru": "Терраццо 20×20", "en": "Terrazzo 20×20" } }
+  }
+}
