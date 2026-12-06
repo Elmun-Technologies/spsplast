@@ -1060,24 +1060,6 @@
   "kind": "live"
  },
  {
-  "src": "media-src/live/t47-qolip.jpg",
-  "dst": "public/catalog/2027/trotuar-43-kerpich-10-20-7-mold-a.webp",
-  "w": 1200,
-  "kind": "live"
- },
- {
-  "src": "media-src/live/t47-sahna.jpg",
-  "dst": "public/catalog/2027/trotuar-43-kerpich-10-20-7-scene.webp",
-  "w": 2600,
-  "kind": "live"
- },
- {
-  "src": "media-src/live/t47-sahna.jpg",
-  "dst": "public/catalog/2027/trotuar-43-kerpich-10-20-7-scene-sm.webp",
-  "w": 720,
-  "kind": "live"
- },
- {
   "src": "media-src/live/t48-qolip.jpg",
   "dst": "public/catalog/2027/trotuar-44-parus-18-36-mold-a.webp",
   "w": 1200,

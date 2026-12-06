@@ -689,6 +689,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 - **Миллион (2026-12-01, egasi)**: «Национал 3» ning haqiqiy nomi — **Миллион** (uz/en Million). Slug `natsional-3` o'zgarmagan (fayl nomlari
   ham), nom `scripts/catalog-add-2026-12-01-z-million.json` (`patch`). PDF: 8-bet sarlavha/yorliq qatlami va 3-bet «Коллекция 2027» katakchasi —
   `fix15-2026-12-01.py` (out14 → out15), `pages9` `NV` ro'yxati.
+- **Кирпич 7 см olib tashlandi (2026-12-01, egasi: «hozir yo'q»)**: saytda `retire: {"43-kerpich-10-20-7": "42-kerpich-10-20-5"}`
+  (`catalog-add-2026-12-01-z-kirpich-7.json`, 301 → Кирпич 5 см). PDF'da 57-bet o'chirildi, Парус №054 dan boshlab model va bet raqamlari −1
+  (Вегас 2 = №119, **127 bet**): `fix16-2026-12-01.py` (out15 → out16). `catalogPatch2027` testi retire qilingan modelning eski patch'ini o'tkazib yuboradi.
 - **Telefonlar (2026-12-01, egasi)**: `+998 33 338 77 72` ishlatilmaydi. Savdo raqamlari faqat `+998 98 300 77 72` (asosiy, WhatsApp) va
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet

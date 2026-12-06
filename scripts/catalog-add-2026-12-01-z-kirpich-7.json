@@ -1,0 +1,5 @@
+{
+  "comment": "2026-12-01, egasi: «Кирпич 7 см» hozir yo'q — katalogdan chiqadi, sahifasi 301 -> «Кирпич 5 см» (shu shakl, 10×20).",
+  "add": [],
+  "retire": { "43-kerpich-10-20-7": "42-kerpich-10-20-5" }
+}
