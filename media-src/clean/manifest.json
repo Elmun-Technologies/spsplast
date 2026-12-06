@@ -587,16 +587,6 @@
   "sha": "56a90d69d7a31d51",
   "defringe": "soya→alfa"
  },
- "trotuar-43-kerpich-10-20-7-mold-a": {
-  "src": "media-src/live/t47-qolip.jpg",
-  "status": "fallback",
-  "method": "floodfill fuzz 14%",
-  "cover": 0.7842,
-  "edge": 0.0,
-  "note": "",
-  "sha": "0cd1650328481f05",
-  "defringe": "soya→alfa"
- },
  "trotuar-44-parus-18-36-mold-a": {
   "src": "media-src/live/t48-qolip.jpg",
   "status": "fallback",

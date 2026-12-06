@@ -686,6 +686,18 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   Terratsso raqami fix10 qatlamida edi — eski qatlam olib, yangisi qo'yiladi. Altay (6 katakli) o'rniga kelishi kutilmoqda (rasm/o'lcham yo'q).
   Национал 3 o'lchamlari (egasi, 2026-12-01): A 300×300 · Б 170×170 · В 200×170 — sayt `catalog-add-2026-12-01-z-natsional-3.json` (patch),
   PDF 8-bet `scripts/pdf/fix13-2026-12-01.py` (out12 → out13, qatlam). Qalinlik va 1 m² dagi soni hali yo'q.
+- **Миллион (2026-12-01, egasi)**: «Национал 3» ning haqiqiy nomi — **Миллион** (uz/en Million). Slug `natsional-3` o'zgarmagan (fayl nomlari
+  ham), nom `scripts/catalog-add-2026-12-01-z-million.json` (`patch`). PDF: 8-bet sarlavha/yorliq qatlami va 3-bet «Коллекция 2027» katakchasi —
+  `fix15-2026-12-01.py` (out14 → out15), `pages9` `NV` ro'yxati.
+- **Кирпич 7 см olib tashlandi (2026-12-01, egasi: «hozir yo'q»)**: saytda `retire: {"43-kerpich-10-20-7": "42-kerpich-10-20-5"}`
+  (`catalog-add-2026-12-01-z-kirpich-7.json`, 301 → Кирпич 5 см). PDF'da 57-bet o'chirildi, Парус №054 dan boshlab model va bet raqamlari −1
+  (Вегас 2 = №119, **127 bet**): `fix16-2026-12-01.py` (out15 → out16). `catalogPatch2027` testi retire qilingan modelning eski patch'ini o'tkazib yuboradi.
+- **Kubik izi — Рояль 2 va Виндовс natijasi (2026-12-01, egasi: «kubikchalar izli bo'lishi kerak»)**: egasining terilgan rasmlaridagi
+  100×100 kubiklarga qolip naqshi perspektivaga moslab qo'yildi (AI emas): `scripts/3d/sahna/kubik-izi-2026-12-01/` → `public/3d/t69|t84/r_04.jpg`
+  (fayl nomi o'zgarmagan → baza sync kerak emas). PDF 104 va 110-betlar: `fix17-2026-12-01.py` (out16 → out17).
+- **Рокки natijasi qolipdan (2026-12-01, egasi)**: 2026-11-26 da qo'yilgan «Limestone and taupe» rasmida boshqa plitka (Farovonga
+  o'xshash) edi — endi `scripts/3d/sahna/rokki-2026-12-01/` (GLB shakli/terilishi + qolip suratidan relyef) → `public/3d/t63/r_04.jpg`, PDF 102-bet (`fix17`).
+  Farovon (`65-farovon`) ga egasi aytmaguncha tegilmaydi.
 - **Telefonlar (2026-12-01, egasi)**: `+998 33 338 77 72` ishlatilmaydi. Savdo raqamlari faqat `+998 98 300 77 72` (asosiy, WhatsApp) va
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet

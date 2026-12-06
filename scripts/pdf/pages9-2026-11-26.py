@@ -4,7 +4,7 @@
 import sys, os, subprocess
 VAR = sys.argv[1]
 SITE = 'spsplast.uz'
-NV = ['АНТАРА', 'АНТАРА 2', 'НАЦИОНАЛ 1', 'НАЦИОНАЛ 2', 'НАЦИОНАЛ 3', 'КРЫМ · ВАЛДАЙ · САЯНЫ', 'ЛАБИРИНТ', 'ДОРОЖКА КРУГЛАЯ',
+NV = ['АНТАРА', 'АНТАРА 2', 'НАЦИОНАЛ 1', 'НАЦИОНАЛ 2', 'МИЛЛИОН', 'КРЫМ · ВАЛДАЙ · САЯНЫ', 'ЛАБИРИНТ', 'ДОРОЖКА КРУГЛАЯ',
       'ДОРОЖКА ПОЛОСА', 'ПЛЕТЁНКА', 'ПАРКЕТ', 'СПИЛ ДЕРЕВА', 'КАДАМ', 'БОРДЮР ВЕРСАЧЕ', 'БОРДЮР ВЕРСАЧЕ СЕТКА', 'ТЕРРАЦЦО']
 TAB = '<div class="nt{c}"><s>{a}</s><b>2027</b><u>КОЛЛЕКЦИЯ</u></div>'
 
@@ -31,7 +31,7 @@ about = f'''<section class="pg ab"><div class="ab-l"><div class="kick">О КОМ
 <div><i>03</i><b>Под ваш проект</b><p>Изготовим форму по вашему образцу или чертежу.</p></div></div>
 <div class="ab-ex"><span>ЭКСПОРТ В 8 СТРАН</span>{EXPORT}</div></div></section>'''
 
-NVIMG = [1, 2, 3, 4, 18, 6] + list(range(8, 18))   # 07 = Сланец — olib tashlandi (egasi, 2026-12-01: bunday model yo'q)   # 18 = Национал 3 (2026-11-30)   # nvNN.jpg — eski tartib (05 = Rim, olib tashlandi 2026-11-26)
+NVIMG = [1, 2, 3, 4, 18, 6] + list(range(8, 18))   # 07 = Сланец — olib tashlandi (egasi, 2026-12-01: bunday model yo'q)   # 18 = Миллион (2026-11-30 «Национал 3»; nomi 2026-12-01)   # nvNN.jpg — eski tartib (05 = Rim, olib tashlandi 2026-11-26)
 cells = ''.join(f'<div class="cc"><img src="{VAR}/nv{NVIMG[i - 1]:02d}.jpg"><em>№ {i:03d}</em><b>{n}</b></div>' for i, n in enumerate(NV, 1))
 coll = f'''<section class="pg co"><div class="co-l"><div class="kick">НОВИНКИ</div><h2 class="co-h">Коллекция<br><span>2027</span></h2>
 <p class="co-p">Новые формы сезона — в начале каталога: национальные орнаменты, плиты крупного формата, тактильная плитка и бордюры.</p>
