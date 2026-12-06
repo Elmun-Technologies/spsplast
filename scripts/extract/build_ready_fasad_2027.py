@@ -131,6 +131,7 @@ def main():
             add_mold_images(r, mold, stem, img, web, old_refresh, refresh, keep)
 
         # --- tayyor mahsulot
+        # 2026-12-02: -scene.webp kattaroq asl PNG'dan 2000 px gacha qayta yozilgan (ready_hires_2026_12_02.py) — qayta yig'sangiz o'shani ham ishga tushiring
         cutout(img(r["img_mahsulot"]), os.path.join(OUT_IMG, f"tayyor-{slug}-scene.webp"), 1100, pad=0.06)
         cutout(img(r["img_mahsulot"]), os.path.join(OUT_IMG, f"tayyor-{slug}-scene-sm.webp"), 600, pad=0.06)
         images = {"scene": web(f"tayyor-{slug}-scene.webp"), "sceneSm": web(f"tayyor-{slug}-scene-sm.webp"),

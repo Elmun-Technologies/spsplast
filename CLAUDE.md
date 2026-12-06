@@ -713,6 +713,24 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet
   (`fix-telefon-fasad-2026-12-01.py`: qator o'chadi, pastdagilar ko'tariladi, «spsplast.com» → «spsplast.uz»). Test: `tests/foundation2027.test.js`.
+- **Fasad kataloglari — raqamsiz, .uz, haqiqiy dekor qoliplari (2026-12-02, `scripts/pdf/fasad-2026-12-02/`, README)**: ikkala fasad
+  PDF'ida (qolip 72 bet, «FASAD MAHSULOT» 108 bet) model raqamlari «№ 0NN» yo'q (logo raqam o'rniga — o'ng chetga, chap yarim rastrda),
+  mundarijada ham; «spsplast.com» → «spsplast.uz» (matn glif darajasida — Chromium Type3 gliflari + `donor.pdf`, pdftotext toza),
+  barcha QR → `https://spsplast.uz/...`; vaqtinchalik `spsplast.2.29.137.243.sslip.io` QR'lari (qolip 70–72, mahsulot 3, 6, 105–108)
+  sayt sahifalariga; mahsulot katalogidagi QR osti «SPSPLAST.COM» (katta harf, 80 bet) ham .uz. Orqa muqovadagi «Chaos Corona» yozuvi olindi.
+  **Dekor qoliplari (2-o'tish, `rerender/`, README jadvali)**: egasining suratlari faqat NAMUNA — betga surat qo'ymang (egasi rad etdi:
+  «o'zim ham qo'ya olardim», yaltirash qolgan). FSD-001/002 asl dizayner renderi (STL) haqiqiy qolipga mos — qaytarildi; FSD-008
+  (olti burchakli piramida chuqurcha, 34,6 mm qadam) va FSD-016 (6 qator 2·3·2·2·3·2, pona yuzli g'isht) suratlardan o'lchanib qayta
+  qurildi va katalog uslubida render qilindi (qolip beti, ИЗДЕЛИЕ, sahna, mahsulot katalogi p41/p49, sayt rasmlari, 3D GLB). IMG_3928–3930 dagi g'isht
+  qolipida «KORUN PLAST» belgisi bor — boshqa ishlab chiqaruvchi, ishlatilmadi. Veb nusxalar: qolip `--max 1900 --q 80`, mahsulot
+  `--max 1800 --q 80` (ikkalasi ~38 MB). Tayyor mahsulot kartochka rasmi (`tayyor-*-scene.webp`) 1100 → 2000 px gacha
+  (`scripts/extract/ready_hires_2026_12_02.py`, fayl nomi o'zgarmagan → baza sync kerak emas).
+- **PL-004 «Рифленый» qayta qurildi (2026-12-06, egasi suratlari IMG_3903–3905, `scripts/pdf/fasad-2026-12-02/README.md`)**: haqiqiy qolip — 7 teng
+  yassi tasma (57,14 mm), qolipda 2·4·6-tasmalar ~10 mm ko'tarilgan (qiya devor ~2,5 mm), ko'tarilgan qismlar ramkadan 25 mm oldin tugaydi → mahsulotda
+  4 yassi qirra + 3 yassi kanal (10 mm, fotodan taxmin), uchlari 25 mm yopiq; eski «yumaloq rifli / yarim doira» noto'g'ri edi. Yangilangan: p47 / p71
+  (MAX + veb PDF, `?v=20261206a`), sayt `…riflyoniy…` rasmlari, `public/3d/pl-004/r_04.jpg` + GLB (`hm/62`). Boshqa qoliplar suratlar bilan solishtirildi:
+  PL-002 (IMG_3922–25) mos — tegilmadi; PL-014 (IMG_3918–21) va NL-001/003 (IMG_3935–37) aniq tanilmadi — o'zgartirilmadi (ochiq savol). «Филёнка»
+  (IMG_3931–34) faqat ko'rinish rasmi, katalogga/saytga qo'shilmagan.
 - **Yevrozabor qoliplari (2026-12-01, egasi: «maksimal sifat», `scripts/catalog-add-2026-12-01-yevrozabor.json`)**: 9 ta yangi zabor qolipi
   (Milli arka / doira / labirint, Ornament, G‘isht, G‘isht meandr, Tosh, Plitnyak, Tosh bloklar) + Z03 Reykalar rasmi — hammasi zavoddagi asl DSC
   suratlaridan (6000 px, perspektiva to‘g‘rilangan). Sahna = qolip relyefidan qurilgan beton seksiya (`scripts/3d/yevrozabor-2026-12-01/`, AI emas).
@@ -787,6 +805,7 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Zabor, skameyka, dekor (`z*`, `s*`, `d*`) 3D modellari hali eski paketda (aniq xarita yo‘q).
   - Ochiq: telefonda (tik ekran) model-viewer kadri modelni chetidan kesadi (`camera-orbit … 72%`) — eski holat, barcha
     3D sahifalarga taalluqli; o‘zgartirilmagan.
+- **Fasad kataloglari: termopanel o'lchamlari birlashtirildi (2026-12-06, egasi)**: bir dizaynning 30×60 / 25×50 (/20×40) variantlari bitta betda (`scripts/pdf/fasad-2026-12-02/termo_merge.py`, README oxiri); qolip katalogi 68 bet, mahsulot katalogi 104 bet. Saytda termopanel modellari alohida URL bo'lib qoladi (`tp-0NN-<o'lcham>-<nom>`). Veb PDF: `compress_catalog.py --max 2000 --q 82`.
 - **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
   37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan
   (`*-qolip.webp`, fonsiz, 1200 px; eski `-qolip-3d` yo'llari `catalog-keep-2026-11-29.txt` da). Faqat render bo'lgan yoki
