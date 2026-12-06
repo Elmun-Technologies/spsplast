@@ -108,13 +108,13 @@
   "sha": "b1b752972e6f90aa"
  },
  "fasad_dekor-sokol-mold-a": {
-  "src": "media-src/factory/DSC03257.JPG_20260927203208.jpg",
+  "src": "media-src/live/sokol-qolip.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.4985,
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
   "edge": 0.0,
-  "note": "",
-  "sha": "0f9a8b649ec895b6"
+  "note": "2026-12-06: egasining qolip surati; alfa = fon rangi bo'yicha kesma (R−G kalit / qavariq qobiq); images:bg qayta yasamasin",
+  "sha": "477da335cecddfb1"
  },
  "fasad_dekor-zina-30-120-gladkiy-mold-a": {
   "src": "media-src/factory/DSC03253.JPG_20260927203235.jpg",
@@ -1547,8 +1547,8 @@
   "method": "kompozitsiya alfa",
   "cover": 0.0,
   "edge": 0.0,
-  "note": "2026-12-02: egasining suratidan o'lchangan naqshdan 3D render (scripts/3d/sahna/qopqoq-2026-12-02); alfa = render alfa kanali; images:bg qayta yasamasin",
-  "sha": "c182f412d5487a3c"
+  "note": "2026-12-06: egasining qolip surati; alfa = fon rangi bo'yicha kesma (R−G kalit / qavariq qobiq); images:bg qayta yasamasin",
+  "sha": "69e9c440e67ee323"
  },
  "zabor-soty-ikki-qiyali-qopqoq-tile-a": {
   "src": "media-src/live/soty-ikki-qiyali-qopqoq-plitka.jpg",
@@ -1565,8 +1565,8 @@
   "method": "kompozitsiya alfa",
   "cover": 0.0,
   "edge": 0.0,
-  "note": "2026-12-02: egasining suratidan o'lchangan naqshdan 3D render (scripts/3d/sahna/qopqoq-2026-12-02); alfa = render alfa kanali; images:bg qayta yasamasin",
-  "sha": "5d5cf207e63f1841"
+  "note": "2026-12-06: egasining qolip surati; alfa = fon rangi bo'yicha kesma (R−G kalit / qavariq qobiq); images:bg qayta yasamasin",
+  "sha": "58dd8c8c5a23d22c"
  },
  "zabor-soty-ustun-qopqogi-tile-a": {
   "src": "media-src/live/soty-ustun-qopqogi-plitka.jpg",

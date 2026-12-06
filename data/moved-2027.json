@@ -487,28 +487,6 @@
   },
   {
    "from": [
-    "fasad_dekor",
-    "sl-001-75x50-sokol"
-   ],
-   "to": [
-    "fasad_dekor",
-    "sl-002-75x40-sokol"
-   ],
-   "name": "75×50 Sokol"
-  },
-  {
-   "from": [
-    "fasad_dekor",
-    "sl-003-60x40-sokol"
-   ],
-   "to": [
-    "fasad_dekor",
-    "sl-002-75x40-sokol"
-   ],
-   "name": "60×40 Sokol"
-  },
-  {
-   "from": [
     "fasad",
     "f23-4-tali-travertin"
    ],

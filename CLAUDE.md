@@ -805,6 +805,18 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Zabor, skameyka, dekor (`z*`, `s*`, `d*`) 3D modellari hali eski paketda (aniq xarita yo‘q).
   - Ochiq: telefonda (tik ekran) model-viewer kadri modelni chetidan kesadi (`camera-orbit … 72%`) — eski holat, barcha
     3D sahifalarga taalluqli; o‘zgartirilmagan.
+- **Egasining qolip suratlari — fasad dekor, sokol, soty (2026-12-07, `scripts/pdf/fasad-2026-12-07/README.md`)** — keep them:
+  - Egasi yuborgan toza (bir tekis fondagi) qolip suratlari **uning o'z materiali** — «generatsiya» deb o'tkazib yubormang,
+    shubha bo'lsa SO'RANG (2026-12-06 da ikki zip shunday o'tkazib yuborilgan edi). O'lcham/chuqurlik eski katalogdan, rasm suratdan.
+  - Qolip katalogi (68 bet): FSD-001…016 studiya kvadratida qora PP + oq ABS (suratdan) va asl betdagi mahsulot; KRN-005/006/007/008/010,
+    NL-003, PL-002/004/014, SL-002/004 — bitta qolip. Och qolipda rembg ichini teshadi → niqob = qavariq qobiq yoki fon rangi kaliti.
+  - Sokollar: SL-001 (4 kvadrat), SL-002 (3 kvadrat), SL-003 (kulrang ichma-ich ramka), SL-004 (2 maydon + valik), «Sokol» 650×300
+    (1 uzun to'rtburchak). SL-001/SL-003 qoliplari qaytarildi (`restore` — yangi kalit, `catalog-sync.ts`). Eski SL-004 rasmi
+    (maydon + 2 to'rtburchak) noto'g'ri edi; o'sha qolipning kodi hali aniqlanmagan.
+  - Sokol sahnalari: egasi so'ragan — AI faqat MUHITNI almashtiradi (zamonaviy hovlilar), panel naqshi asl rasmdagidek qolishi shart
+    va har safar ko'z bilan solishtiriladi (kvadratlar soni!). Saytda `-scene-3d` («3D vizualizatsiya») — haqiqiy surat deb ko'rsatilmaydi.
+    Bu faqat sokol sahnalariga tegishli ruxsat: boshqa joyda AI «tiniqlashtirish» / generatsiya hamon taqiqlangan.
+  - Yangi `gul-naqshli-dekor` (kodsiz, o'lchamsiz). Zabor katalogida soty qalpoq/parapet rasmlari egasining suratidan.
 - **Fasad kataloglari: termopanel o'lchamlari birlashtirildi (2026-12-06, egasi)**: bir dizaynning 30×60 / 25×50 (/20×40) variantlari bitta betda (`scripts/pdf/fasad-2026-12-02/termo_merge.py`, README oxiri); qolip katalogi 68 bet, mahsulot katalogi 104 bet. Saytda termopanel modellari alohida URL bo'lib qoladi (`tp-0NN-<o'lcham>-<nom>`). Veb PDF: `compress_catalog.py --max 2000 --q 82`.
 - **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
   37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan

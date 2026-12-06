@@ -8,13 +8,13 @@ import type { Locale } from '@/lib/i18n';
  */
 export const CATALOG_PDFS = [
   { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261206t' },
-  { key: 'fasad', file: '/catalog/pdf/sps-katalog-fasad.pdf?v=20261206b' },
+  { key: 'fasad', file: '/catalog/pdf/sps-katalog-fasad.pdf?v=20261207a' },
   // Tayyor fasad mahsulotlari (bosma "FASAD MAHSULOT" 2027, 104 bet) — faqat /ready sahifalarida
-  { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261206b' },
+  { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261207a' },
   // 2026-12-01: yevrozabor qoliplari (A4 yotiq, zavoddagi asl qolip suratlari + qolip relyefidan qurilgan seksiya).
   // 2026-12-02, egasi: alohida skameyka katalogi yo'q — skameyka qoliplari ham shu katalogda (eski
   // sps-katalog-skameyka.pdf o'chirildi, 301 -> shu fayl: scripts/extract/build_redirects_2027.py).
-  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261202b' },
+  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261207b' },
 ] as const;
 
 export type CatalogKey = (typeof CATALOG_PDFS)[number]['key'];

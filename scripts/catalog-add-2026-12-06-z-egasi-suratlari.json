@@ -1,0 +1,262 @@
+{
+ "_comment": "2026-12-06 (egasi): fasad dekor qoliplari egasining o'z suratlaridan (FSD — qora PP + oq ABS bir kadrda); SL-001 / SL-003 sokol qoliplari qaytarildi (2026-11-29 da rasmi mos kelmagani uchun olingan edi); Sokol 650×300 — qolip va sahna; yangi model: gul naqshli dekor (o'lchami hali noma'lum). Sahnalar: muhit AI bilan almashtirilgan vizualizatsiya, panel naqshi asl rasmdagidek.",
+ "applyStatic": true,
+ "restore": [
+  "sl-001-75x50-sokol",
+  "sl-003-60x40-sokol"
+ ],
+ "add": [
+  {
+   "key": "gul-naqshli-dekor",
+   "code": null,
+   "slug": "gul-naqshli-dekor",
+   "section": "fasad_dekor",
+   "after": "fsd-016-50x50-dekor-2",
+   "name": {
+    "uz": "Gul naqshli dekor",
+    "ru": "Декор «Цветок»",
+    "en": "Flower decor"
+   },
+   "subtitle": {
+    "uz": "Dekor panel",
+    "ru": "Декор-панель",
+    "en": "Decor panel"
+   },
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": null,
+     "depth": null,
+     "g": null
+    }
+   ],
+   "tiles": [],
+   "specs": [
+    {
+     "k": {
+      "uz": "Asos",
+      "ru": "Основа",
+      "en": "Core"
+     },
+     "v": {
+      "uz": "Penoplast",
+      "ru": "Пенопласт",
+      "en": "Polystyrene foam"
+     }
+    },
+    {
+     "k": {
+      "uz": "Qoplama",
+      "ru": "Покрытие",
+      "en": "Finish"
+     },
+     "v": {
+      "uz": "Travertin / Mramor",
+      "ru": "Травертин / Мрамор",
+      "en": "Travertine / Marble"
+     }
+    }
+   ],
+   "sizeEstimated": false,
+   "images": {
+    "scene": null,
+    "sceneSm": null,
+    "molds": {
+     "A": "/catalog/2027/fasad_dekor-gul-naqshli-dekor-qolip.webp"
+    },
+    "tiles": {}
+   }
+  }
+ ],
+ "refresh": {
+  "fsd-001-120x40-dekor-1": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-001-120x40-dekor-1-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-001-120x40-dekor-1-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-001-120x40-dekor-1-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-001-120x40-dekor-1-mahsulot-3d.webp"
+   }
+  },
+  "fsd-002-120x40-dekor-2": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-002-120x40-dekor-2-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-002-120x40-dekor-2-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-002-120x40-dekor-2-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-002-120x40-dekor-2-mahsulot-3d.webp"
+   }
+  },
+  "fsd-003-120x40-dekor-3": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-003-120x40-dekor-3-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-003-120x40-dekor-3-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-003-120x40-dekor-3-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-003-120x40-dekor-3-mahsulot-3d.webp"
+   }
+  },
+  "fsd-004-120x40-dekor-4": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-004-120x40-dekor-4-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-004-120x40-dekor-4-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-004-120x40-dekor-4-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-004-120x40-dekor-4-mahsulot-3d.webp"
+   }
+  },
+  "fsd-005-120x40-dekor-5": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-005-120x40-dekor-5-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-005-120x40-dekor-5-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-005-120x40-dekor-5-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-005-120x40-dekor-5-mahsulot-3d.webp"
+   }
+  },
+  "fsd-006-120x40-dekor-6": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-006-120x40-dekor-6-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-006-120x40-dekor-6-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-006-120x40-dekor-6-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-006-120x40-dekor-6-mahsulot-3d.webp"
+   }
+  },
+  "fsd-007-120x40-dekor-7": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-007-120x40-dekor-7-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-007-120x40-dekor-7-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-007-120x40-dekor-7-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-007-120x40-dekor-7-mahsulot-3d.webp"
+   }
+  },
+  "fsd-008-120x40-dekor-8": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-008-120x40-dekor-8-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-008-120x40-dekor-8-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-008-120x40-dekor-8-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-008-120x40-dekor-8-mahsulot-3d.webp"
+   }
+  },
+  "fsd-009-100x50-dekor-1": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-009-100x50-dekor-1-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-009-100x50-dekor-1-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-009-100x50-dekor-1-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-009-100x50-dekor-1-mahsulot-3d.webp"
+   }
+  },
+  "fsd-010-100x50-dekor-2": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-010-100x50-dekor-2-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-010-100x50-dekor-2-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-010-100x50-dekor-2-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-010-100x50-dekor-2-mahsulot-3d.webp"
+   }
+  },
+  "fsd-011-100x50-dekor-3": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-011-100x50-dekor-3-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-011-100x50-dekor-3-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-011-100x50-dekor-3-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-011-100x50-dekor-3-mahsulot-3d.webp"
+   }
+  },
+  "fsd-012-80x40-dekor-1": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-012-80x40-dekor-1-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-012-80x40-dekor-1-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-012-80x40-dekor-1-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-012-80x40-dekor-1-mahsulot-3d.webp"
+   }
+  },
+  "fsd-013-80x40-dekor-2": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-013-80x40-dekor-2-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-013-80x40-dekor-2-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-013-80x40-dekor-2-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-013-80x40-dekor-2-mahsulot-3d.webp"
+   }
+  },
+  "fsd-014-80x40-dekor-3": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-014-80x40-dekor-3-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-014-80x40-dekor-3-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-014-80x40-dekor-3-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-014-80x40-dekor-3-mahsulot-3d.webp"
+   }
+  },
+  "fsd-015-50x50-dekor-1": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-015-50x50-dekor-1-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-015-50x50-dekor-1-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-015-50x50-dekor-1-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-015-50x50-dekor-1-mahsulot-3d.webp"
+   }
+  },
+  "fsd-016-50x50-dekor-2": {
+   "scene": "/catalog/2027/fasad_dekor-fsd-016-50x50-dekor-2-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-fsd-016-50x50-dekor-2-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-fsd-016-50x50-dekor-2-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-fsd-016-50x50-dekor-2-mahsulot-3d.webp"
+   }
+  },
+  "sl-001-75x50-sokol": {
+   "scene": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-mahsulot-3d.webp"
+   }
+  },
+  "sl-003-60x40-sokol": {
+   "scene": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-scene-3d.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-scene-sm-3d.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-qolip.webp"
+   },
+   "tiles": {
+    "A": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-mahsulot-3d.webp"
+   }
+  },
+  "sokol": {
+   "scene": "/catalog/2027/fasad_dekor-sokol-scene.webp",
+   "sceneSm": "/catalog/2027/fasad_dekor-sokol-scene-sm.webp",
+   "molds": {
+    "A": "/catalog/2027/fasad_dekor-sokol-mold-a.webp"
+   },
+   "tiles": {}
+  }
+ }
+}

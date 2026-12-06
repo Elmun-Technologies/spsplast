@@ -662,36 +662,6 @@
    "statusCode": 301
   },
   {
-   "source": "/uz/catalog/facade-decor/sl-001-75x50-sokol",
-   "destination": "/uz/catalog/facade-decor/sl-002-75x40-sokol",
-   "statusCode": 301
-  },
-  {
-   "source": "/ru/catalog/facade-decor/sl-001-75x50-sokol",
-   "destination": "/ru/catalog/facade-decor/sl-002-75x40-sokol",
-   "statusCode": 301
-  },
-  {
-   "source": "/en/catalog/facade-decor/sl-001-75x50-sokol",
-   "destination": "/en/catalog/facade-decor/sl-002-75x40-sokol",
-   "statusCode": 301
-  },
-  {
-   "source": "/uz/catalog/facade-decor/sl-003-60x40-sokol",
-   "destination": "/uz/catalog/facade-decor/sl-002-75x40-sokol",
-   "statusCode": 301
-  },
-  {
-   "source": "/ru/catalog/facade-decor/sl-003-60x40-sokol",
-   "destination": "/ru/catalog/facade-decor/sl-002-75x40-sokol",
-   "statusCode": 301
-  },
-  {
-   "source": "/en/catalog/facade-decor/sl-003-60x40-sokol",
-   "destination": "/en/catalog/facade-decor/sl-002-75x40-sokol",
-   "statusCode": 301
-  },
-  {
    "source": "/uz/catalog/facade/f23-4-tali-travertin",
    "destination": "/uz/catalog/facade",
    "statusCode": 301

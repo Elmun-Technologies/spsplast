@@ -15,6 +15,8 @@
  * - `moldPer` → qolipning 1 m² dagi soni (slug → "5,5"), faqat bo'sh bo'lsa.
  * - `archive` → D01–D18 dekor panellar arxivga (eski katalogda yo'q, biznes qarori 2026-11-15).
  * - `retire`  → {"eski-slug": "qoladigan-slug"}: takror kiritilgan qolip arxivga, sahifasi qoladiganiga 301 (statik xarita).
+ * - `restore` → ["slug"]: avval `retire` bilan arxivga olingan qolip qaytariladi (status `published`); statik katalogda
+ *               buning uchun eski fayldagi `retire` yozuvi olib tashlanadi (301 ham o'zi yo'qoladi).
  * Keyin admin → "Nashr qilish" (yoki Coolify Redeploy) — sayt yangi snapshot bilan qayta yig'iladi.
  *
  * `--pending` (deploy'da, `db:migrate:deploy` dan keyin): barcha `scripts/catalog-add-*.json` nom tartibida; bazadagi
@@ -182,6 +184,17 @@ async function syncFile(db: Db, data: SyncData): Promise<string> {
     retired += res.length;
   }
 
+  // `restore` — arxivga olingan qolip qaytadi (egasi haqiqiy qolip suratini bergach): faqat `archived` bo'lsa.
+  let restored = 0;
+  for (const slug of (data.restore ?? []) as string[]) {
+    const res = await db
+      .update(products)
+      .set({ status: 'published', updatedAt: new Date() })
+      .where(and(eq(products.slug, slug), eq(products.status, 'archived')))
+      .returning({ id: products.id });
+    restored += res.length;
+  }
+
   let archived = 0;
   for (const code of (data.archive ?? []) as string[]) {
     const res = await db
@@ -191,7 +204,7 @@ async function syncFile(db: Db, data: SyncData): Promise<string> {
       .returning({ id: products.id });
     archived += res.length;
   }
-  return `Qo'shildi: ${added} / ${(data.add ?? []).length}; rasm qo'yildi: ${imaged}; rasm yangilandi: ${refreshed}; ruscha nom: ${named}; tuzatildi: ${patched}; 1 m²: ${perFilled}; arxivga: ${archived + retired}.`;
+  return `Qo'shildi: ${added} / ${(data.add ?? []).length}; rasm qo'yildi: ${imaged}; rasm yangilandi: ${refreshed}; ruscha nom: ${named}; tuzatildi: ${patched}; 1 m²: ${perFilled}; arxivga: ${archived + retired}; qaytarildi: ${restored}.`;
 }
 
 async function pending(db: Db): Promise<void> {
