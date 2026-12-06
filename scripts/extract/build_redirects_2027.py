@@ -154,6 +154,12 @@ def main() -> None:
         "destination": "/catalog/pdf/sps-qoliplar-katalogi.pdf",
         "statusCode": 301,
     })
+    # 2026-12-02, egasi: alohida skameyka katalogi yo'q — skameyka qoliplari yevrozabor katalogida
+    redirects.append({
+        "source": "/catalog/pdf/sps-katalog-skameyka.pdf",
+        "destination": "/catalog/pdf/sps-yevrozabor-qoliplari.pdf",
+        "statusCode": 301,
+    })
     for lang in LOCALES:
         for src, dst in static_map.items():
             stats["static"] += 1

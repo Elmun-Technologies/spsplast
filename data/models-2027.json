@@ -8272,9 +8272,9 @@
    "slug": "s02-skameyka-oyogi-2",
    "section": "skameyka",
    "name": {
-    "uz": "Skameyka oyog‘i 2",
-    "ru": "Ножка скамейки 2",
-    "en": "Bench leg 2"
+    "uz": "Skameyka yon qismi «Klassik»",
+    "ru": "Боковина скамейки «Классик»",
+    "en": "Bench side «Classic»"
    },
    "subtitle": {
     "uz": null,
@@ -8360,9 +8360,9 @@
    "slug": "s04-skameyka-oyogi-4",
    "section": "skameyka",
    "name": {
-    "uz": "Skameyka oyog‘i 4",
-    "ru": "Ножка скамейки 4",
-    "en": "Bench leg 4"
+    "uz": "Skameyka yon qismi «Usimlik»",
+    "ru": "Боковина скамейки «Усимлик»",
+    "en": "Bench side «Usimlik»"
    },
    "subtitle": {
     "uz": null,
@@ -8392,11 +8392,9 @@
     "scene": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-qolip.webp"
+     "A": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-mold-a.webp"
     },
-    "tiles": {
-     "A": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-mahsulot.webp"
-    }
+    "tiles": {}
    }
   },
   {
@@ -8491,9 +8489,9 @@
    "slug": "s07-skameyka-oyogi-7",
    "section": "skameyka",
    "name": {
-    "uz": "Skameyka oyog‘i 7",
-    "ru": "Ножка скамейки 7",
-    "en": "Bench leg 7"
+    "uz": "Skameyka yon qismi «Panjara»",
+    "ru": "Боковина скамейки «Панжара»",
+    "en": "Bench side «Panjara»"
    },
    "subtitle": {
     "uz": null,
@@ -8523,11 +8521,9 @@
     "scene": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-scene-3d.webp",
     "sceneSm": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-qolip.webp"
+     "A": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-mold-a.webp"
     },
-    "tiles": {
-     "A": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-mahsulot-3d.webp"
-    }
+    "tiles": {}
    }
   },
   {
@@ -9701,8 +9697,8 @@
    "specs": [],
    "sizeEstimated": false,
    "images": {
-    "scene": "/catalog/2027/zabor-z03-yevrozabor-reykalar-scene-3d.webp",
-    "sceneSm": "/catalog/2027/zabor-z03-yevrozabor-reykalar-scene-sm-3d.webp",
+    "scene": "/catalog/2027/zabor-z03-yevrozabor-reykalar-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-z03-yevrozabor-reykalar-scene-sm.webp",
     "molds": {
      "A": "/catalog/2027/zabor-z03-yevrozabor-reykalar-mold-a.webp"
     },
@@ -9920,6 +9916,50 @@
     "sceneSm": "/catalog/2027/zabor-z09-yevrozabor-3d-romblar-scene-sm-3d.webp",
     "molds": {
      "A": "/catalog/2027/zabor-z09-yevrozabor-3d-romblar-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
+   "key": "yevrozabor-milli-arka",
+   "code": null,
+   "slug": "yevrozabor-milli-arka",
+   "section": "zabor",
+   "name": {
+    "uz": "Yevrozabor «Milli arka»",
+    "ru": "Еврозабор «Милли арка»",
+    "en": "Euro fence «Milli arch»"
+   },
+   "subtitle": {
+    "uz": "Zabor paneli",
+    "ru": "Заборная панель",
+    "en": "Fence panel"
+   },
+   "note": null,
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "depth": "50",
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-yevrozabor-milli-arka-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-yevrozabor-milli-arka-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-yevrozabor-milli-arka-mold-a.webp"
     },
     "tiles": {}
    }
@@ -16705,7 +16745,7 @@
     "scene": "/catalog/2027/skameyka-skameyka-royal-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-skameyka-royal-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-skameyka-royal-qolip.webp"
+     "A": "/catalog/2027/skameyka-skameyka-royal-mold-a.webp"
     },
     "tiles": {
      "A": "/catalog/2027/skameyka-skameyka-royal-mahsulot.webp"
@@ -16819,7 +16859,7 @@
     "scene": "/catalog/2027/skameyka-skameyka-komfort-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-skameyka-komfort-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-skameyka-komfort-qolip.webp"
+     "A": "/catalog/2027/skameyka-skameyka-komfort-mold-a.webp"
     },
     "tiles": {
      "A": "/catalog/2027/skameyka-skameyka-komfort-mahsulot.webp"
@@ -16933,7 +16973,7 @@
     "scene": "/catalog/2027/skameyka-skameyka-modern-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-skameyka-modern-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-skameyka-modern-qolip.webp"
+     "A": "/catalog/2027/skameyka-skameyka-modern-mold-a.webp"
     },
     "tiles": {
      "A": "/catalog/2027/skameyka-skameyka-modern-mahsulot.webp"
@@ -17687,6 +17727,56 @@
    }
   },
   {
+   "key": "soty-ustun-qopqogi",
+   "code": null,
+   "slug": "soty-ustun-qopqogi",
+   "section": "zabor",
+   "name": {
+    "uz": "Soty ustun qopqog‘i",
+    "ru": "Колпак на столб «Соты»",
+    "en": "Honeycomb post cap"
+   },
+   "subtitle": {
+    "uz": "Ustun qopqog‘i",
+    "ru": "Колпак на столб",
+    "en": "Post cap"
+   },
+   "note": {
+    "uz": "To‘rt qiyali piramida shaklidagi ustun qopqog‘i: har bir qiyada uzun olti burchakli «soty» katakchalari, markazda X shaklidagi tizma. Qolip o‘lchamlari aniqlanmoqda — menejerdan so‘rang.",
+    "ru": "Колпак на столб в форме четырёхскатной пирамиды: на каждом скате удлинённые шестигранные «соты», по центру гребень в виде X. Размеры формы уточняются — уточняйте у менеджера.",
+    "en": "Four-slope pyramid post cap: elongated hexagonal honeycomb cells on every slope and an X-shaped ridge in the centre. Mold dimensions are being confirmed — ask the manager."
+   },
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": null,
+     "depth": null,
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": null,
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-soty-ustun-qopqogi-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-soty-ustun-qopqogi-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-soty-ustun-qopqogi-mold-a.webp"
+    },
+    "tiles": {
+     "A": "/catalog/2027/zabor-soty-ustun-qopqogi-tile-a.webp"
+    }
+   }
+  },
+  {
    "key": "qoya-relyefli-gisht",
    "code": null,
    "slug": "qoya-relyefli-gisht",
@@ -17867,6 +17957,408 @@
     },
     "tiles": {
      "A": "/catalog/2027/fasad-pogonali-gisht-paneli-tile-a.webp"
+    }
+   }
+  },
+  {
+   "key": "yevrozabor-milli-doira",
+   "code": null,
+   "slug": "yevrozabor-milli-doira",
+   "section": "zabor",
+   "name": {
+    "uz": "Yevrozabor «Milli doira»",
+    "ru": "Еврозабор «Милли круг»",
+    "en": "Euro fence «Milli circle»"
+   },
+   "subtitle": {
+    "uz": "Zabor paneli",
+    "ru": "Заборная панель",
+    "en": "Fence panel"
+   },
+   "note": null,
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "depth": "50",
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-yevrozabor-milli-doira-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-yevrozabor-milli-doira-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-yevrozabor-milli-doira-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
+   "key": "yevrozabor-milli-labirint",
+   "code": null,
+   "slug": "yevrozabor-milli-labirint",
+   "section": "zabor",
+   "name": {
+    "uz": "Yevrozabor «Milli labirint»",
+    "ru": "Еврозабор «Милли лабиринт»",
+    "en": "Euro fence «Milli labyrinth»"
+   },
+   "subtitle": {
+    "uz": "Zabor paneli",
+    "ru": "Заборная панель",
+    "en": "Fence panel"
+   },
+   "note": null,
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "depth": "50",
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-yevrozabor-milli-labirint-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-yevrozabor-milli-labirint-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-yevrozabor-milli-labirint-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
+   "key": "yevrozabor-ornament",
+   "code": null,
+   "slug": "yevrozabor-ornament",
+   "section": "zabor",
+   "name": {
+    "uz": "Yevrozabor «Ornament»",
+    "ru": "Еврозабор «Орнамент»",
+    "en": "Euro fence «Ornament»"
+   },
+   "subtitle": {
+    "uz": "Zabor paneli",
+    "ru": "Заборная панель",
+    "en": "Fence panel"
+   },
+   "note": null,
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "depth": "50",
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-yevrozabor-ornament-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-yevrozabor-ornament-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-yevrozabor-ornament-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
+   "key": "yevrozabor-gisht",
+   "code": null,
+   "slug": "yevrozabor-gisht",
+   "section": "zabor",
+   "name": {
+    "uz": "Yevrozabor «G‘isht»",
+    "ru": "Еврозабор «Кирпич»",
+    "en": "Euro fence «Brick»"
+   },
+   "subtitle": {
+    "uz": "Zabor paneli",
+    "ru": "Заборная панель",
+    "en": "Fence panel"
+   },
+   "note": null,
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "depth": "50",
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-yevrozabor-gisht-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-yevrozabor-gisht-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-yevrozabor-gisht-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
+   "key": "yevrozabor-gisht-meandr",
+   "code": null,
+   "slug": "yevrozabor-gisht-meandr",
+   "section": "zabor",
+   "name": {
+    "uz": "Yevrozabor «G‘isht meandr»",
+    "ru": "Еврозабор «Кирпич меандр»",
+    "en": "Euro fence «Brick meander»"
+   },
+   "subtitle": {
+    "uz": "Zabor paneli",
+    "ru": "Заборная панель",
+    "en": "Fence panel"
+   },
+   "note": null,
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "depth": "50",
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-yevrozabor-gisht-meandr-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-yevrozabor-gisht-meandr-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-yevrozabor-gisht-meandr-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
+   "key": "yevrozabor-tosh",
+   "code": null,
+   "slug": "yevrozabor-tosh",
+   "section": "zabor",
+   "name": {
+    "uz": "Yevrozabor «Tosh»",
+    "ru": "Еврозабор «Камень»",
+    "en": "Euro fence «Stone»"
+   },
+   "subtitle": {
+    "uz": "Zabor paneli",
+    "ru": "Заборная панель",
+    "en": "Fence panel"
+   },
+   "note": null,
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "depth": "50",
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-yevrozabor-tosh-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-yevrozabor-tosh-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-yevrozabor-tosh-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
+   "key": "yevrozabor-plitnyak",
+   "code": null,
+   "slug": "yevrozabor-plitnyak",
+   "section": "zabor",
+   "name": {
+    "uz": "Yevrozabor «Plitnyak»",
+    "ru": "Еврозабор «Плитняк»",
+    "en": "Euro fence «Flagstone»"
+   },
+   "subtitle": {
+    "uz": "Zabor paneli",
+    "ru": "Заборная панель",
+    "en": "Fence panel"
+   },
+   "note": null,
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "depth": "50",
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-yevrozabor-plitnyak-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-yevrozabor-plitnyak-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-yevrozabor-plitnyak-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
+   "key": "yevrozabor-tosh-bloklar",
+   "code": null,
+   "slug": "yevrozabor-tosh-bloklar",
+   "section": "zabor",
+   "name": {
+    "uz": "Yevrozabor «Tosh bloklar»",
+    "ru": "Еврозабор «Каменные блоки»",
+    "en": "Euro fence «Stone blocks»"
+   },
+   "subtitle": {
+    "uz": "Zabor paneli",
+    "ru": "Заборная панель",
+    "en": "Fence panel"
+   },
+   "note": null,
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "depth": "50",
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": "500×1900",
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-yevrozabor-tosh-bloklar-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-yevrozabor-tosh-bloklar-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-yevrozabor-tosh-bloklar-mold-a.webp"
+    },
+    "tiles": {}
+   }
+  },
+  {
+   "key": "soty-ikki-qiyali-qopqoq",
+   "code": null,
+   "slug": "soty-ikki-qiyali-qopqoq",
+   "section": "zabor",
+   "name": {
+    "uz": "Soty ikki qiyali qopqoq",
+    "ru": "Парапет двускатный «Соты»",
+    "en": "Honeycomb gable coping"
+   },
+   "subtitle": {
+    "uz": "Devor qopqog‘i",
+    "ru": "Парапет на забор",
+    "en": "Wall coping"
+   },
+   "note": {
+    "uz": "Zabor devori va to‘siq ustuniga qo‘yiladigan ikki qiyali qopqoq: tizma uzunasiga, ikkala qiyada olti burchakli «soty» naqshi, uchlari yumaloq. Qolip o‘lchamlari aniqlanmoqda — menejerdan so‘rang.",
+    "ru": "Двускатный парапет на стену забора: конёк вдоль длинной оси, на обоих скатах шестигранный рисунок «соты», торцы скруглены. Размеры формы уточняются — уточняйте у менеджера.",
+    "en": "Two-slope coping for fence walls: ridge along the long axis, hexagonal honeycomb pattern on both slopes, rounded ends. Mold dimensions are being confirmed — ask the manager."
+   },
+   "kg": null,
+   "molds": [
+    {
+     "l": "A",
+     "size": null,
+     "depth": null,
+     "g": null
+    }
+   ],
+   "tiles": [
+    {
+     "l": "A",
+     "size": null,
+     "per": null,
+     "cap": null
+    }
+   ],
+   "specs": [],
+   "sizeEstimated": false,
+   "images": {
+    "scene": "/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-scene.webp",
+    "sceneSm": "/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-scene-sm.webp",
+    "molds": {
+     "A": "/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-mold-a.webp"
+    },
+    "tiles": {
+     "A": "/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-tile-a.webp"
     }
    }
   }
