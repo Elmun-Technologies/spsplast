@@ -20,7 +20,7 @@ const b = await chromium.launch({ executablePath: process.env.PW_CHROMIUM_PATH |
 const pg = await b.newPage({ viewport: { width: +w, height: +h } });
 pg.on('pageerror', (e) => console.log('ERR', String(e))); pg.on('console', (m) => (m.type() === 'error' || m.text().startsWith('[i]')) && console.log(m.text()));
 const t0 = Date.now();
-await pg.goto(`http://127.0.0.1:${srv.address().port}/render/${page}?w=${w}&h=${h}&${query}`);
+await pg.goto(`http://127.0.0.1:${srv.address().port}/render/${page}?w=${w}&h=${h}&${query}`, { timeout: 300000 });
 await pg.waitForFunction(() => window.__done, null, { timeout: 600000 });
 const err = await pg.evaluate(() => window.__err); if (err) { console.log(err); process.exit(1); }
 const b64 = (await pg.evaluate(() => window.__png())).split(',')[1];

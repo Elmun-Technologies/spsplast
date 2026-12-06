@@ -1,0 +1,36 @@
+{
+  "comment": "2026-12-01: Алтай (egasi) — 9 katakli bruschatka qolipi, tabiiy tosh fakturasi, 200×100×40, 1 m² ga 6 qolip. «Коллекция 2027» novinkasi, ro'yxat boshida (`top`). Rasmlar egasidan: qolip — mijoz kartochkasidagi surat (oq fon), natija — egasi bergan terilgan rasm. Qolip vazni hali noma'lum.",
+  "applyStatic": true,
+  "add": [
+    {
+      "key": "altay",
+      "code": null,
+      "slug": "altay",
+      "section": "trotuar",
+      "novinka": true,
+      "top": true,
+      "name": { "uz": "Altay", "ru": "Алтай", "en": "Altay" },
+      "subtitle": {
+        "uz": "Tabiiy tosh fakturasi · 9 katak",
+        "ru": "Фактура натурального камня · 9 ячеек",
+        "en": "Natural stone texture · 9 cavities"
+      },
+      "note": {
+        "uz": "Yuzasi yengil relyefli tabiiy tosh fakturasi. Klassik bruschatka formati, 40 mm qalinlik: bitta qolipda 9 dona, 1 m² ga 6 qolip. Yo‘lak, hovli, terrasa va avtoturargohlar uchun.",
+        "ru": "Фактура натурального камня с лёгким рельефом поверхности. Классический формат брусчатки толщиной 40 мм: 9 кирпичиков в одной форме, 6 форм на 1 м². Для дорожек, дворов, террас и парковочных зон.",
+        "en": "Natural stone texture with a light surface relief. Classic paver format, 40 mm thick: 9 pavers per mold, 6 molds per m². For paths, yards, terraces and parking areas."
+      },
+      "kg": null,
+      "molds": [{ "l": "A", "size": "200×100×40", "depth": "40", "g": null }],
+      "tiles": [{ "l": "A", "size": "200×100×40", "per": "6", "cap": 9 }],
+      "specs": [],
+      "sizeEstimated": false,
+      "images": {
+        "scene": "/catalog/2027/trotuar-altay-scene.webp",
+        "sceneSm": "/catalog/2027/trotuar-altay-scene-sm.webp",
+        "molds": { "A": "/catalog/2027/trotuar-altay-mold-a.webp" },
+        "tiles": {}
+      }
+    }
+  ]
+}

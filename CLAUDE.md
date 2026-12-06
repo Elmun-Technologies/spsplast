@@ -160,7 +160,7 @@ content should not be indexed (since 2026-11-12 all 7 sections have models).
    "Zayafka qoldirish", "Zayafka ro'yxati", "Ulgurji va hamkorlik".
 2. **The word "yaratish" (any form) is banned in Uzbek copy** — use "ishlab chiqarilgan".
    Enforced by `tests/models2027.test.js` and `tests/foundation2027.test.js`.
-3. Approved numbers only: 20 yil tajriba, 18 000 m²/oy, 740+ obyekt, 8 eksport davlati,
+3. Approved numbers only: 20 yil tajriba, 18 000 m²/oy, 740+ obyekt, 9 eksport davlati (2026-12-01: + Afg‘oniston; admin → Sozlamalar qiymati ustun),
    catalog counts from `data/models-2027.json` (never hardcode 152 in UI).
 4. Business-pending values are **never shown as `[...]` on the site** (decision 2026-10-18,
    UI audit: they made the site look fake). Use honest neutral copy ("Menejer bilan
@@ -698,10 +698,45 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 - **Рокки natijasi qolipdan (2026-12-01, egasi)**: 2026-11-26 da qo'yilgan «Limestone and taupe» rasmida boshqa plitka (Farovonga
   o'xshash) edi — endi `scripts/3d/sahna/rokki-2026-12-01/` (GLB shakli/terilishi + qolip suratidan relyef) → `public/3d/t63/r_04.jpg`, PDF 102-bet (`fix17`).
   Farovon (`65-farovon`) ga egasi aytmaguncha tegilmaydi.
+- **Алтай — 2027 novinkasi, birinchi (2026-12-01, egasi)**: `scripts/catalog-add-2026-12-01-altay.json` (`add`, `novinka` + **`top: true`** —
+  statik katalogda ham eng boshida; bazada catalog-sync yangi novinkani baribir tepaga qo'yadi). 9 katakli qolip, 200×100×40, 1 m² ga 6 qolip,
+  qolip vazni noma'lum. Rasmlar: `media-src/live/altay-qolip.jpg` (mijoz kartochkasidagi surat, oq fon → floodfill niqob) va `altay-sahna.jpg`
+  (egasining terilgan rasmi). PDF: `fix18-2026-12-01.py` (out17 → out18) — yangi 4-bet №001 (to'liq bet, sayt QR), keyingi barcha model/bet
+  raqamlari +1 (Вегас 2 = №120, **128 bet**), «Коллекция 2027» 17 katak (pages9 `NV` boshida АЛТАЙ, qizil katak 1 ustun).
+- **Терраццо raqamsiz (2026-12-01, egasi: «№1 №2 №3 kabi raqamlash kerak emas»)**: saytda nomlar o'lcham bilan — Терраццо 40×40 / 40×20 /
+  20×20 (`catalog-add-2026-12-01-z-terratsso-nomlar.json`, `patch`; slug `terratsso-1/2/3` o'zgarmagan). PDF 20-bet sarlavhasi «КОМПЛЕКТ ИЗ 3 ФОРМ»:
+  `fix19-2026-12-01.py` (out18 → out19). Model nomlariga «№N» qo'shmang.
+- **Katalogda model raqamlari yo'q (2026-12-01, egasi: «raqamlar kerak emas», butun katalogdan)**: barcha model betlaridan «№ 0NN» olib
+  tashlandi, logo o'ng chetga surildi; «Коллекция 2027» katakchalarida raqam yo'q, «Заказ» betida «назовите модель». `fix20-2026-12-01.py`
+  (out19 → out20), pages9. Bet raqamlari (pastda) qoladi. Yangi bet terganda «№» qo'ymang.
 - **Telefonlar (2026-12-01, egasi)**: `+998 33 338 77 72` ishlatilmaydi. Savdo raqamlari faqat `+998 98 300 77 72` (asosiy, WhatsApp) va
   `+998 33 888 77 72`. `phone_sales2` standarti = 888, `phone_sales3` bo'sh; `CONTACTS_2027.sales` takror raqamni tashlaydi. Admin → Sozlamalar →
   Kontaktlarda 338 yozilgan bo'lsa — o'chiring. PDF: trotuar 127-bet (`fix14-2026-12-01.py`, out13 → out14), fasad 71-bet va fasad-mahsulot 107-bet
   (`fix-telefon-fasad-2026-12-01.py`: qator o'chadi, pastdagilar ko'tariladi, «spsplast.com» → «spsplast.uz»). Test: `tests/foundation2027.test.js`.
+- **Yevrozabor qoliplari (2026-12-01, egasi: «maksimal sifat», `scripts/catalog-add-2026-12-01-yevrozabor.json`)**: 9 ta yangi zabor qolipi
+  (Milli arka / doira / labirint, Ornament, G‘isht, G‘isht meandr, Tosh, Plitnyak, Tosh bloklar) + Z03 Reykalar rasmi — hammasi zavoddagi asl DSC
+  suratlaridan (6000 px, perspektiva to‘g‘rilangan). Sahna = qolip relyefidan qurilgan beton seksiya (`scripts/3d/yevrozabor-2026-12-01/`, AI emas).
+  Z01/Z02/Z04–Z09 ning faqat eski suv belgili rasmi bor — egasi surat bermaguncha o‘zgartirilmadi. Kod (Z..) yangi qoliplarga berilmagan.
+  Eksport: **9 davlat** (Afg‘oniston qo‘shildi) — `integrations.ts` fallback; admin → Sozlamalar'da 8 yozilgan bo‘lsa, o‘sha ustun.
+- **«Soty» qopqoqlari (2026-12-02, `scripts/catalog-add-2026-12-02-z-qopqoq-soty.json`, `scripts/3d/sahna/qopqoq-2026-12-02/README.md`)** — keep them:
+  - Ikki yangi oq ABS qolip (egasining IMG_3941–3948 suratlari — faqat ma'lumot, saytga/katalogga QO'YILMAYDI): `soty-ustun-qopqogi`
+    (to'rt qiyali piramida, X tizma) va `soty-ikki-qiyali-qopqoq` (uzun, tizma uzunasiga), bo'lim zabor, subtitle «Ustun qopqog‘i» / «Devor qopqog‘i».
+    Rasmlar — suratdan o'lchangan naqshdan balandlik xaritasi (`hm.py`) → three.js (`scripts/3d/sahna/qopqoq.{html,js}`): qolip (`-qolip`),
+    beton quyma (`-plitka`, model sahifasida «tayyor» rasm), sahna (`-sahna`, g'isht ustun + devor, hovli devori orqada). AI generatsiya yo'q.
+  - **O'lchamlar NOMA'LUM**: saytda `size: null`, matnda «уточняется»; renderdagi o'lcham (piramida ≈ 450 mm, ikki qiyali ≈ 320×640 mm, olti burchak
+    uchidan-uchiga 70 mm) TAXMINIY — egasi haqiqiy o'lchamni bersa `hm.py` dagi `S/W/L/HT` ni va `patch` ni yangilang. Niqoblar «kompozitsiya alfa» (sha bilan).
+  - Katalog (`yevrozabor-2026-12-01.py`): panellardan keyin 2 ta qopqoq beti (23 bet), eskizlar `cap_svg()`; kirish rasmlari `$KQ/{studio,inset,sc}`.
+- **Yevrozabor + skameyka: bitta katalog, «chok»siz qoliplar (2026-12-02, egasi)** — keep them:
+  - Oq qoliplar o‘rtasidagi vertikal tasma CHOK EMAS — zavod tom ustunining soyasi (qolip bir butun). `scripts/3d/yevrozabor-2026-12-01/`
+    `deseam_all.py`: tekis relyefli qoliplarda `relight.py` (soya log-domenda olinadi, haqiqiy relyef saqlanadi), tosh bloklar va g‘isht
+    qatorlarida `quilt.py` (shu qolipning boshqa joyidan yo‘naltirilgan parcha + Poisson). Davr bo‘yicha siljitish (`deseam.py`) chok
+    joylashuvini buzgani uchun ishlatilmaydi. Qora PP: tomchi/chang nuqtalari inpaint, osmon aksi tekislanadi. Yangi surat kelsa — 100% kesmada tekshiring.
+  - Sahna: `scripts/3d/sahna/fence.html` (three.js, HDRI bog‘, quyosh/soya, brusçatka, poydevor), 1500×2120, birinchi ustun kadrda.
+  - **Alohida skameyka katalogi yo‘q**: skameyka qoliplari (Klassik S02, Usimlik S04, Panjara S07, Royal, Komfort, Modern) shu katalogda;
+    `catalogKeyForSection('skameyka')` va tayyor skameyka/zabor → `yevrozabor`; `sps-katalog-skameyka.pdf` o‘chirildi (301 → yevrozabor PDF);
+    flip tab: «Еврозаборы и скамейки». S02/S04/S07 nomi — `catalog-add-2026-12-02-z-skameyka.json` `patch` (slug o‘zgarmagan).
+    Skameyka qolip rasmlari zavoddagi DSC00141–00153 dan rembg kesma (`skameyka/`), sahna — asl DSC surat; Klassik rasmi va Panjara sahnasi o‘zgarmagan.
+  - Katalog: `scripts/pdf/yevrozabor-2026-12-01.py <web|max>` (A4 yotiq, 21 bet; yevrozabor 10 + skameyka 6). Model raqami («№») va «2026» yo‘q.
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan

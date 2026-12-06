@@ -1,14 +1,16 @@
+# 2026-12-06 (egasi): eksport 9 davlat (+ Афганистан): EXPORT, «9 стран», «ЭКСПОРТ В 9 СТРАН».
+# (ab-ex: 9 davlat ro‘yxati sig‘ishi uchun shrift 5pt -> 4.7pt)
 # 2026-11-26 (egasi): boshidagi 3 bet (muqova, zavod, «Коллекция 2027») + oxirgi 3 bet (buyurtma, kontaktlar, orqa muqova)
 # qayta terildi; novinka betlariga (4..20) osma «2027» belgisi qatlami. Chiqish: /tmp/pdfw/p9/pages9_<web|max>.pdf
 # (1-6 bet = to'liq betlar, 7-23 = shaffof qatlamlar). Rasmlar: assets.py.
 import sys, os, subprocess
 VAR = sys.argv[1]
 SITE = 'spsplast.uz'
-NV = ['АНТАРА', 'АНТАРА 2', 'НАЦИОНАЛ 1', 'НАЦИОНАЛ 2', 'МИЛЛИОН', 'КРЫМ · ВАЛДАЙ · САЯНЫ', 'ЛАБИРИНТ', 'ДОРОЖКА КРУГЛАЯ',
+NV = ['АЛТАЙ', 'АНТАРА', 'АНТАРА 2', 'НАЦИОНАЛ 1', 'НАЦИОНАЛ 2', 'МИЛЛИОН', 'КРЫМ · ВАЛДАЙ · САЯНЫ', 'ЛАБИРИНТ', 'ДОРОЖКА КРУГЛАЯ',
       'ДОРОЖКА ПОЛОСА', 'ПЛЕТЁНКА', 'ПАРКЕТ', 'СПИЛ ДЕРЕВА', 'КАДАМ', 'БОРДЮР ВЕРСАЧЕ', 'БОРДЮР ВЕРСАЧЕ СЕТКА', 'ТЕРРАЦЦО']
 TAB = '<div class="nt{c}"><s>{a}</s><b>2027</b><u>КОЛЛЕКЦИЯ</u></div>'
 
-EXPORT = 'Россия · Казахстан · Беларусь · Кыргызстан · Таджикистан · Азербайджан · Армения · Грузия'
+EXPORT = 'Россия · Казахстан · Беларусь · Кыргызстан · Таджикистан · Азербайджан · Армения · Грузия · Афганистан'
 COVER = os.environ.get('COVER', 'graphite')   # graphite (tanlangan) | light | red — rasmsiz tipografik muqova, yil yozilmaydi (egasi, 2026-11-26)
 def cover_html(theme):
     logo = {'light': 'logo', 'red': 'logo-allwhite'}.get(theme, 'logo-white')
@@ -17,22 +19,22 @@ def cover_html(theme):
 <div class="cv-mid"><div class="kick">ФОРМЫ ДЛЯ ТРОТУАРНОЙ ПЛИТКИ</div><h1>КАТАЛОГ</h1>
 <p>Пластиковые формы из полипропилена —<br>напрямую с завода в Ташкенте.</p></div>
 <div class="cv-b"><div class="cv-facts"><div><b>20<em>лет</em></b><span>ОПЫТА</span></div><div><b>18 000<em>м²</em></b><span>В МЕСЯЦ</span></div>
-<div><b>740+</b><span>ОБЪЕКТОВ</span></div><div><b>8<em>стран</em></b><span>ЭКСПОРТ</span></div></div>
+<div><b>740+</b><span>ОБЪЕКТОВ</span></div><div><b>9<em>стран</em></b><span>ЭКСПОРТ</span></div></div>
 <div class="cv-ex"><span>ЭКСПОРТ</span>{EXPORT}</div></div><div class="cv-site">{SITE}</div></section>"""
 cover = cover_html(COVER)
 
 about = f'''<section class="pg ab"><div class="ab-l"><div class="kick">О КОМПАНИИ</div><h2 class="fh">Завод<br>в Ташкенте<i>.</i></h2>
 <p class="fp">Stone Profy Servise (SPS) 20 лет производит пластиковые формы для тротуарной плитки, фасадного декора, еврозаборов и малых архитектурных форм. Собственное производство из полипропилена (PP) и ABS-пластика: вы покупаете у завода, без посредников.</p>
 <div class="rng"><span>ФОРМЫ ДЛЯ</span><div><b>Тротуарной плитки</b><b>Фасадной плитки</b><b>Термопанелей</b><b>Фасадного декора</b><b>Еврозаборов</b><b>Скамеек</b></div></div>
-<div class="stats"><div><b>20<em>лет</em></b><span>ОПЫТА</span></div><div><b>18 000<em>м²</em></b><span>В МЕСЯЦ</span></div><div><b>740+</b><span>ОБЪЕКТОВ</span></div><div><b>8<em>стран</em></b><span>ЭКСПОРТ</span></div></div></div>
+<div class="stats"><div><b>20<em>лет</em></b><span>ОПЫТА</span></div><div><b>18 000<em>м²</em></b><span>В МЕСЯЦ</span></div><div><b>740+</b><span>ОБЪЕКТОВ</span></div><div><b>9<em>стран</em></b><span>ЭКСПОРТ</span></div></div></div>
 <div class="ab-r"><img src="{VAR}/factory.jpg"><div class="ab-cap">ПРОИЗВОДСТВО · ТАШКЕНТ</div>
 <div class="ab-f"><div><i>01</i><b>Напрямую с завода</b><p>Производство, склад и отгрузка — в одном месте.</p></div>
 <div><i>02</i><b>Форма в 3D</b><p>QR-код на странице модели открывает форму и раскладку плитки в 3D.</p></div>
 <div><i>03</i><b>Под ваш проект</b><p>Изготовим форму по вашему образцу или чертежу.</p></div></div>
-<div class="ab-ex"><span>ЭКСПОРТ В 8 СТРАН</span>{EXPORT}</div></div></section>'''
+<div class="ab-ex"><span>ЭКСПОРТ В 9 СТРАН</span>{EXPORT}</div></div></section>'''
 
-NVIMG = [1, 2, 3, 4, 18, 6] + list(range(8, 18))   # 07 = Сланец — olib tashlandi (egasi, 2026-12-01: bunday model yo'q)   # 18 = Миллион (2026-11-30 «Национал 3»; nomi 2026-12-01)   # nvNN.jpg — eski tartib (05 = Rim, olib tashlandi 2026-11-26)
-cells = ''.join(f'<div class="cc"><img src="{VAR}/nv{NVIMG[i - 1]:02d}.jpg"><em>№ {i:03d}</em><b>{n}</b></div>' for i, n in enumerate(NV, 1))
+NVIMG = [19, 1, 2, 3, 4, 18, 6] + list(range(8, 18))   # 19 = Алтай (2026-12-01, egasi: 2027 novinkasi, birinchi; red katak 1 ustun)   # 07 = Сланец — olib tashlandi (egasi, 2026-12-01: bunday model yo'q)   # 18 = Миллион (2026-11-30 «Национал 3»; nomi 2026-12-01)   # nvNN.jpg — eski tartib (05 = Rim, olib tashlandi 2026-11-26)
+cells = ''.join(f'<div class="cc"><img src="{VAR}/nv{NVIMG[i - 1]:02d}.jpg"><b>{n}</b></div>' for i, n in enumerate(NV, 1))
 coll = f'''<section class="pg co"><div class="co-l"><div class="kick">НОВИНКИ</div><h2 class="co-h">Коллекция<br><span>2027</span></h2>
 <p class="co-p">Новые формы сезона — в начале каталога: национальные орнаменты, плиты крупного формата, тактильная плитка и бордюры.</p>
 <div class="co-key">{TAB.format(c=' nt-key', a='НОВИНКА')}<p>Страницы новинок отмечены<br>этим знаком.</p></div>
@@ -40,8 +42,8 @@ coll = f'''<section class="pg co"><div class="co-l"><div class="kick">НОВИН
 <div class="co-g">{cells}<div class="cc cc-r"><b>Новые<br>формы<br>сезона</b><span>→</span></div></div></section>'''
 
 order = f'''<section class="pg od"><div class="od-l"><div class="kick">ЗАКАЗ</div><h2 class="fh">Как заказать<br>формы<i>.</i></h2><div class="olist">
-<div><i>01</i><b>ВЫБЕРИТЕ МОДЕЛЬ</b><p>В каталоге или на сайте {SITE}. Номер модели указан на каждой странице.</p></div>
-<div><i>02</i><b>ОСТАВЬТЕ ЗАЯВКУ</b><p>Позвоните или напишите в Telegram / WhatsApp. Назовите номер модели и площадь — менеджер рассчитает количество форм и стоимость.</p></div>
+<div><i>01</i><b>ВЫБЕРИТЕ МОДЕЛЬ</b><p>В каталоге или на сайте {SITE}. Название модели указано на каждой странице.</p></div>
+<div><i>02</i><b>ОСТАВЬТЕ ЗАЯВКУ</b><p>Позвоните или напишите в Telegram / WhatsApp. Назовите модель и площадь — менеджер рассчитает количество форм и стоимость.</p></div>
 <div><i>03</i><b>ОТГРУЗКА С ЗАВОДА</b><p>Формы комплектуются и отгружаются со склада в Ташкенте.</p></div>
 <div><i>04</i><b>ДОСТАВКА</b><p>По Узбекистану и в страны СНГ — с инвойсом и упаковочным листом.</p></div></div>
 <div class="od-n">Цены в каталоге не указаны: стоимость зависит от модели, материала формы и объёма заказа.</div></div>
@@ -61,7 +63,7 @@ contact = f'''<section class="pg en"><div class="en-l"><img class="logo" src="{V
 back = f'''<section class="pg bk"><img class="bg" src="{VAR}/back.jpg"><div class="bk-c"><img class="bk-logo" src="{VAR}/logo-white.png">
 <div class="bk-t">Формы для тротуарной плитки,<br>фасада и декора — с завода<br>в Ташкенте<i>.</i></div>
 <div class="bk-l"><span>+998 98 300 77 72</span><span>{SITE}</span><span>@spsplastuz</span></div></div>
-<div class="bk-q"><img src="{VAR}/qsite.png"><span>{SITE}</span></div><div class="bk-f">STONE PROFY SERVISE · ТАШКЕНТ · ЭКСПОРТ В 8 СТРАН</div></section>'''
+<div class="bk-q"><img src="{VAR}/qsite.png"><span>{SITE}</span></div><div class="bk-f">STONE PROFY SERVISE · ТАШКЕНТ · ЭКСПОРТ В 9 СТРАН</div></section>'''
 
 tabs = ''.join(f'<section class="pg ov">{TAB.format(c="", a="НОВИНКА")}</section>' for _ in NV)
 
@@ -126,7 +128,7 @@ img{display:block}
 .ab-f i{font-style:normal;color:#E5262A;font-weight:700;font-size:5.4pt;letter-spacing:.1em}
 .ab-f b{display:block;font-size:7.6pt;font-weight:700;margin:1.4mm 0 1.2mm}
 .ab-f p{font-size:5.7pt;line-height:1.5;color:#bdb9b3}
-.ab-ex{position:absolute;left:9mm;right:9mm;bottom:6mm;border-top:.25mm solid #45454b;padding-top:2.6mm;font-size:5pt;font-weight:600;letter-spacing:.02em;color:#d9d6d1;white-space:nowrap}
+.ab-ex{position:absolute;left:9mm;right:9mm;bottom:6mm;border-top:.25mm solid #45454b;padding-top:2.6mm;font-size:4.7pt;font-weight:600;letter-spacing:.02em;color:#d9d6d1;white-space:nowrap}
 .ab-ex span{display:block;font-size:4pt;line-height:1;letter-spacing:.26em;color:#E5262A;font-weight:700;margin-bottom:1.5mm}
 /* kolleksiya */
 .co{background:#17171a;color:#fff}
@@ -142,8 +144,8 @@ img{display:block}
 .co-g{position:absolute;left:72mm;top:10mm;width:128mm;display:grid;grid-template-columns:repeat(6,1fr);gap:3.2mm 1.6mm}
 .cc img{width:100%;height:29.5mm;object-fit:cover}
 .cc em{display:block;line-height:1;font-style:normal;font-size:4.1pt;font-weight:700;letter-spacing:.12em;color:#E5262A;margin-top:1.5mm}
-.cc b{display:block;font-size:4.6pt;line-height:1.25;font-weight:700;letter-spacing:.06em;margin-top:.6mm;height:4.2mm}
-.cc-r{background:#E5262A;height:29.5mm;padding:3mm 2.4mm;position:relative;grid-column:span 2}
+.cc b{display:block;font-size:4.6pt;line-height:1.25;font-weight:700;letter-spacing:.06em;margin-top:1.8mm;height:4.2mm}
+.cc-r{background:#E5262A;height:29.5mm;padding:3mm 2.4mm;position:relative;grid-column:span 1}
 .cc-r b{font-size:6.6pt;line-height:1.18;letter-spacing:0;font-weight:800;margin:0;height:auto}
 .cc-r span{position:absolute;left:2.4mm;bottom:1.6mm;font-size:11pt;font-weight:600}
 /* buyurtma */

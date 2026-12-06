@@ -143,6 +143,15 @@
   "note": "",
   "sha": "ff6ef2472248e6bf"
  },
+ "skameyka-s04-skameyka-oyogi-4-mold-a": {
+  "src": "media-src/live/s04-skameyka-oyogi-4-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: zavoddagi asl DSC surat (6000 px, DSC00152), rembg isnet + qo'lda tozalash (yog'och/devor bo'laklari), rang neytral; images:bg qayta yasamasin",
+  "sha": "ac8741cb6e3f4981"
+ },
  "skameyka-s05-skameyka-oyogi-5-mold-a-3d": {
   "src": "media-src/upscaled/s05-qolip.jpg",
   "status": "ok",
@@ -160,6 +169,42 @@
   "edge": 0.0,
   "note": "",
   "sha": "55c4bd59574c085e"
+ },
+ "skameyka-s07-skameyka-oyogi-7-mold-a": {
+  "src": "media-src/live/s07-skameyka-oyogi-7-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: zavoddagi asl DSC surat (6000 px, DSC00143), rembg isnet + qo'lda tozalash (yog'och/devor bo'laklari), rang neytral; images:bg qayta yasamasin",
+  "sha": "e85ae9063b0deec5"
+ },
+ "skameyka-skameyka-komfort-mold-a": {
+  "src": "media-src/live/skameyka-komfort-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: zavoddagi asl DSC surat (6000 px, DSC00142), rembg isnet + qo'lda tozalash (yog'och/devor bo'laklari), rang neytral; images:bg qayta yasamasin",
+  "sha": "35ce9cd423f97a76"
+ },
+ "skameyka-skameyka-modern-mold-a": {
+  "src": "media-src/live/skameyka-modern-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: zavoddagi asl DSC surat (6000 px, DSC00144), rembg isnet + qo'lda tozalash (yog'och/devor bo'laklari), rang neytral; images:bg qayta yasamasin",
+  "sha": "ba9c0d001dc74a3f"
+ },
+ "skameyka-skameyka-royal-mold-a": {
+  "src": "media-src/live/skameyka-royal-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: zavoddagi asl DSC surat (6000 px, DSC00141), rembg isnet + qo'lda tozalash (yog'och/devor bo'laklari), rang neytral; images:bg qayta yasamasin",
+  "sha": "20986068a5e0aa4f"
  },
  "termopanel-tp-012-25x50-labirint-mold-a": {
   "src": "media-src/factory/DSC03174.JPG_20260927203010.jpg",
@@ -1028,6 +1073,16 @@
   "sha": "539cfab4546caeb2",
   "defringe": "soya→alfa"
  },
+ "trotuar-altay-mold-a": {
+  "src": "media-src/live/altay-qolip.jpg",
+  "defringe": "soya→alfa",
+  "status": "fallback",
+  "method": "floodfill fuzz 14%",
+  "cover": 0.7332,
+  "edge": 0.0,
+  "note": "",
+  "sha": "79678b0f0902ef93"
+ },
  "trotuar-antara-1-mold-a": {
   "src": "media-src/live/antara-1-qolip.jpg",
   "status": "fallback",
@@ -1486,6 +1541,123 @@
   "note": "",
   "sha": "638417acf9efcfc4"
  },
+ "zabor-soty-ikki-qiyali-qopqoq-mold-a": {
+  "src": "media-src/live/soty-ikki-qiyali-qopqoq-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: egasining suratidan o'lchangan naqshdan 3D render (scripts/3d/sahna/qopqoq-2026-12-02); alfa = render alfa kanali; images:bg qayta yasamasin",
+  "sha": "c182f412d5487a3c"
+ },
+ "zabor-soty-ikki-qiyali-qopqoq-tile-a": {
+  "src": "media-src/live/soty-ikki-qiyali-qopqoq-plitka.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: egasining suratidan o'lchangan naqshdan 3D render (scripts/3d/sahna/qopqoq-2026-12-02); alfa = render alfa kanali; images:bg qayta yasamasin",
+  "sha": "9ba45ee0aa32e085"
+ },
+ "zabor-soty-ustun-qopqogi-mold-a": {
+  "src": "media-src/live/soty-ustun-qopqogi-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: egasining suratidan o'lchangan naqshdan 3D render (scripts/3d/sahna/qopqoq-2026-12-02); alfa = render alfa kanali; images:bg qayta yasamasin",
+  "sha": "5d5cf207e63f1841"
+ },
+ "zabor-soty-ustun-qopqogi-tile-a": {
+  "src": "media-src/live/soty-ustun-qopqogi-plitka.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: egasining suratidan o'lchangan naqshdan 3D render (scripts/3d/sahna/qopqoq-2026-12-02); alfa = render alfa kanali; images:bg qayta yasamasin",
+  "sha": "6f78625fe1e45c9b"
+ },
+ "zabor-yevrozabor-gisht-meandr-mold-a": {
+  "src": "media-src/live/yevrozabor-gisht-meandr-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "1e14e0772833eb4e"
+ },
+ "zabor-yevrozabor-gisht-mold-a": {
+  "src": "media-src/live/yevrozabor-gisht-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "e18a945c0f7f6cf4"
+ },
+ "zabor-yevrozabor-milli-arka-mold-a": {
+  "src": "media-src/live/yevrozabor-milli-arka-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "bff81046d6fdb21c"
+ },
+ "zabor-yevrozabor-milli-doira-mold-a": {
+  "src": "media-src/live/yevrozabor-milli-doira-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "bd1fa70dd7c49799"
+ },
+ "zabor-yevrozabor-milli-labirint-mold-a": {
+  "src": "media-src/live/yevrozabor-milli-labirint-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "79496f438f37c56f"
+ },
+ "zabor-yevrozabor-ornament-mold-a": {
+  "src": "media-src/live/yevrozabor-ornament-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "9722a75f3e0bab03"
+ },
+ "zabor-yevrozabor-plitnyak-mold-a": {
+  "src": "media-src/live/yevrozabor-plitnyak-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "0c3cfd922c13f6bf"
+ },
+ "zabor-yevrozabor-tosh-bloklar-mold-a": {
+  "src": "media-src/live/yevrozabor-tosh-bloklar-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "eddf36ae506031ab"
+ },
+ "zabor-yevrozabor-tosh-mold-a": {
+  "src": "media-src/live/yevrozabor-tosh-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
+  "edge": 0.0,
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "fb906bc24dde0e03"
+ },
  "zabor-z01-yevrozabor-okovka-mold-a": {
   "src": "media-src/live/Z01-qolip.jpg",
   "status": "ok",
@@ -1505,13 +1677,13 @@
   "sha": "dd7fe620f83fecbb"
  },
  "zabor-z03-yevrozabor-reykalar-mold-a": {
-  "src": "media-src/live/Z03-qolip.jpg",
+  "src": "media-src/live/z03-yevrozabor-reykalar-qolip.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.2923,
+  "method": "kompozitsiya alfa",
+  "cover": 0.6204,
   "edge": 0.0,
-  "note": "",
-  "sha": "6f307f96f56ffb7e"
+  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
+  "sha": "0d107e2f2ec2d75a"
  },
  "zabor-z04-yevrozabor-tolqinli-tosh-mold-a": {
   "src": "media-src/live/Z04-qolip.jpg",
