@@ -30,11 +30,6 @@
   "w": 1200
  },
  {
-  "src": "media-src/factory/DSC03257.JPG_20260927203208.jpg",
-  "dst": "public/catalog/2027/fasad_dekor-sokol-mold-a.webp",
-  "w": 1200
- },
- {
   "src": "media-src/factory/DSC03273.JPG_20260927202736.jpg",
   "dst": "public/catalog/2027/fasad_dekor-kapitel-40-tepa-mold-a.webp",
   "w": 1200
@@ -1792,6 +1787,24 @@
   "kind": "live"
  },
  {
+  "src": "media-src/live/sokol-qolip.jpg",
+  "dst": "public/catalog/2027/fasad_dekor-sokol-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/sokol-sahna.jpg",
+  "dst": "public/catalog/2027/fasad_dekor-sokol-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/sokol-sahna.jpg",
+  "dst": "public/catalog/2027/fasad_dekor-sokol-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
   "src": "media-src/live/gidroponika-eko-gazon-sahna.jpg",
   "dst": "public/catalog/2027/trotuar-gidroponika-eko-gazon-scene.webp",
   "w": 2600,
@@ -3418,6 +3431,18 @@
   "kind": "render"
  },
  {
+  "src": "public/3d/sl-001/r_04.jpg",
+  "dst": "public/catalog/2027/fasad_dekor-sl-001-75x50-sokol-scene-3d.webp",
+  "w": 2600,
+  "kind": "render"
+ },
+ {
+  "src": "public/3d/sl-001/r_04.jpg",
+  "dst": "public/catalog/2027/fasad_dekor-sl-001-75x50-sokol-scene-sm-3d.webp",
+  "w": 720,
+  "kind": "render"
+ },
+ {
   "src": "public/3d/sl-002/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-sl-002-75x40-sokol-scene-3d.webp",
   "w": 2600,
@@ -3426,6 +3451,18 @@
  {
   "src": "public/3d/sl-002/r_04.jpg",
   "dst": "public/catalog/2027/fasad_dekor-sl-002-75x40-sokol-scene-sm-3d.webp",
+  "w": 720,
+  "kind": "render"
+ },
+ {
+  "src": "public/3d/sl-003/r_04.jpg",
+  "dst": "public/catalog/2027/fasad_dekor-sl-003-60x40-sokol-scene-3d.webp",
+  "w": 2600,
+  "kind": "render"
+ },
+ {
+  "src": "public/3d/sl-003/r_04.jpg",
+  "dst": "public/catalog/2027/fasad_dekor-sl-003-60x40-sokol-scene-sm-3d.webp",
   "w": 720,
   "kind": "render"
  },
