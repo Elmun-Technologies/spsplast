@@ -69,6 +69,45 @@ def fsd001():
     L, W = 1200.0, 400.0; Z = zoom(Z0, (W / ds / Z0.shape[0], L / ds / Z0.shape[1]), order=3)
     return np.clip(Z, 0, 8.0), L, W, 45.0
 
+def pl004():
+    """PL-004 «Рифленый» 400x1200, mould depth 40 (IMG_3903-3905): 7 equal flat strips across the width; the mould has
+    strips 2,4,6 raised by ~10 mm (measured on the end walls: 9.4 / 10.4 / 11.8 mm) -> product: 4 flat ribs (1,3,5,7)
+    and 3 flat channels 10 mm deep, drafted walls (2.5 mm run) with ~1 mm fillets; channels run out through both ends."""
+    from scipy.ndimage import gaussian_filter
+    L, W = 1200.0, 400.0; s = W / 7; Hc = 10.0; run = 2.5
+    y = (np.arange(int(W / ds)) + 0.5) * ds
+    k = np.floor(y / s).astype(int); u = y - k * s                 # position inside strip
+    d = np.minimum(u, s - u)                                       # distance to the strip edges
+    prof = np.where(k % 2 == 0, Hc, Hc * (1 - np.clip(d / run, 0, 1)))
+    prof = gaussian_filter(prof, 0.6 / ds)
+    prof[(k % 2 == 0) & (d > 2)] = Hc
+    # photos 3903/3904: the raised mould strips stop ~25 mm short of the frame (flat ledge at floor level) -> in the product
+    # the channels are closed by a full-height cross band of ~25 mm at both ends
+    x = (np.arange(int(L / ds)) + 0.5) * ds; e = np.minimum(x, L - x)
+    ramp = np.clip((e - 25.0) / run, 0, 1)
+    Z = Hc - (Hc - prof)[:, None] * ramp[None, :]
+    return Z, L, W, 40.0
+
+def pl004k():
+    """750 mm sample piece of PL-004 for the catalog «ИЗДЕЛИЕ» inset (the old inset shows a cut piece, not 1200)."""
+    Z, L, W, dep = pl004(); return Z[:, :int(750 / ds)], 750.0, W, dep
+
+
+def filyonka():
+    """PREVIEW ONLY (not in the catalogs / site).  «Филёнка» framed panel (IMG_3931-3934): flat outer rim, stepped + cove moulding
+    ring, recessed field with a small inner step.  Size/depths are NOT measured (assumed 600x480, profile height ~14 mm):
+    the mould ring is m(d) mm above the rim plane, the cast product is its inverse."""
+    from scipy.ndimage import gaussian_filter
+    L, W = 600.0, 480.0
+    y = (np.arange(int(W / ds)) + 0.5) * ds; x = (np.arange(int(L / ds)) + 0.5) * ds
+    d = np.minimum(np.minimum(y[:, None], W - y[:, None]), np.minimum(x[None, :], L - x[None, :]))   # mitred distance from the edge
+    d = d.astype(np.float64)
+    xs = [0, 24, 26, 44, 46, 74, 90, 94, 118, 134, 137, 300]
+    ms = [0, 0, 5, 5, 5.5, 13, 13.4, 13.4, 4.5, 4.0, 7.0, 7.0]
+    m = np.interp(d, xs, ms)
+    m = gaussian_filter(m, 0.7 / ds)
+    return 30.0 - m, L, W, 35.0
+
 if __name__ == '__main__':
     for name in sys.argv[1:]:
         Z, L, W, dep = globals()[name]()

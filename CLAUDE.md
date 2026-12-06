@@ -702,6 +702,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   qolipida «KORUN PLAST» belgisi bor — boshqa ishlab chiqaruvchi, ishlatilmadi. Veb nusxalar: qolip `--max 1900 --q 80`, mahsulot
   `--max 1800 --q 80` (ikkalasi ~38 MB). Tayyor mahsulot kartochka rasmi (`tayyor-*-scene.webp`) 1100 → 2000 px gacha
   (`scripts/extract/ready_hires_2026_12_02.py`, fayl nomi o'zgarmagan → baza sync kerak emas).
+- **PL-004 «Рифленый» qayta qurildi (2026-12-06, egasi suratlari IMG_3903–3905, `scripts/pdf/fasad-2026-12-02/README.md`)**: haqiqiy qolip — 7 teng
+  yassi tasma (57,14 mm), qolipda 2·4·6-tasmalar ~10 mm ko'tarilgan (qiya devor ~2,5 mm), ko'tarilgan qismlar ramkadan 25 mm oldin tugaydi → mahsulotda
+  4 yassi qirra + 3 yassi kanal (10 mm, fotodan taxmin), uchlari 25 mm yopiq; eski «yumaloq rifli / yarim doira» noto'g'ri edi. Yangilangan: p47 / p71
+  (MAX + veb PDF, `?v=20261206a`), sayt `…riflyoniy…` rasmlari, `public/3d/pl-004/r_04.jpg` + GLB (`hm/62`). Boshqa qoliplar suratlar bilan solishtirildi:
+  PL-002 (IMG_3922–25) mos — tegilmadi; PL-014 (IMG_3918–21) va NL-001/003 (IMG_3935–37) aniq tanilmadi — o'zgartirilmadi (ochiq savol). «Филёнка»
+  (IMG_3931–34) faqat ko'rinish rasmi, katalogga/saytga qo'shilmagan.
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan

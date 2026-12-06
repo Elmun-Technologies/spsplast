@@ -18,6 +18,7 @@ window.__done = false;
   scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
   scene.environmentIntensity = cfg.envI ?? 1.0;
   const cam = new THREE.PerspectiveCamera(cfg.fovy, W / H, 50, 100000);
+  if (cfg.aspect) cam.aspect = cfg.aspect;
   if (cfg.offset) cam.setViewOffset(cfg.offset[0], cfg.offset[1], cfg.offset[2], cfg.offset[3], cfg.offset[4], cfg.offset[5]);
   const key = new THREE.DirectionalLight(0xffffff, cfg.keyI ?? 2.0);
   const kd = new THREE.Vector3(...cfg.keyDir).normalize();
