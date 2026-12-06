@@ -27,6 +27,12 @@ B=[
  ('komfort','Комфорт','skameyka-komfort','','Боковина с подлокотником и сквозным проёмом. Орнамент по всему контуру ножек и спинки.',None),
  ('modern','Модерн','skameyka-modern','','Z-образная боковина без передней ножки. Национальный орнамент по контуру, гладкое поле в центре.',None),
 ]
+# 2026-12-02: kolpaklar (Soty) — scripts/3d/sahna/qopqoq-2026-12-02; rasmlar $KQ/{studio,inset,sc}/<key>.jpg
+KQ='/home/claude/agent/caps/cat'
+C=[
+ ('soty_pir','Колпак «Соты»','soty_pir','soty-ustun-qopqogi','КОЛПАК НА СТОЛБ · ЧЕТЫРЁХСКАТНЫЙ','Бетонный колпак на столб','Четыре ската с шестигранным рисунком «соты», по центру гребень в виде X. Крепится на кирпичный или бетонный столб.'),
+ ('soty_gab','Парапет «Соты»','soty_gab','soty-ikki-qiyali-qopqoq','КОЛПАК НА ЗАБОР · ДВУСКАТНЫЙ','Бетонный двускатный парапет','Конёк вдоль длинной оси, на обоих скатах рисунок «соты», торцы скруглены. Для верха стены забора и ограждений.'),
+]
 def img(src,dst,w,q):
     im=cv2.imread(src); h=int(im.shape[0]*w/im.shape[1]) if im.shape[1]>w else im.shape[0]
     if im.shape[1]>w: im=cv2.resize(im,(w,h),interpolation=cv2.INTER_AREA)
@@ -42,6 +48,9 @@ for k,n,s,slug,*_ in M:
     if c.shape[2]==4:
         bg=c[...,:3].astype(float)*0+ [232,236,238]; a=c[...,3:]/255; c=(c[...,:3]*a+bg*(1-a)).astype('uint8')
     cv2.imwrite(f'{D}/ov-{s}.jpg',cv2.resize(c,(1400 if VAR=='max' else 800,int((1400 if VAR=='max' else 800)*c.shape[0]/c.shape[1])),interpolation=cv2.INTER_AREA),[cv2.IMWRITE_JPEG_QUALITY,Q])
+for k,n,s,slug,*_ in C:
+    img(f'{KQ}/sc/{k}.jpg',f'{D}/csc-{k}.jpg',SW,Q); img(f'{KQ}/studio/{k}.jpg',f'{D}/cst-{k}.jpg',TW,Q)
+    img(f'{KQ}/inset/{k}.jpg',f'{D}/cin-{k}.jpg',IW,Q); qr(f'https://{SITE}/ru/catalog/fence/{slug}',f'{D}/cqr-{k}.png')
 for k,n,slug,*_ in B:
     img(f'{K}/sc/{k}.jpg',f'{D}/bsc-{k}.jpg',SW,Q); img(f'{K}/studio/{k}.jpg',f'{D}/bst-{k}.jpg',TW,Q)
     qr(f'https://{SITE}/ru/catalog/bench/{slug}',f'{D}/bqr-{k}.png')
@@ -61,6 +70,15 @@ def scheme(h):
 <rect x="86" y="4" width="6" height="88" fill="#c9c3ba" stroke="#17171a" stroke-width=".6"/>{rows}
 <line x1="14" y1="98" x2="86" y2="98" stroke="#17171a" stroke-width=".4"/><text x="50" y="103" font-size="4.6" text-anchor="middle">1900</text>
 <line x1="96" y1="10" x2="96" y2="90" stroke="#17171a" stroke-width=".4"/><text x="98" y="52" font-size="4.2" transform="rotate(90 98 52)" text-anchor="middle">4 × 500</text></svg>'''
+def cap_svg(kind):
+    st='stroke="#17171a" stroke-width=".6"'; fl='fill="#E9E5DE"'; fd='fill="#cfc9bf"'
+    if kind=='soty_pir':
+        top=f'<rect x="12" y="6" width="52" height="52" {fl} {st}/><rect x="19" y="13" width="38" height="38" fill="none" {st}/><path d="M19 13 L57 51 M57 13 L19 51" {st} fill="none"/><path d="M32 32 L38 26 L44 32 L38 38 Z" {fd} {st}/>'
+        side=f'<path d="M12 90 L12 84 L64 84 L64 90 Z" {fd} {st}/><path d="M17 84 L33 66 L43 66 L59 84 Z" {fl} {st}/>'
+        return f'<svg viewBox="0 0 100 104" class="sch">{top}<g transform="translate(0,0)">{side}</g><text x="38" y="100" font-size="4.4" text-anchor="middle">вид сверху и сбоку</text></svg>'
+    top=f'<rect x="8" y="14" width="84" height="34" rx="4" {fl} {st}/><line x1="8" y1="31" x2="92" y2="31" {st}/><rect x="13" y="19" width="74" height="24" rx="3" fill="none" {st}/>'
+    side=f'<path d="M12 82 L12 76 L88 76 L88 82 Z" {fd} {st}/><path d="M18 76 L50 60 L82 76 Z" {fl} {st}/>'
+    return f'<svg viewBox="0 0 100 104" class="sch">{top}{side}<text x="50" y="98" font-size="4.4" text-anchor="middle">вид сверху и сбоку</text></svg>'
 def bench_svg(small=False):
     # skameyka: ikki boковина (ajratilgan) + reykalar — sxema
     col='#5E4C3E'
@@ -137,7 +155,7 @@ html,body{font-family:InterC,sans-serif;-webkit-font-smoothing:antialiased;color
 '''
 pages=[]
 # muqova: o'ngda zabor seksiyasi (yuqori) + haqiqiy skameyka surati (past)
-pages.append(f"""<section class="pg cv"><div class="L"><img class="logo" src="logo-white.png"><div class="k2">ФОРМЫ ДЛЯ ЕВРОЗАБОРОВ И САДОВЫХ СКАМЕЕК</div><h1>КАТАЛОГ</h1>
+pages.append(f"""<section class="pg cv"><div class="L"><img class="logo" src="logo-white.png"><div class="k2">ФОРМЫ ДЛЯ ЕВРОЗАБОРОВ, КОЛПАКОВ И САДОВЫХ СКАМЕЕК</div><h1>КАТАЛОГ</h1>
 <p class="l">Пластиковые формы для бетонных панелей еврозабора и боковин садовых скамеек — напрямую с завода в Ташкенте. Все формы в каталоге сфотографированы на нашем производстве.</p>
 <div class="facts"><div><b>20<em>лет</em></b><span>ОПЫТА</span></div><div><b>18 000<em>м²</em></b><span>В МЕСЯЦ</span></div><div><b>740+</b><span>ОБЪЕКТОВ</span></div><div><b>9<em>стран</em></b><span>ЭКСПОРТ</span></div></div>
 <div class="ex"><span>ЭКСПОРТ</span>{EXPORT}</div></div><div class="R cvR"><img class="t" src="sc-milli_arka.jpg"><img class="b" src="bsc-klassik.jpg"><div class="site">{SITE}</div>
@@ -145,7 +163,7 @@ pages.append(f"""<section class="pg cv"><div class="L"><img class="logo" src="lo
 pages.append(f"""<section class="pg ab"><div class="L"><div class="kick">О КОМПАНИИ</div><h2 class="fh">Завод<br>в Ташкенте<i>.</i></h2>
 <p class="fp">Stone Profy Servise (SPS) 20 лет производит пластиковые формы для тротуарной плитки, фасадного декора, еврозаборов и малых архитектурных форм. Собственное производство из полипропилена (PP) и ABS-пластика: вы покупаете у завода, без посредников.</p>
 <div class="stats"><div><b>20<em>лет</em></b><span>ОПЫТА</span></div><div><b>18 000<em>м²</em></b><span>В МЕСЯЦ</span></div><div><b>740+</b><span>ОБЪЕКТОВ</span></div><div><b>9<em>стран</em></b><span>ЭКСПОРТ</span></div></div>
-<div class="cl"><div><i>01</i>Формы из полипропилена (PP) и ABS-пластика</div><div><i>02</i>Еврозабор: панель 500 мм по высоте, толщина 50 мм, секция — 4 панели</div><div><i>03</i>Панели разных форм можно сочетать в одной секции</div><div><i>04</i>Скамейка: две бетонные боковины и деревянные рейки</div></div></div>
+<div class="cl"><div><i>01</i>Формы из полипропилена (PP) и ABS-пластика</div><div><i>02</i>Еврозабор: панель 500 мм по высоте, толщина 50 мм, секция — 4 панели</div><div><i>03</i>Панели разных форм можно сочетать в одной секции</div><div><i>04</i>Колпаки на столбы и парапеты для верха стены забора</div><div><i>05</i>Скамейка: две бетонные боковины и деревянные рейки</div></div></div>
 <div class="R"><img src="dsc128.jpg"><div class="t"><div class="kick">НА НАШЕМ ЗАВОДЕ</div><b>Формы на фото — с производства SPS</b><p>Все формы в каталоге сфотографированы на нашем заводе. Изображения забора построены по рельефу этих форм; скамейки — фотографии готовых изделий из наших форм.</p>
 <div class="kick" style="margin-top:6mm">ЭКСПОРТ В 9 СТРАН</div><p style="margin-top:1.6mm">{EXPORT}</p></div></div></section>""")
 cells=''.join(f'<div><img src="ov-{s}.jpg"><b>{n.upper()}</b></div>' for k,n,s,*_ in M)
@@ -160,6 +178,14 @@ for i,(k,n,s,slug,h,mat,code) in enumerate(M):
 <div><span>ИЗДЕЛИЕ</span><b>Бетонная панель еврозабора</b></div><div><span>МАТЕРИАЛ ФОРМЫ</span><b>{mat}</b></div></div>
 <div class="qr"><img src="qr-{s}.png"><span>НА САЙТЕ</span></div><div class="pn">{pn:03d}</div></div>
 <div class="R"><img class="bg" src="sc-{s}.jpg"><div class="chip">ЕВРОЗАБОР · {n.upper()}</div><div class="ins"><img src="in-{k}.jpg"><span>ПАНЕЛЬ</span></div></div></section>""")
+    pn+=1
+for k,n,s_,slug,tag,prod,desc in C:
+    pages.append(f"""<section class="pg"><div class="L"><div class="hd"><h2>{n.upper()}</h2><p>{tag}</p><img src="logo-white.png"></div>
+<img class="st" src="cst-{k}.jpg"><div class="dv"></div><div class="sk"><span>Эскиз</span>{cap_svg(k)}</div>
+<div class="sp"><div class="two"><div><span>РАЗМЕР, ММ</span><b>уточняется</b></div><div><span>ФОРМА</span><b>АБС</b></div></div>
+<div><span>ИЗДЕЛИЕ</span><b>{prod}</b></div><div><span>ОПИСАНИЕ</span><b style="font-size:7pt;line-height:1.4;font-weight:500">{desc}</b></div></div>
+<div class="qr"><img src="cqr-{k}.png"><span>НА САЙТЕ</span></div><div class="pn">{pn:03d}</div></div>
+<div class="R"><img class="bg" src="csc-{k}.jpg"><div class="chip">{tag.split(' · ')[0]} · {n.upper()}</div><div class="ins"><img src="cin-{k}.jpg"><span>ИЗДЕЛИЕ</span></div></div></section>""")
     pn+=1
 bc=''.join(f'<div><img src="bst-{k}.jpg"><b>{n.upper()}</b>{f"<span>{c}</span>" if c else ""}</div>' for k,n,slug,c,*_ in B)
 pages.append(f"""<section class="pg ovb"><div class="L"><div class="kick">РАЗДЕЛ 2 · МОДЕЛЬНЫЙ РЯД</div><h2 class="fh">Формы для садовых<br>скамеек<i>.</i></h2>

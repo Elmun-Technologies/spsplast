@@ -718,6 +718,14 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   suratlaridan (6000 px, perspektiva to‘g‘rilangan). Sahna = qolip relyefidan qurilgan beton seksiya (`scripts/3d/yevrozabor-2026-12-01/`, AI emas).
   Z01/Z02/Z04–Z09 ning faqat eski suv belgili rasmi bor — egasi surat bermaguncha o‘zgartirilmadi. Kod (Z..) yangi qoliplarga berilmagan.
   Eksport: **9 davlat** (Afg‘oniston qo‘shildi) — `integrations.ts` fallback; admin → Sozlamalar'da 8 yozilgan bo‘lsa, o‘sha ustun.
+- **«Soty» qopqoqlari (2026-12-02, `scripts/catalog-add-2026-12-02-z-qopqoq-soty.json`, `scripts/3d/sahna/qopqoq-2026-12-02/README.md`)** — keep them:
+  - Ikki yangi oq ABS qolip (egasining IMG_3941–3948 suratlari — faqat ma'lumot, saytga/katalogga QO'YILMAYDI): `soty-ustun-qopqogi`
+    (to'rt qiyali piramida, X tizma) va `soty-ikki-qiyali-qopqoq` (uzun, tizma uzunasiga), bo'lim zabor, subtitle «Ustun qopqog‘i» / «Devor qopqog‘i».
+    Rasmlar — suratdan o'lchangan naqshdan balandlik xaritasi (`hm.py`) → three.js (`scripts/3d/sahna/qopqoq.{html,js}`): qolip (`-qolip`),
+    beton quyma (`-plitka`, model sahifasida «tayyor» rasm), sahna (`-sahna`, g'isht ustun + devor, hovli devori orqada). AI generatsiya yo'q.
+  - **O'lchamlar NOMA'LUM**: saytda `size: null`, matnda «уточняется»; renderdagi o'lcham (piramida ≈ 450 mm, ikki qiyali ≈ 320×640 mm, olti burchak
+    uchidan-uchiga 70 mm) TAXMINIY — egasi haqiqiy o'lchamni bersa `hm.py` dagi `S/W/L/HT` ni va `patch` ni yangilang. Niqoblar «kompozitsiya alfa» (sha bilan).
+  - Katalog (`yevrozabor-2026-12-01.py`): panellardan keyin 2 ta qopqoq beti (23 bet), eskizlar `cap_svg()`; kirish rasmlari `$KQ/{studio,inset,sc}`.
 - **Yevrozabor + skameyka: bitta katalog, «chok»siz qoliplar (2026-12-02, egasi)** — keep them:
   - Oq qoliplar o‘rtasidagi vertikal tasma CHOK EMAS — zavod tom ustunining soyasi (qolip bir butun). `scripts/3d/yevrozabor-2026-12-01/`
     `deseam_all.py`: tekis relyefli qoliplarda `relight.py` (soya log-domenda olinadi, haqiqiy relyef saqlanadi), tosh bloklar va g‘isht

@@ -2212,6 +2212,30 @@
   "kind": "live"
  },
  {
+  "src": "media-src/live/soty-ustun-qopqogi-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-soty-ustun-qopqogi-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/soty-ustun-qopqogi-plitka.jpg",
+  "dst": "public/catalog/2027/zabor-soty-ustun-qopqogi-tile-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/soty-ustun-qopqogi-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-soty-ustun-qopqogi-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/soty-ustun-qopqogi-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-soty-ustun-qopqogi-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
   "src": "media-src/live/qoya-relyefli-gisht-qolip.jpg",
   "dst": "public/catalog/2027/fasad-qoya-relyefli-gisht-mold-a.webp",
   "w": 1200,
@@ -2448,6 +2472,30 @@
  {
   "src": "media-src/live/yevrozabor-tosh-bloklar-sahna.jpg",
   "dst": "public/catalog/2027/zabor-yevrozabor-tosh-bloklar-scene-sm.webp",
+  "w": 720,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/soty-ikki-qiyali-qopqoq-qolip.jpg",
+  "dst": "public/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-mold-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/soty-ikki-qiyali-qopqoq-plitka.jpg",
+  "dst": "public/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-tile-a.webp",
+  "w": 1200,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/soty-ikki-qiyali-qopqoq-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-scene.webp",
+  "w": 2600,
+  "kind": "live"
+ },
+ {
+  "src": "media-src/live/soty-ikki-qiyali-qopqoq-sahna.jpg",
+  "dst": "public/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-scene-sm.webp",
   "w": 720,
   "kind": "live"
  },

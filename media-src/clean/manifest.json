@@ -1541,6 +1541,42 @@
   "note": "",
   "sha": "638417acf9efcfc4"
  },
+ "zabor-soty-ikki-qiyali-qopqoq-mold-a": {
+  "src": "media-src/live/soty-ikki-qiyali-qopqoq-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: egasining suratidan o'lchangan naqshdan 3D render (scripts/3d/sahna/qopqoq-2026-12-02); alfa = render alfa kanali; images:bg qayta yasamasin",
+  "sha": "c182f412d5487a3c"
+ },
+ "zabor-soty-ikki-qiyali-qopqoq-tile-a": {
+  "src": "media-src/live/soty-ikki-qiyali-qopqoq-plitka.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: egasining suratidan o'lchangan naqshdan 3D render (scripts/3d/sahna/qopqoq-2026-12-02); alfa = render alfa kanali; images:bg qayta yasamasin",
+  "sha": "9ba45ee0aa32e085"
+ },
+ "zabor-soty-ustun-qopqogi-mold-a": {
+  "src": "media-src/live/soty-ustun-qopqogi-qolip.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: egasining suratidan o'lchangan naqshdan 3D render (scripts/3d/sahna/qopqoq-2026-12-02); alfa = render alfa kanali; images:bg qayta yasamasin",
+  "sha": "5d5cf207e63f1841"
+ },
+ "zabor-soty-ustun-qopqogi-tile-a": {
+  "src": "media-src/live/soty-ustun-qopqogi-plitka.jpg",
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.0,
+  "edge": 0.0,
+  "note": "2026-12-02: egasining suratidan o'lchangan naqshdan 3D render (scripts/3d/sahna/qopqoq-2026-12-02); alfa = render alfa kanali; images:bg qayta yasamasin",
+  "sha": "6f78625fe1e45c9b"
+ },
  "zabor-yevrozabor-gisht-meandr-mold-a": {
   "src": "media-src/live/yevrozabor-gisht-meandr-qolip.jpg",
   "status": "ok",
