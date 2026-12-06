@@ -841,6 +841,7 @@ def load_added_models(models, model3d):
                 "images": _existing_images(x.get("images")),
                 "_name_norm": None,  # eski 2026 suratlariga nom bo'yicha bog'lanmasin
                 "_novinka": bool(x.get("novinka")),
+                "_top": bool(x.get("top")),
                 "_after": x.get("after"),
             })
             tid = (x.get("model3d") or "").strip("/").split("/")[-1]
@@ -873,8 +874,10 @@ def main():
     model3d = load_model3d_map()
     extra = load_added_models(models, model3d)
     # Novinkalar (sync faylida `novinka: true`) statik katalogda ham birinchi — catalog:sync bilan bir xil tartib.
+    # `top: true` — eng yangi novinka ro'yxat boshida (bazada catalog:sync yangi novinkani baribir eng tepaga qo'yadi).
     for i, m in enumerate(extra):
-        m["_pop"] = (-1000 if m.pop("_novinka", False) else 5000) + i
+        m["_pop"] = (-2000 if m.pop("_top", False) else -1000 if m.pop("_novinka", False) else 5000) + i
+        m.pop("_novinka", None)
     models += extra
     # `after: <slug>` — shu modeldan keyin (sync skripti bazada ham shunday joylaydi).
     pop = {m["slug"]: m["_pop"] for m in models}
