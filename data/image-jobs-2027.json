@@ -2399,24 +2399,6 @@
   "kind": "live"
  },
  {
-  "src": "media-src/live/yevrozabor-gisht-qolip.jpg",
-  "dst": "public/catalog/2027/zabor-yevrozabor-gisht-mold-a.webp",
-  "w": 1200,
-  "kind": "live"
- },
- {
-  "src": "media-src/live/yevrozabor-gisht-sahna.jpg",
-  "dst": "public/catalog/2027/zabor-yevrozabor-gisht-scene.webp",
-  "w": 2600,
-  "kind": "live"
- },
- {
-  "src": "media-src/live/yevrozabor-gisht-sahna.jpg",
-  "dst": "public/catalog/2027/zabor-yevrozabor-gisht-scene-sm.webp",
-  "w": 720,
-  "kind": "live"
- },
- {
   "src": "media-src/live/yevrozabor-gisht-meandr-qolip.jpg",
   "dst": "public/catalog/2027/zabor-yevrozabor-gisht-meandr-mold-a.webp",
   "w": 1200,

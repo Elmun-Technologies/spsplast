@@ -12,6 +12,7 @@ import {
   moldLetters,
   modelSetSize,
   sectionLabel,
+  isPpOnlySection,
 } from '@/lib/catalogCore';
 import { useModelLookup } from '@/lib/useModelLookup';
 
@@ -79,7 +80,7 @@ export function CompareClient({
         return p.compare.useCar;
       }
       default:
-        return m.section === 'trotuar' ? p.model.materialTagPaving : p.model.materialTag;
+        return isPpOnlySection(m.section) ? p.model.materialTagPaving : p.model.materialTag;
     }
   };
 

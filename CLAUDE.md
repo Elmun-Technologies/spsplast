@@ -805,6 +805,15 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Zabor, skameyka, dekor (`z*`, `s*`, `d*`) 3D modellari hali eski paketda (aniq xarita yo‘q).
   - Ochiq: telefonda (tik ekran) model-viewer kadri modelni chetidan kesadi (`camera-orbit … 72%`) — eski holat, barcha
     3D sahifalarga taalluqli; o‘zgartirilmagan.
+- **Zabor / skameyka katalogi: takrorsiz, faqat PP, kodsiz (2026-12-07, egasi)** — keep them:
+  - «Кирпич» va «Кирпич меандр» — BITTA qolipning qora va oq surati edi. Katalogda bitta bet («Кирпич», oq surat; 22 bet), saytda
+    `yevrozabor-gisht` arxivga (`retire` → `yevrozabor-gisht-meandr`, nomi «G‘isht» / «Кирпич»; `catalog-add-2026-12-07-z-gisht-takror.json`).
+    Bir qolipni oq va qora variantda ikki model qilib ko'rsatmang — yangi surat kelganda naqshni mavjudlari bilan solishtiring.
+  - Material: yevrozabor va skameyka qoliplari uchun faqat **PP** (katalog va sayt: `isPpOnlySection()` — trotuar, zabor, skameyka).
+    Fasad bo'limlari hozircha «PP / ABS».
+  - Katalogda model kodlari (Z03, S02, S04, S07) yozilmaydi (egasi: «barcha kataloglarda kod/raqam bo'lmasin»). «Панжара» betida natija —
+    skameyka (`PANJARA-sahna.jpg`), qolipning yaqin surati emas. Generator: `scripts/pdf/yevrozabor-2026-12-01.py max` (kirishlar repoda emas),
+    veb nusxa `compress_catalog.py --max 2000 --q 82`. Soty qalpoq/parapet studiya rasmi — egasining suratidan (`$KQ/studio`).
 - **Egasining qolip suratlari — fasad dekor, sokol, soty (2026-12-07, `scripts/pdf/fasad-2026-12-07/README.md`)** — keep them:
   - Egasi yuborgan toza (bir tekis fondagi) qolip suratlari **uning o'z materiali** — «generatsiya» deb o'tkazib yubormang,
     shubha bo'lsa SO'RANG (2026-12-06 da ikki zip shunday o'tkazib yuborilgan edi). O'lcham/chuqurlik eski katalogdan, rasm suratdan.

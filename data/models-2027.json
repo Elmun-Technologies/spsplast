@@ -18295,58 +18295,14 @@
    }
   },
   {
-   "key": "yevrozabor-gisht",
-   "code": null,
-   "slug": "yevrozabor-gisht",
-   "section": "zabor",
-   "name": {
-    "uz": "Yevrozabor «G‘isht»",
-    "ru": "Еврозабор «Кирпич»",
-    "en": "Euro fence «Brick»"
-   },
-   "subtitle": {
-    "uz": "Zabor paneli",
-    "ru": "Заборная панель",
-    "en": "Fence panel"
-   },
-   "note": null,
-   "kg": null,
-   "molds": [
-    {
-     "l": "A",
-     "size": "500×1900",
-     "depth": "50",
-     "g": null
-    }
-   ],
-   "tiles": [
-    {
-     "l": "A",
-     "size": "500×1900",
-     "per": null,
-     "cap": null
-    }
-   ],
-   "specs": [],
-   "sizeEstimated": false,
-   "images": {
-    "scene": "/catalog/2027/zabor-yevrozabor-gisht-scene.webp",
-    "sceneSm": "/catalog/2027/zabor-yevrozabor-gisht-scene-sm.webp",
-    "molds": {
-     "A": "/catalog/2027/zabor-yevrozabor-gisht-mold-a.webp"
-    },
-    "tiles": {}
-   }
-  },
-  {
    "key": "yevrozabor-gisht-meandr",
    "code": null,
    "slug": "yevrozabor-gisht-meandr",
    "section": "zabor",
    "name": {
-    "uz": "Yevrozabor «G‘isht meandr»",
-    "ru": "Еврозабор «Кирпич меандр»",
-    "en": "Euro fence «Brick meander»"
+    "uz": "Yevrozabor «G‘isht»",
+    "ru": "Еврозабор «Кирпич»",
+    "en": "Euro fence «Brick»"
    },
    "subtitle": {
     "uz": "Zabor paneli",

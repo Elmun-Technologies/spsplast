@@ -90,7 +90,11 @@ test('2026-11-26 uchrashuv: Rim chiqarildi (301 → bo‘lim), Antara/Versache 2
   assert.match(bySlug.get('26-astana').molds[0].size, /^300×300/);
   // Material: trotuar qoliplari faqat polipropilen (ABS — faqat fasad va boshqalar)
   for (const l of ['uz', 'ru', 'en']) assert.match(read(`src/dictionaries/pages/${l}.ts`), /materialTagPaving: 'PP',/);
-  assert.match(read('src/components/catalog2027/ProductCard.tsx'), /section === 'trotuar' \? 'PP' : 'PP \/ ABS'/);
+  // 2026-12-07 (egasi): yevrozabor va skameyka qoliplari ham faqat PP — bitta yordamchi (isPpOnlySection).
+  assert.match(read('src/components/catalog2027/ProductCard.tsx'), /isPpOnlySection\(model\.section\) \? 'PP' : 'PP \/ ABS'/);
+  assert.match(read('src/lib/catalogCore.ts'), /section === 'trotuar' \|\| section === 'zabor' \|\| section === 'skameyka'/);
+  for (const f of ['src/components/model2027/ModelClient.tsx', 'src/components/compare2027/CompareClient.tsx'])
+    assert.doesNotMatch(read(f), /section === 'trotuar' \? p\.model\.(materialTagPaving|spec\.materialValuePaving)/);
   assert.match(read('src/components/model2027/ModelClient.tsx'), /materialValuePaving/);
 });
 

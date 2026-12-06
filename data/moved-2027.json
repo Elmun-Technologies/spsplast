@@ -550,6 +550,17 @@
     null
    ],
    "name": "Slanets"
+  },
+  {
+   "from": [
+    "zabor",
+    "yevrozabor-gisht"
+   ],
+   "to": [
+    "zabor",
+    "yevrozabor-gisht-meandr"
+   ],
+   "name": "Yevrozabor «G‘isht»"
   }
  ]
 }

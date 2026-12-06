@@ -1,3 +1,5 @@
+# 2026-12-07 (egasi): «Кирпич» va «Кирпич меандр» — bitta qolip (qora va oq surati) edi → bitta bet («Кирпич», oq surat);
+# material hamma joyda faqat PP; model kodlari (Z03, S02, S04, S07) yozilmaydi; «Панжара» o'ng tomonida natija (skameyka).
 # Yevrozabor va skameyka qoliplari katalogi (2026-12-02): fasad qolip katalogi uslubida, A4 yotiq. VAR = max | web
 # 2026-12-02, egasi: alohida skameyka katalogi yo'q — skameyka qoliplari shu katalogda (6 model, zavoddagi asl suratlar).
 import sys, os, subprocess, qrcode, cv2
@@ -7,22 +9,21 @@ K='/home/claude/agent/skw'
 EXPORT='Россия · Казахстан · Беларусь · Кыргызстан · Таджикистан · Азербайджан · Армения · Грузия · Афганистан'
 # key, RU name, uz/latin label for chip, slug, scheme(highlight rows top->bottom), material, code
 M=[
- ('milli_arka_qora','Милли арка','milli_arka','yevrozabor-milli-arka','A000','Полипропилен · АБС',''),
- ('milli_orta_oq','Милли круг','milli_orta','yevrozabor-milli-doira','0110','Полипропилен · АБС',''),
- ('milli_labirint_oq','Милли лабиринт','milli_labirint','yevrozabor-milli-labirint','1111','Полипропилен · АБС',''),
- ('naqsh_tor_oq','Орнамент','naqsh_tor','yevrozabor-ornament','1111','Полипропилен · АБС',''),
- ('kirpich_rect_qora','Кирпич','kirpich_rect','yevrozabor-gisht','1111','Полипропилен · АБС',''),
- ('koltsa_past_oq','Кирпич меандр','koltsa_past','yevrozabor-gisht-meandr','1111','Полипропилен · АБС',''),
- ('kamen_mozaika_oq','Камень','kamen_mozaika','yevrozabor-tosh','1111','Полипропилен · АБС',''),
- ('plitnyak_oq','Плитняк','plitnyak','yevrozabor-plitnyak','1111','Полипропилен · АБС',''),
- ('reyka_oq','Рейки','reyka','z03-yevrozabor-reykalar','1111','Полипропилен · АБС','Z03'),
- ('qoya_tosh_oq','Каменные блоки','qoya_tosh','yevrozabor-tosh-bloklar','1111','Полипропилен · АБС',''),
+ ('milli_arka_qora','Милли арка','milli_arka','yevrozabor-milli-arka','A000','Полипропилен (PP)',''),
+ ('milli_orta_oq','Милли круг','milli_orta','yevrozabor-milli-doira','0110','Полипропилен (PP)',''),
+ ('milli_labirint_oq','Милли лабиринт','milli_labirint','yevrozabor-milli-labirint','1111','Полипропилен (PP)',''),
+ ('naqsh_tor_oq','Орнамент','naqsh_tor','yevrozabor-ornament','1111','Полипропилен (PP)',''),
+ ('koltsa_past_oq','Кирпич','koltsa_past','yevrozabor-gisht-meandr','1111','Полипропилен (PP)',''),
+ ('kamen_mozaika_oq','Камень','kamen_mozaika','yevrozabor-tosh','1111','Полипропилен (PP)',''),
+ ('plitnyak_oq','Плитняк','plitnyak','yevrozabor-plitnyak','1111','Полипропилен (PP)',''),
+ ('reyka_oq','Рейки','reyka','z03-yevrozabor-reykalar','1111','Полипропилен (PP)',''),
+ ('qoya_tosh_oq','Каменные блоки','qoya_tosh','yevrozabor-tosh-bloklar','1111','Полипропилен (PP)',''),
 ]
 # skameyka: key, RU nomi, slug, kod, tavsif (bosma skameyka katalogidan), o'lcham (sayt ma'lumoti; yo'q bo'lsa — qator chiqmaydi)
 B=[
- ('klassik','Классик','s02-skameyka-oyogi-2','S02','Акантовый орнамент в двойной рамке, розетки на ножках и на спинке. Под волнообразное сиденье.','760×800'),
- ('usimlik','Усимлик','s04-skameyka-oyogi-4','S04','Плотная растительная вязь по всей боковине, двойной кант по контуру. Под волнообразное сиденье.','780×800'),
- ('panjara','Панжара','s07-skameyka-oyogi-7','S07','Ромбическая решётка в центре, завитки и волюты на ножках и на спинке.','730×800'),
+ ('klassik','Классик','s02-skameyka-oyogi-2','','Акантовый орнамент в двойной рамке, розетки на ножках и на спинке. Под волнообразное сиденье.','760×800'),
+ ('usimlik','Усимлик','s04-skameyka-oyogi-4','','Плотная растительная вязь по всей боковине, двойной кант по контуру. Под волнообразное сиденье.','780×800'),
+ ('panjara','Панжара','s07-skameyka-oyogi-7','','Ромбическая решётка в центре, завитки и волюты на ножках и на спинке.','730×800'),
  ('royal','Роял','skameyka-royal','','Высокая спинка и подлокотник в одной отливке. Крупный лиственный орнамент, жемчужный пояс по краю.',None),
  ('komfort','Комфорт','skameyka-komfort','','Боковина с подлокотником и сквозным проёмом. Орнамент по всему контуру ножек и спинки.',None),
  ('modern','Модерн','skameyka-modern','','Z-образная боковина без передней ножки. Национальный орнамент по контуру, гладкое поле в центре.',None),
@@ -128,6 +129,7 @@ html,body{font-family:InterC,sans-serif;-webkit-font-smoothing:antialiased;color
 .cl{margin-top:9mm}.cl div{display:flex;border-top:.25mm solid #cfc8bf;padding:2.4mm 0;font-size:8.4pt}.cl i{font-style:normal;color:#E5262A;font-weight:700;width:9mm;font-size:7pt;padding-top:.5mm}
 .ov{padding:14mm 13mm}.ov .h{display:flex;justify-content:space-between;align-items:flex-end}
 .ovg{display:grid;grid-template-columns:1fr 1fr;gap:3.2mm 8mm;margin-top:6mm}.ovg div{position:relative}.ovg img{width:100%;height:24.5mm;object-fit:cover;display:block;box-shadow:0 .8mm 2mm rgba(0,0,0,.15)}
+.ovn{border-top:.25mm solid #b9b2a8;padding-top:3mm}.ovn p{font-size:8pt;line-height:1.5;color:#4a4744;margin-top:1.6mm}
 .ovg b{display:block;font-size:8pt;font-weight:700;letter-spacing:.06em;margin-top:1.4mm}.ovg span{font-size:6pt;color:#8c8781;margin-left:2mm;letter-spacing:.1em;font-weight:600}
 .en .L{padding:15mm 14mm}.en .R{background:#1d1f22;color:#fff;padding:15mm 13mm}
 .olist div{border-top:.25mm solid #cfc8bf;padding:3mm 0 3.4mm;display:grid;grid-template-columns:10mm 1fr}.olist i{font-style:normal;color:#E5262A;font-weight:700;font-size:7pt}
@@ -161,12 +163,13 @@ pages.append(f"""<section class="pg cv"><div class="L"><img class="logo" src="lo
 <div class="ex"><span>ЭКСПОРТ</span>{EXPORT}</div></div><div class="R cvR"><img class="t" src="sc-milli_arka.jpg"><img class="b" src="bsc-klassik.jpg"><div class="site">{SITE}</div>
 <div class="cvc c1">ЕВРОЗАБОРЫ</div><div class="cvc c2">САДОВЫЕ СКАМЕЙКИ</div></div></section>""")
 pages.append(f"""<section class="pg ab"><div class="L"><div class="kick">О КОМПАНИИ</div><h2 class="fh">Завод<br>в Ташкенте<i>.</i></h2>
-<p class="fp">Stone Profy Servise (SPS) 20 лет производит пластиковые формы для тротуарной плитки, фасадного декора, еврозаборов и малых архитектурных форм. Собственное производство из полипропилена (PP) и ABS-пластика: вы покупаете у завода, без посредников.</p>
+<p class="fp">Stone Profy Servise (SPS) 20 лет производит пластиковые формы для тротуарной плитки, фасадного декора, еврозаборов и малых архитектурных форм. Собственное производство из полипропилена (PP): вы покупаете у завода, без посредников.</p>
 <div class="stats"><div><b>20<em>лет</em></b><span>ОПЫТА</span></div><div><b>18 000<em>м²</em></b><span>В МЕСЯЦ</span></div><div><b>740+</b><span>ОБЪЕКТОВ</span></div><div><b>9<em>стран</em></b><span>ЭКСПОРТ</span></div></div>
-<div class="cl"><div><i>01</i>Формы из полипропилена (PP) и ABS-пластика</div><div><i>02</i>Еврозабор: панель 500 мм по высоте, толщина 50 мм, секция — 4 панели</div><div><i>03</i>Панели разных форм можно сочетать в одной секции</div><div><i>04</i>Колпаки на столбы и парапеты для верха стены забора</div><div><i>05</i>Скамейка: две бетонные боковины и деревянные рейки</div></div></div>
+<div class="cl"><div><i>01</i>Формы из полипропилена (PP)</div><div><i>02</i>Еврозабор: панель 500 мм по высоте, толщина 50 мм, секция — 4 панели</div><div><i>03</i>Панели разных форм можно сочетать в одной секции</div><div><i>04</i>Колпаки на столбы и парапеты для верха стены забора</div><div><i>05</i>Скамейка: две бетонные боковины и деревянные рейки</div></div></div>
 <div class="R"><img src="dsc128.jpg"><div class="t"><div class="kick">НА НАШЕМ ЗАВОДЕ</div><b>Формы на фото — с производства SPS</b><p>Все формы в каталоге сфотографированы на нашем заводе. Изображения забора построены по рельефу этих форм; скамейки — фотографии готовых изделий из наших форм.</p>
 <div class="kick" style="margin-top:6mm">ЭКСПОРТ В 9 СТРАН</div><p style="margin-top:1.6mm">{EXPORT}</p></div></div></section>""")
 cells=''.join(f'<div><img src="ov-{s}.jpg"><b>{n.upper()}</b></div>' for k,n,s,*_ in M)
+if len(M)%2: cells+='<div class="ovn"><b>СЕКЦИЯ — 4 ПАНЕЛИ</b><p>Панели разных форм можно сочетать в одной секции: сверху арка или орнамент, ниже — камень или кирпич.</p></div>'
 pages.append(f"""<section class="pg ov"><div class="h"><div><div class="kick">РАЗДЕЛ 1 · МОДЕЛЬНЫЙ РЯД</div><h2 class="fh" style="margin-bottom:0">Формы для еврозаборов<i>.</i></h2></div>
 <p class="fp" style="width:95mm">Бетонные панели 500 мм с рельефом. Ниже — вид готовой панели из каждой формы.</p></div><div class="ovg">{cells}</div></section>""")
 pn=4
@@ -182,7 +185,7 @@ for i,(k,n,s,slug,h,mat,code) in enumerate(M):
 for k,n,s_,slug,tag,prod,desc in C:
     pages.append(f"""<section class="pg"><div class="L"><div class="hd"><h2>{n.upper()}</h2><p>{tag}</p><img src="logo-white.png"></div>
 <img class="st" src="cst-{k}.jpg"><div class="dv"></div><div class="sk"><span>Эскиз</span>{cap_svg(k)}</div>
-<div class="sp"><div class="two"><div><span>РАЗМЕР, ММ</span><b>уточняется</b></div><div><span>ФОРМА</span><b>АБС</b></div></div>
+<div class="sp"><div class="two"><div><span>РАЗМЕР, ММ</span><b>уточняется</b></div><div><span>ФОРМА</span><b>PP</b></div></div>
 <div><span>ИЗДЕЛИЕ</span><b>{prod}</b></div><div><span>ОПИСАНИЕ</span><b style="font-size:7pt;line-height:1.4;font-weight:500">{desc}</b></div></div>
 <div class="qr"><img src="cqr-{k}.png"><span>НА САЙТЕ</span></div><div class="pn">{pn:03d}</div></div>
 <div class="R"><img class="bg" src="csc-{k}.jpg"><div class="chip">{tag.split(' · ')[0]} · {n.upper()}</div><div class="ins"><img src="cin-{k}.jpg"><span>ИЗДЕЛИЕ</span></div></div></section>""")
@@ -199,9 +202,9 @@ for k,n,slug,code,desc,size in B:
     sz=(f'<div class="two"><div><span>РАЗМЕР ФОРМЫ, ММ</span><b>{size}</b></div><div><span>ГЛУБИНА</span><b>60 мм</b></div></div>') if size else ''
     pages.append(f"""<section class="pg bp"><div class="L"><div class="hd"><h2>{n.upper()}</h2><p>САДОВАЯ СКАМЕЙКА · БОКОВИНА</p>{cd}<img src="logo-white.png"></div>
 <img class="st" src="bst-{k}.jpg"><div class="dv"></div><div class="sk"><span>Скамейка</span>{bench_svg(True)}</div>
-<div class="sp">{sz}<div><span>ОПИСАНИЕ</span><b class="d">{desc}</b></div><div class="two"><div><span>ИЗДЕЛИЕ</span><b>Боковина · 2 шт.</b></div><div><span>ФОРМА</span><b>PP · ABS</b></div></div></div>
+<div class="sp">{sz}<div><span>ОПИСАНИЕ</span><b class="d">{desc}</b></div><div class="two"><div><span>ИЗДЕЛИЕ</span><b>Боковина · 2 шт.</b></div><div><span>ФОРМА</span><b>PP</b></div></div></div>
 <div class="qr"><img src="bqr-{k}.png"><span>НА САЙТЕ</span></div><div class="pn">{pn:03d}</div></div>
-<div class="R"><img class="bg" src="bsc-{k}.jpg"><div class="chip">{'ФОРМА' if k=='panjara' else 'СКАМЕЙКА'} · {n.upper()}</div></div></section>""")
+<div class="R"><img class="bg" src="bsc-{k}.jpg"><div class="chip">СКАМЕЙКА · {n.upper()}</div></div></section>""")
     pn+=1
 pages.append(f"""<section class="pg en"><div class="L"><div class="kick">ЗАКАЗ</div><h2 class="fh">Как заказать<br>формы<i>.</i></h2><div class="olist">
 <div><i>01</i><b>ВЫБЕРИТЕ МОДЕЛЬ</b><p>В каталоге или на сайте {SITE}. Название модели указано на каждой странице.</p></div>

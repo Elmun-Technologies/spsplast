@@ -1,0 +1,15 @@
+{
+ "_comment": "2026-12-07 (egasi): «Кирпич» va «Кирпич меандр» — bitta qolipning qora va oq surati edi (takror). Qora nusxa (yevrozabor-gisht) arxivga, 301 → yevrozabor-gisht-meandr; qolgan modelning nomi «G‘isht» / «Кирпич» (slug o'zgarmagan).",
+ "retire": {
+  "yevrozabor-gisht": "yevrozabor-gisht-meandr"
+ },
+ "patch": {
+  "yevrozabor-gisht-meandr": {
+   "name": {
+    "uz": "Yevrozabor «G‘isht»",
+    "ru": "Еврозабор «Кирпич»",
+    "en": "Euro fence «Brick»"
+   }
+  }
+ }
+}

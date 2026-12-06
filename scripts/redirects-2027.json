@@ -752,6 +752,21 @@
    "statusCode": 301
   },
   {
+   "source": "/uz/catalog/fence/yevrozabor-gisht",
+   "destination": "/uz/catalog/fence/yevrozabor-gisht-meandr",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/fence/yevrozabor-gisht",
+   "destination": "/ru/catalog/fence/yevrozabor-gisht-meandr",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/fence/yevrozabor-gisht",
+   "destination": "/en/catalog/fence/yevrozabor-gisht-meandr",
+   "statusCode": 301
+  },
+  {
    "source": "/uz/product/g001-floriya",
    "destination": "/uz/catalog/paving/15-floriya",
    "statusCode": 301
