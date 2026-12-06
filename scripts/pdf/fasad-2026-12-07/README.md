@@ -49,3 +49,10 @@ Ochiq: «maydon + 2 to'rtburchak, valiksiz» qolip (va uning sahnasi) — kodi a
 - `public/3d/sl-00N/r_04.jpg` va `tayyor-sl-00N-…-fasad.webp` — yangi sahnalar.
 - Yangi model `gul-naqshli-dekor` (kodsiz, o'lchami noma'lum — egasi bergach `patch`).
 - Zabor katalogi 14–15-betlar (soty qalpoq / parapet): studiya rasmi egasining suratidan.
+
+## Zabor katalogi 19-bet: «Панжара» natijasi (2026-12-07, egasi)
+
+O'ng yarimda qolipning yaqin surati («ФОРМА · ПАНЖАРА») turgan edi — natija (skameyka) yo'q. Endi katalog agentining
+`PANJARA-sahna.jpg` (1736×1736) rasmi: tik kadr (o'ng tomon, yon qism ko'rinadi), 2400×3394 ga Lanczos (manba kichik — AI
+kattalashtirish ishlatilmagan). Yorliq «СКАМЕЙКА · ПАНЖАРА»: 18-betdagi «СКАМЕЙКА» gliflar bloki ko'chirilgan (shrift bir xil),
+keyingi ikki blok Td va fon to'rtburchagi (162 → 186) moslangan.
