@@ -844,6 +844,15 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     Bu faqat sokol sahnalariga tegishli ruxsat: boshqa joyda AI «tiniqlashtirish» / generatsiya hamon taqiqlangan.
   - Yangi `gul-naqshli-dekor` (kodsiz, o'lchamsiz). Zabor katalogida soty qalpoq/parapet rasmlari egasining suratidan.
 - **Fasad kataloglari: termopanel o'lchamlari birlashtirildi (2026-12-06, egasi)**: bir dizaynning 30×60 / 25×50 (/20×40) variantlari bitta betda (`scripts/pdf/fasad-2026-12-02/termo_merge.py`, README oxiri); qolip katalogi 68 bet, mahsulot katalogi 104 bet. Saytda termopanel modellari alohida URL bo'lib qoladi (`tp-0NN-<o'lcham>-<nom>`). Veb PDF: `compress_catalog.py --max 2000 --q 82`.
+- **Sahnada hamma narsa SPS mahsuloti (2026-12-07, egasi: «sokollarni orqa foniga ham fasad — termopanel terib, hamma narsasi
+  o'zimizniki bo'lsin, oyoq osti mos bruschatka»)** — keep them:
+  - 5 ta sokol sahnasi (SL-001…004, Sokol 650×300; katalog 58–59 va mahsulot 90–93-betlar, sayt): sokol panellari o'zgarmagan,
+    devor — SPS termopanellari (TP-009 Brilliant, TP-003 Bilayn, TP-001 Kirpich, TP-002 Gladkiy, TP-006 Kruglaya), yer — SPS
+    bruschatkasi (Travertino 40×40, Gladkiy 18×36, Kirpich 10×20, Travertino 30×40, Nikolay gladkiy). Termopanel namunasi
+    egasining aniq xaritasidan (`scripts/3d/fasad/hm`) chizilgan, bruschatka — saytdagi haqiqiy sahna; AI (Seedream) shu
+    namunalar bilan tahrir qilgan. PDF: `scripts/pdf/fasad-2026-12-07/sokol_sahna_pdf.py`, sayt: `sokol_sayt.py`.
+  - Yangi sahna qilganda shu qoida: fonda SPS'da yo'q material (g'isht devor, granit sokol, begona plitka) bo'lmasin.
+    Ochiq: pilyastr betlari (masalan 49 — g'isht devor, 50 — granit sokol) hali eski sahnada.
 - **Karniz profillari qolip suratidan (2026-12-07, egasi: «karnizlarda chizma va natija qolipga mos emas»)** — keep them:
   - KRN-005/006/007/008/010 ning AutoCAD xaritasi (`scripts/3d/fasad/hm/47–52.npz`) egasining qolip suratlariga mos EMAS edi
     (masalan KRN-005: suratda tepada keng yelka + pastda 2 zina, chizmada yo'q). Endi manba — qolip uchidagi kesim:
