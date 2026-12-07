@@ -210,14 +210,14 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
             {tiles.map((c) => (
               <a key={c.key} className="hm2-cat" href={c.href}>
                 <span className="hm2-cat__img">
-                  {c.img ? <Image src={c.img} alt="" fill sizes="(max-width: 760px) 30vw, 150px" loading="lazy" /> : null}
+                  {c.img ? <Image quality={90} src={c.img} alt="" fill sizes="(max-width: 760px) 30vw, 150px" loading="lazy" /> : null}
                 </span>
                 <span className="hm2-cat__name">{c.label}</span>
               </a>
             ))}
             <a className="hm2-cat hm2-cat--ready" href={`/${lang}/ready`}>
               <span className="hm2-cat__img">
-                <Image src={READY_TILE_IMG} alt="" fill sizes="(max-width: 760px) 30vw, 150px" loading="lazy" />
+                <Image quality={90} src={READY_TILE_IMG} alt="" fill sizes="(max-width: 760px) 30vw, 150px" loading="lazy" />
               </span>
               <span className="hm2-cat__name">{v.readyTile}</span>
             </a>
@@ -271,7 +271,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       {/* 6. Bannerlar: ulgurji + eksport */}
       <section className="wrap hm2-sec hm2-banners">
         <a className="hm2-banner" href={`/${lang}/partners`}>
-          <Image src="/images/site/factory.webp" alt={p.home.wholesaleImg1} fill sizes="(max-width: 760px) 100vw, 640px" loading="lazy" className="cover" />
+          <Image quality={90} src="/images/site/factory.webp" alt={p.home.wholesaleImg1} fill sizes="(max-width: 760px) 100vw, 640px" loading="lazy" className="cover" />
           <span className="hm2-banner__body">
             <span className="hm2-promo__label">{p.home.wholesaleEyebrowLabel}</span>
             <b>{p.home.wholesaleTitle}</b>
@@ -336,7 +336,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
             <div className="hm2-gallery">
               {gallery.map((m) => (
                 <a key={m.slug} className="hm2-gal" href={modelHref(lang, m)}>
-                  <Image
+                  <Image quality={90}
                     src={(m.images.sceneSm || m.images.scene) as string}
                     alt={`${t.alt.scene}: ${modelName(m, lang)}`}
                     fill
@@ -439,7 +439,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       <section className="sec">
         <div className="wrap hm2-about">
           <div className="hm2-about__media">
-            <Image src="/images/site/factory.webp" alt={p.home.wholesaleImg1} fill sizes="(max-width: 760px) 100vw, 560px" loading="lazy" className="cover" />
+            <Image quality={90} src="/images/site/factory.webp" alt={p.home.wholesaleImg1} fill sizes="(max-width: 760px) 100vw, 560px" loading="lazy" className="cover" />
           </div>
           <div className="hm2-stack">
             <p className="sps-eyebrow">

@@ -23,7 +23,7 @@ export function ReadyGallery({ images, label }: { images: { src: string; alt: st
         data-zoom-list={JSON.stringify(images.map((x) => ({ src: x.src, alt: x.alt, ...(x.cover ? {} : { bg: 'deep' }) })))}
       >
         <ZoomButton label={zoomLabel} />
-        <Image src={cur.src} alt={cur.alt} fill sizes="(max-width: 900px) 100vw, 640px" priority style={{ objectFit: cur.cover ? 'cover' : 'contain', padding: cur.cover ? 0 : '6%' }} />
+        <Image quality={90} src={cur.src} alt={cur.alt} fill sizes="(max-width: 900px) 100vw, 640px" priority style={{ objectFit: cur.cover ? 'cover' : 'contain', padding: cur.cover ? 0 : '6%' }} />
       </div>
       {images.length > 1 ? (
         <div className="rd-gal__thumbs" role="group" aria-label={label}>

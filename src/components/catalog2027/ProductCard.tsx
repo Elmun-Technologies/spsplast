@@ -79,16 +79,16 @@ export function ProductCard({
       <div className={`sps-card__media${pane ? ' sps-card__media--duo' : ''}`}>
         {stage ? (
           <a href={href} tabIndex={-1} aria-hidden="true" className={stageCover ? 'sps-card__photo' : 'sps-card__cutout'}>
-            <Image src={stage} alt="" fill sizes={STAGE_SIZES} style={{ objectFit: stageCover ? 'cover' : 'contain' }} {...main} />
+            <Image quality={90} src={stage} alt="" fill sizes={STAGE_SIZES} style={{ objectFit: stageCover ? 'cover' : 'contain' }} {...main} />
           </a>
         ) : fallback ? (
           <a href={href} tabIndex={-1} aria-hidden="true" className="sps-card__photo">
-            <Image src={fallback} alt="" fill sizes={STAGE_SIZES} style={{ objectFit: 'cover' }} {...main} />
+            <Image quality={90} src={fallback} alt="" fill sizes={STAGE_SIZES} style={{ objectFit: 'cover' }} {...main} />
           </a>
         ) : cutout ? (
           // Sahna va qolip rasmi yo'q — mahsulot suratining o'zi (fonsiz) asosiy rasm bo'ladi.
           <a href={href} tabIndex={-1} aria-hidden="true" className="sps-card__cutout">
-            <Image src={cutout} alt="" fill sizes={STAGE_SIZES} style={{ objectFit: 'contain' }} {...main} />
+            <Image quality={90} src={cutout} alt="" fill sizes={STAGE_SIZES} style={{ objectFit: 'contain' }} {...main} />
           </a>
         ) : (
           <a href={href} tabIndex={-1} aria-hidden="true" className="sps-card__nophoto">

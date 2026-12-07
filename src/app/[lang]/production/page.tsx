@@ -53,7 +53,7 @@ export default async function ProductionPage({ params }: { params: Promise<{ lan
         ])}
       />
       <section className="pr-hero">
-        <Image src="/images/site/factory.webp" alt={p.production.heroImg} fill sizes="100vw" priority />
+        <Image quality={90} src="/images/site/factory.webp" alt={p.production.heroImg} fill sizes="100vw" priority />
         <div className="shade" style={{ background: 'linear-gradient(180deg, rgba(20,20,20,.55) 0%, rgba(20,20,20,.9) 100%)' }} />
         <div className="wrap">
           <nav className="crumbs" aria-label="breadcrumb" style={{ color: 'var(--on-ink-muted)' }}>
@@ -153,7 +153,7 @@ export default async function ProductionPage({ params }: { params: Promise<{ lan
                     borderRadius: 'var(--radius-card)',
                   }}
                 >
-                  <Image
+                  <Image quality={90}
                     src={stepImages[i].src}
                     alt={s.img}
                     fill

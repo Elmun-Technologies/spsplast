@@ -805,6 +805,23 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Zabor, skameyka, dekor (`z*`, `s*`, `d*`) 3D modellari hali eski paketda (aniq xarita yo‘q).
   - Ochiq: telefonda (tik ekran) model-viewer kadri modelni chetidan kesadi (`camera-orbit … 72%`) — eski holat, barcha
     3D sahifalarga taalluqli; o‘zgartirilmagan.
+- **Eng yuqori sifat — sayt rasmlari va PDF (2026-12-07, egasi: «hammasi eng tiniq»)** — keep them:
+  - **ImageMagick 6.9.12-98 WebP yozishda `-quality` ni e'tiborsiz qoldiradi** (har doim libwebp standarti 75; JPEG'da
+    ishlaydi). Shuning uchun 2026-11-25 dagi «sahna q92» ham, «kesma q82» ham aslida **q75** edi (fayl hajmi Pillow q75 bilan
+    baytma-bayt teng chiqdi). Endi WebP faqat `encode_webp()` (`cutout_2027.py`: ImageMagick → PNG → Pillow) orqali yoziladi:
+    sahna **q92**, qolip/plitka **q90**, alfa 100; `PIPELINE_VERSION = "3"`. Yangi skriptda `convert … -quality N x.webp`
+    YOZMANG — `encode_webp()` ni chaqiring va natija hajmini q75 bilan solishtirib tekshiring.
+  - Manbasi repoda yo'q statik rasmlar (tayyor fasad 80 ta, 2026-11-29 fasad qoliplari) eski q75 da qolgan — manba ZIP'i kelsa
+    `build_ready_fasad_2027.py` qayta ishga tushsin (u ham endi `encode_webp`).
+  - `next/image`: mahsulot/sahna/zavod rasmlarining hammasida `quality={90}` (standart 75 edi). Yangi `<Image>` ga ham qo'ying
+    (logo va xarita bundan mustasno); `images.qualities` da 90 bor.
+  - **Sayt PDF'lari** (`compress_catalog.py … --recompress [--ss 0|2]`): fasad qolip `--max 2400 --q 90 --ss 0` (68 MB),
+    fasad mahsulot `--max 2400 --q 90 --ss 2` (84 MB), zabor/skameyka = MAX faylning o'zi (`qpdf --linearize`, 34 MB),
+    trotuar `--max 1700 --q 82 --ss 2` (99 MB — **GitHub bitta faylga 100 MiB dan ko'p qabul qilmaydi**; MAX 342 MB, to'liq
+    o'lchamda q74 ham 139 MB). MAX nusxalar saytga qo'yilmaydi — egasiga alohida beriladi. Trotuar PDF'iga bet qo'shilsa
+    hajmni tekshiring; sig'masa `--max`/`--q` ni pasaytiring.
+  - Varaqlagich (`FlipBook.tsx`): sahifa kanvasi 2000 px gacha (eski «2.2×» chegarasi A5 katalogni retina ekranda 1310 px da
+    qoldirardi), lupa 3000 px (telefonda 2400). PDF rasmlari bundan katta bo'lsa ekranda farqi ko'rinmaydi, faqat og'irlashadi.
 - **Zabor / skameyka katalogi: takrorsiz, faqat PP, kodsiz (2026-12-07, egasi)** — keep them:
   - «Кирпич» va «Кирпич меандр» — BITTA qolipning qora va oq surati edi. Katalogda bitta bet («Кирпич», oq surat; 22 bet), saytda
     `yevrozabor-gisht` arxivga (`retire` → `yevrozabor-gisht-meandr`, nomi «G‘isht» / «Кирпич»; `catalog-add-2026-12-07-z-gisht-takror.json`).
@@ -1034,7 +1051,7 @@ npm run dev            # local dev server
 npm run build          # models:check + next build (~740 static HTML pages)
 npm run typecheck      # tsc --noEmit
 npm run lint           # eslint . (next lint Next 16 da olib tashlangan)
-npm test               # node --test --experimental-strip-types tests/*.test.js (210 tests)
+npm test               # node --test --experimental-strip-types tests/*.test.js (214 tests)
 npm run models:build && npm run models:images && npm run models:check
 npm run db:generate    # after editing src/server/db/schema.ts → new SQL in drizzle/
 DATABASE_URL=... npm run db:migrate

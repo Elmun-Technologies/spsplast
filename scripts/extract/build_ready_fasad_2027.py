@@ -29,6 +29,9 @@ import os
 import subprocess
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cutout_2027 import encode_webp  # noqa: E402 — ImageMagick WebP'da -quality ni e'tiborsiz qoldiradi
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT_IMG = os.path.join(ROOT, "public", "catalog", "2027")
 OUT_READY = os.path.join(ROOT, "scripts", "catalog-add-2026-11-23-tayyor-fasad.json")
@@ -69,16 +72,16 @@ def cutout(src, dst, size, pad=0.07, quality=82):
     inner = round(size * (1 - 2 * pad))
     dims = subprocess.run(["convert", src, "-trim", "-format", "%w %h", "info:"], capture_output=True, text=True).stdout.split()
     up = max(int(dims[0]), int(dims[1])) < inner if len(dims) == 2 else False
-    run([
+    encode_webp([
         "convert", src, "-trim", "+repage", "-filter", "Lanczos", "-resize", f"{inner}x{inner}",
         *(["-unsharp", "0x0.75+0.55+0.008"] if up else []),
         "-background", "none", "-gravity", "center", "-extent", f"{size}x{size}",
-        "-strip", "-quality", str(quality), "-define", "webp:alpha-quality=90", "-define", "webp:method=6", dst,
-    ])
+        "-strip",
+    ], dst, quality)
 
 
 def photo(src, dst, width, quality=74):
-    run(["convert", src, "-resize", f"{width}x>", "-strip", "-quality", str(quality), "-define", "webp:method=6", dst])
+    encode_webp(["convert", src, "-resize", f"{width}x>", "-strip"], dst, quality)
 
 
 def add_mold_images(r, mold, stem, img, web, old_refresh, refresh, keep):

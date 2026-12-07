@@ -130,7 +130,7 @@ export default async function ReadyPage({ params }: { params: Promise<{ lang: st
                 return (
                   <a key={s} className="hm-sec" href={`/${lang}${sectionPath(s)}`}>
                     <span className={`hm-sec__media${cover.fit === 'contain' ? ' hm-sec__media--cutout' : ''}`}>
-                      <Image src={cover.src} alt="" fill sizes="(max-width: 760px) 50vw, 300px" loading="lazy" />
+                      <Image quality={90} src={cover.src} alt="" fill sizes="(max-width: 760px) 50vw, 300px" loading="lazy" />
                     </span>
                     <span className="hm-sec__body">
                       <span className="hm-sec__n">{String(i + 1).padStart(2, '0')}</span>

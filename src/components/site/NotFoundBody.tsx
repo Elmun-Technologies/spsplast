@@ -62,7 +62,7 @@ export function NotFoundBody({ lang }: { lang: Locale }) {
           </div>
 
           <div className="nf-img">
-            <Image src={sectionCover('trotuar')} alt={p.notfound.img} fill sizes="(max-width: 900px) 100vw, 620px" priority />
+            <Image quality={90} src={sectionCover('trotuar')} alt={p.notfound.img} fill sizes="(max-width: 900px) 100vw, 620px" priority />
           </div>
         </div>
       </section>
