@@ -16,6 +16,8 @@ SRC = sys.argv[1]
 SLUG = {'KRN-005': 'krn-005-35x120-karniz', 'KRN-006': 'krn-006-50x120-karniz', 'KRN-007': 'krn-007-35x120-karniz',
         'KRN-008': 'krn-008-30x120-karniz', 'KRN-010': 'krn-010-20x120-karniz'}
 PAD = 0.06
+# 2026-12-08 (egasi): sahna = egasining asl renderi («after»), generatsiya qilingan sahna QO'YILMAYDI — faqat chizma va изделие.
+SAHNA = False
 tmp = '/tmp/karniz_ready.png'
 for k, s in SLUG.items():
     im = Image.open(f'{SRC}/tileL_{k}.png').convert('RGBA'); im = im.crop(im.getchannel('A').getbbox())
@@ -24,6 +26,7 @@ for k, s in SLUG.items():
         r = im.resize((round(im.width * q), round(im.height * q)), Image.LANCZOS)
         c = Image.new('RGBA', (size, size), (0, 0, 0, 0)); c.alpha_composite(r, ((size - r.width) // 2, (size - r.height) // 2))
         c.save(tmp); encode_webp(['convert', tmp], f'{OUT}/tayyor-{s}-tayyor-{suf}.webp', 90)
+    if not SAHNA: continue
     sc = Image.open(f'{SRC}/scene_{k}.jpg').convert('RGB')
     w = sc.width; h = round(w * 0.64)
     # karniz qatori: tik sahnada kadr markazidan biroz yuqorida — eng ko'p chet bor yotiq tasma atrofida

@@ -7,10 +7,12 @@ import os, sys
 from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(os.path.join(H, '../../../..'))
 SRC = sys.argv[1]
+# 2026-12-08 (egasi): sahna = egasining asl renderi («after»), generatsiya qilingan sahna QO'YILMAYDI — faqat chizma va изделие.
+SAHNA = False
 SLUG = {'KRN-005': 'krn-005-35x120-karniz', 'KRN-006': 'krn-006-50x120-karniz', 'KRN-007': 'krn-007-35x120-karniz',
         'KRN-008': 'krn-008-30x120-karniz', 'KRN-010': 'krn-010-20x120-karniz'}
 for k, slug in SLUG.items():
-    Image.open(f'{SRC}/scene_{k}.jpg').convert('RGB').save(f'{R}/public/3d/{k.lower()}/r_04.jpg', 'JPEG', quality=95, subsampling=0, optimize=True)
+    if SAHNA: Image.open(f'{SRC}/scene_{k}.jpg').convert('RGB').save(f'{R}/public/3d/{k.lower()}/r_04.jpg', 'JPEG', quality=95, subsampling=0, optimize=True)
     im = Image.open(f'{SRC}/tile_{k}.png').convert('RGBA'); im = im.crop(im.getchannel('A').getbbox())
     side = round(max(im.size) / 0.86); c = Image.new('RGBA', (side, side), (0, 0, 0, 0))
     c.alpha_composite(im, ((side - im.width) // 2, (side - im.height) // 2))

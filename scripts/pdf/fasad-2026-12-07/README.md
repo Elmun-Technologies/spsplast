@@ -68,3 +68,12 @@ python3 karniz_ready_sayt.py <render papkasi>                                   
 python3 ../compress_catalog.py <MAX> public/catalog/pdf/sps-katalog-fasad-mahsulot.pdf --max 2400 --q 90 --ss 2 --recompress
 ```
 KRN-009 (56-bet) va qolipi arxivlangan boshqa tayyor karnizlar — qolip surati yo'q, tegilmagan.
+
+## Karniz sahnalari — asl renderga qaytarildi (2026-12-08, egasi)
+
+Egasi: «after renderlarni o'zim bergan edim, o'shalardan qil, hovli generatsiya qilma». O'zimiz qilgan sahnalar olib tashlandi:
+```bash
+python3 karniz_sahna_qaytar.py <joriy MAX> <karnizdan oldingi MAX> <chiqish> qolip|mahsulot   # 35–39 / 52–55, 57
+```
+Sayt: `public/3d/krn-*/r_04.jpg`, `*-karniz-scene(-sm)-3d.webp`, `tayyor-*-karniz-tayyor-fasad.webp` — git'dan asl render.
+`karniz_pdf.py`, `karniz_mahsulot_pdf.py`, `karniz_ready_sayt.py`, `sayt.py` da `SAHNA = False` (chizma va изделие qoladi).

@@ -17,6 +17,8 @@ from pikepdf import Name, PdfImage
 from PIL import Image
 
 SRC, DST, R = sys.argv[1:4]
+# 2026-12-08 (egasi): sahna = egasining asl renderi («after»), generatsiya qilingan sahna QO'YILMAYDI — faqat chizma va изделие.
+SAHNA = False
 PAGES = {52: 'KRN-005', 53: 'KRN-007', 54: 'KRN-006', 55: 'KRN-008', 57: 'KRN-010'}
 PERIOD = 504
 
@@ -76,15 +78,16 @@ for pn, code in PAGES.items():
     bg.alpha_composite(p, (cx - p.width // 2, cy - p.height // 2))
     put(left, bg, 94)
     put(sk, Image.open(f'{R}/sk/{code}.png'))
-    put(xs[sn], Image.open(f'{R}/scene_{code}.jpg'), 95)
-    # sahna: eski yotiq rasm o'ng yarimdagi klip ichida kesilgan edi — tik sahna klip qutisini to'liq qoplaydi
-    st = pg.Contents if not isinstance(pg.Contents, pikepdf.Array) else pg.Contents[0]
-    cs = st.read_bytes()
-    clip = re.search(rb'q\s+([\d.]+) 0 ([\d.]+) ([\d.]+) re\s+W\*\s+n\s+q\s+[-\d. ]+ cm[^Q]*?' + re.escape(sn.encode()) + rb' Do', cs)
-    x0, w, h = (float(v) for v in clip.groups())
-    old = re.search(rb'([-\d.]+ 0 0 [-\d.]+ [-\d.]+ [-\d.]+) cm([^Q]*?)' + re.escape(sn.encode()) + rb' Do', cs[clip.start():])
-    a_, b_ = clip.start() + old.start(1), clip.start() + old.end(1)
-    st.write(cs[:a_] + f'{w:.4f} 0 0 -{h:.4f} {x0:.4f} {h:.4f}'.encode() + cs[b_:])
+    if SAHNA:
+        put(xs[sn], Image.open(f'{R}/scene_{code}.jpg'), 95)
+        # sahna: eski yotiq rasm o'ng yarimdagi klip ichida kesilgan edi — tik sahna klip qutisini to'liq qoplaydi
+        st = pg.Contents if not isinstance(pg.Contents, pikepdf.Array) else pg.Contents[0]
+        cs = st.read_bytes()
+        clip = re.search(rb'q\s+([\d.]+) 0 ([\d.]+) ([\d.]+) re\s+W\*\s+n\s+q\s+[-\d. ]+ cm[^Q]*?' + re.escape(sn.encode()) + rb' Do', cs)
+        x0, w, h = (float(v) for v in clip.groups())
+        old = re.search(rb'([-\d.]+ 0 0 [-\d.]+ [-\d.]+ [-\d.]+) cm([^Q]*?)' + re.escape(sn.encode()) + rb' Do', cs[clip.start():])
+        a_, b_ = clip.start() + old.start(1), clip.start() + old.end(1)
+        st.write(cs[:a_] + f'{w:.4f} 0 0 -{h:.4f} {x0:.4f} {h:.4f}'.encode() + cs[b_:])
     print(pn, code, 'fon qatorlari', y0, y1, flush=True)
 pdf.save(DST, object_stream_mode=pikepdf.ObjectStreamMode.generate)
 print('saved', DST)

@@ -858,13 +858,19 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     (masalan KRN-005: suratda tepada keng yelka + pastda 2 zina, chizmada yo'q). Endi manba — qolip uchidagi kesim:
     `scripts/3d/sahna/karniz-2026-12-07/traces.json` (surat pikselida, ko'z bilan tekshirilgan) → `profil.py` → `profil.json`
     (mm; shakl suratdan, eni × chuqurlik katalogdagi raqam — suratdan mm o'lchab bo'lmaydi).
-  - Shu profildan: katalog chizmasi (`chizma.py`, 900×900, eski uslub), «изделие» va sahna (`karniz.html`/`karniz.js`, three.js:
-    rustlangan devor, burchakda karniz uchi osmonga qarshi — profil ko'rinadi), sayt 3D modeli (`hm.py` → `npm run 3d:fasad`),
+  - Shu profildan: katalog chizmasi (`chizma.py`, 900×900, eski uslub), «изделие» (`karniz.html`/`karniz.js` `m=cast`), sayt 3D modeli (`hm.py` → `npm run 3d:fasad`),
     sayt rasmlari (`sayt.py`: `public/3d/<id>/r_04.jpg`, `*-mahsulot-3d.webp`). PDF: `scripts/pdf/fasad-2026-12-07/karniz_pdf.py`
     (35–39-betlar; sahna tik, betning o'ng yarmini to'liq qoplaydi). Hammasi bitta profildan — chizma, natija va 3D bir-biriga mos.
+  - **Sahna = egasining asl renderi (2026-12-08, egasi: «after renderlarni o'zim bergan edim, o'shalardan qil, hovli generatsiya
+    qilma»)**: 2026-12-07 da qo'yilgan o'z sahnalarimiz (rustlangan devor + osmon, keyin SPS mahsulotlaridan qurilgan uy sinovi)
+    rad etildi va olib tashlandi — PDF 35–39 / 52–55, 57 betlarida va saytda (`r_04.jpg`, `*-scene-3d.webp`, `/ready` `-fasad.webp`)
+    asl render qaytarildi (`karniz_sahna_qaytar.py`). Skriptlarda `SAHNA = False` — sahnani qayta yozmaydi. Asl renderlardagi karniz
+    qolip suratlariga ko'z bilan solishtirilgan — mos (tepada tokcha, kov, pastda zinalar). KRN-008 va KRN-010 ga egasi bitta render
+    bergan («25 лик карниз фасадда») — ikkalasida bir xil sahna, alohida render kelsa almashtiring.
+    Karniz uchun yangi sahna/uy GENERATSIYA QILMANG (AI ham, 3D ham) — egasi so'ramaguncha.
   - Haqiqiy mm (eni, chuqurlik, zina balandliklari) egasidan kelsa: `traces.json` ga tegmang, `W`/`D` ni yangilab zanjirni qayta yurgizing.
   - Mahsulot katalogi (52–55, 57-betlar: `karniz_mahsulot_pdf.py` — chap yarim betdagi mahsulot fon davri 504 px bilan o'chiriladi)
-    va `/ready` tayyor karnizlari (`karniz_ready_sayt.py`) ham shu profildan; `build_ready_fasad_2027.py` va
+    va `/ready` tayyor karnizlari (`karniz_ready_sayt.py`) — mahsulot rasmi va chizma shu profildan, sahna asl render; `build_ready_fasad_2027.py` va
     `ready_hires_2026_12_02.py` bu 5 ta tayyor karnizni agent PNG'i bilan qayta yozmaydi. Tekshiruv (2026-12-07): qolip surati izi ↔
     chizma ↔ изделие ↔ sahna ↔ 3D xarita (`hm` = `profil.json`, farq 0 mm) — mos. KRN-001…004, 009, 011, 012 (faqat tayyor
     mahsulot, qolip surati yo'q) — tekshirib bo'lmaydi, agent rasmida qolgan.
