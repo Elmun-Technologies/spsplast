@@ -8,19 +8,22 @@ Chiqish (sayt.py, karniz_pdf.py, karniz_mahsulot_pdf.py, karniz_ready_sayt.py sh
 
 PNG renderlar (3508×2480 RGBA): shaffof joyda RGB = osmon rangi — yarim shaffof chet piksellari eng yaqin
 to'liq piksel rangi bilan almashtiriladi (aks holda to'q fonda ko'k hoshiya). JPG studiya renderlari: niqob
-berilmasa rembg isnet-general-use (ankerlar ham saqlanadi).
+berilmasa `niqob/<KOD>.png`, u ham bo'lmasa rembg isnet-general-use (ankerlar ham saqlanadi).
 """
+import os
 import sys
 import numpy as np
 from PIL import Image
 from scipy.ndimage import distance_transform_edt
 
-SRC = {  # profil bo'yicha tanlangan (fayl nomidagi raqam egasining o'z belgisi, kodga mos emas)
-    'KRN-005': '06_render_35_1.png',
-    'KRN-006': '07_render_50.png',
-    'KRN-007': '03_render_35_3.png',
+SRC = {  # egasining studiya renderlari (2026-12-08: «hammasi shunaqa bo'lsin»); kodga moslash profil shakli bo'yicha,
+    # fayl nomidagi raqam egasining o'z belgisi. Avval 005/006/007 uchun 06/07/03 PNG renderlari (to'q kulrang uchli) turgan.
+    'KRN-005': '12_3_karniz.jpg',
+    'KRN-006': '14_1_karniz.jpg',
+    'KRN-007': '13_2_karniz.jpg',
     'KRN-008': '08_30x120_karniz.jpg',
     'KRN-010': '09_20x120_karniz.jpg',
+    'KRN-004-35': '10_6_karniz.jpg',
 }
 
 
@@ -54,7 +57,9 @@ def fit(im, box):
 
 def main():
     src_dir, out = sys.argv[1], sys.argv[2]
-    masks = dict(x.split('=', 1) for x in sys.argv[3:] if '=' in x)
+    here = os.path.dirname(os.path.abspath(__file__))
+    masks = {k: f'{here}/niqob/{k}.png' for k in SRC if os.path.exists(f'{here}/niqob/{k}.png')}
+    masks.update(dict(x.split('=', 1) for x in sys.argv[3:] if '=' in x))
     for kod, f in SRC.items():
         p = rgba(f'{src_dir}/{f}', masks.get(kod))
         for name, size in (('tileL', 2600), ('tile', 1400)):

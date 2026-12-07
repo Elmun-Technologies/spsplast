@@ -8,9 +8,9 @@ Render papkasi: sk/<KOD>.png (900 px chizma), tileL_<KOD>.png (shaffof «изд�
 
 Chap yarim bet — bitta 2520×3552 rasm (sarlavha + g'isht fon + mahsulot bir rasmda). Mahsulot turgan qatorlar fonning
 tik davri (504 px, pastdagi toza qatorlardan) bilan to'ldiriladi, ustiga yangi mahsulot qo'yiladi. KRN-009 (56-bet) —
-qolip surati yo'q, tegilmaydi.
+qolip surati yo'q, tegilmaydi. 2026-12-08: mahsulot = egasining studiya renderi (egasi_render.py), 51-bet KRN-004-35 ham.
 """
-import io, re, sys
+import io, os, re, sys
 import numpy as np
 import pikepdf
 from pikepdf import Name, PdfImage
@@ -19,7 +19,7 @@ from PIL import Image
 SRC, DST, R = sys.argv[1:4]
 # 2026-12-08 (egasi): sahna = egasining asl renderi («after»), generatsiya qilingan sahna QO'YILMAYDI — faqat chizma va изделие.
 SAHNA = False
-PAGES = {52: 'KRN-005', 53: 'KRN-007', 54: 'KRN-006', 55: 'KRN-008', 57: 'KRN-010'}
+PAGES = {51: 'KRN-004-35', 52: 'KRN-005', 53: 'KRN-007', 54: 'KRN-006', 55: 'KRN-008', 57: 'KRN-010'}
 PERIOD = 504
 
 
@@ -38,12 +38,13 @@ def clean_bg(a):
     """a: H×W×3 int16. Sarlavha ostidan mahsulot qatorlarini davriy fon bilan almashtiradi."""
     H = a.shape[0]
     col = a[:, a.shape[1] // 2].sum(1)
-    head = int(np.where(col[:900] < 400)[0].max()) + 1          # to'q ko'k sarlavha tasmasi tugaydigan qator
+    head = int(np.where(col[:440] < 400)[0].max()) + 1          # to'q ko'k sarlavha tasmasi tugaydigan qator (~388; pastda mahsulotning to'q joyi chalg'itadi)
     bad = []
     for y in range(head + 60, H):
         ys = y + PERIOD if y + PERIOD < H else y - PERIOD
         if (np.abs(a[y] - a[ys]).sum(1) > 45).sum() > 20: bad.append(y)
-    y0, y1 = max(head + 60, min(bad) - 24), min(H - 1, max(bad) + 24)
+    # yuqori chegara har doim sarlavha ostidan: oldingi mahsulotning tepasi davr bilan bir xil chiqib qolishi mumkin (53-bet)
+    y0, y1 = head + 60, min(H - 1, max(bad) + 24)
     out = a.copy()
     for y in range(y0, y1 + 1):
         s = y
@@ -68,7 +69,7 @@ for pn, code in PAGES.items():
     pg = pdf.pages[pn - 1]
     xs = {str(n): o for n, o in pg.Resources.XObject.items() if o.get('/Subtype') == '/Image'}
     left = [o for o in xs.values() if (int(o.Width), int(o.Height)) == (2520, 3552)][0]
-    sk = [o for o in xs.values() if (int(o.Width), int(o.Height)) == (900, 900)][0]
+    sk = next((o for o in xs.values() if (int(o.Width), int(o.Height)) == (900, 900)), None)
     sn = [n for n, o in xs.items() if int(o.Width) > 2000 and int(o.Height) < 1600][0]
     a = np.asarray(PdfImage(left).as_pil_image().convert('RGB')).astype(np.int16)
     bg, (y0, y1) = clean_bg(a)
@@ -77,7 +78,7 @@ for pn, code in PAGES.items():
     cx, cy = 1260, (y0 + y1) // 2
     bg.alpha_composite(p, (cx - p.width // 2, cy - p.height // 2))
     put(left, bg, 94)
-    put(sk, Image.open(f'{R}/sk/{code}.png'))
+    if sk is not None and os.path.exists(f'{R}/sk/{code}.png'): put(sk, Image.open(f'{R}/sk/{code}.png'))  # KRN-004-35: chizma yo'q — asli qoladi
     if SAHNA:
         put(xs[sn], Image.open(f'{R}/scene_{code}.jpg'), 95)
         # sahna: eski yotiq rasm o'ng yarimdagi klip ichida kesilgan edi — tik sahna klip qutisini to'liq qoplaydi

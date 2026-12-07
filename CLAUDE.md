@@ -874,9 +874,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     `ready_hires_2026_12_02.py` bu 5 ta tayyor karnizni agent PNG'i bilan qayta yozmaydi. Tekshiruv (2026-12-07): qolip surati izi ↔
     chizma ↔ изделие ↔ sahna ↔ 3D xarita (`hm` = `profil.json`, farq 0 mm) — mos. KRN-001…004, 009, 011, 012 (faqat tayyor
     mahsulot, qolip surati yo'q) — tekshirib bo'lmaydi, agent rasmida qolgan.
-  - **Mahsulot rasmi = egasining renderi (2026-12-08)**: KRN-005/006/007/008/010 «изделие» (qolip katalogi 35–39, mahsulot
-    katalogi 52–55, 57, sayt `*-mahsulot-3d.webp`, `/ready` `-tayyor-scene`) — `egasi_render.py` (egasining PNG/studiya renderi,
-    faqat kesish; KRN-008/010 niqobi `niqob/`). Kodga moslash fayl nomi bo'yicha emas, profil shakli bo'yicha (README jadvali).
+  - **Mahsulot rasmi = egasining studiya renderi (2026-12-08, egasi: «hammasi shunaqa»)**: KRN-005/006/007/008/010 (+ KRN-004-35 mahsulot 51-bet, /ready) «изделие» (qolip katalogi 35–39, mahsulot
+    katalogi 52–55, 57, sayt `*-mahsulot-3d.webp`, `/ready` `-tayyor-scene`) — `egasi_render.py` (egasining studiya JPG'lari 12_3 / 14_1 / 13_2 / 08 / 09 / 10_6,
+    faqat kesish; niqoblar `niqob/`). Kodga moslash fayl nomi bo'yicha emas, profil shakli bo'yicha (README jadvali).
     15 ta suv belgili `public/3d/<id>/r_04.jpg` (krn-001…004, 009, 011, 012, nl-002, pl-003/005/010/011/013, kpl-003) egasining toza
     renderidan xuddi shu kadrga o'tkazildi (`scripts/pdf/fasad-2026-12-07/suv_belgisiz.py`, SIFT gomografiya, AI yo'q).
     Egasining katalogda yo'q renderlari (tishli karnizlar, penoplast/agraf kesimlari va b.) — kod so'ralgan, qo'shilmagan.

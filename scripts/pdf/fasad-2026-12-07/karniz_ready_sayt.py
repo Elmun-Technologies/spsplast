@@ -14,7 +14,7 @@ R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 OUT = os.path.join(R, 'public', 'catalog', '2027')
 SRC = sys.argv[1]
 SLUG = {'KRN-005': 'krn-005-35x120-karniz', 'KRN-006': 'krn-006-50x120-karniz', 'KRN-007': 'krn-007-35x120-karniz',
-        'KRN-008': 'krn-008-30x120-karniz', 'KRN-010': 'krn-010-20x120-karniz'}
+        'KRN-008': 'krn-008-30x120-karniz', 'KRN-010': 'krn-010-20x120-karniz', 'KRN-004-35': 'krn-004-35x120-karniz'}
 PAD = 0.06
 # 2026-12-08 (egasi): sahna = egasining asl renderi («after»), generatsiya qilingan sahna QO'YILMAYDI — faqat chizma va изделие.
 SAHNA = False

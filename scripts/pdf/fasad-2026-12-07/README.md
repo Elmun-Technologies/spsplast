@@ -111,3 +111,12 @@ krn-001 / krn-004_18 ← mahsulot katalogi 48 / 47-bet sahnasi (tik). Qolganlari
 
 Katalogga hali kiritilmagan (kod so'raladi): tishli (dentil) karnizlar 05 / 11 / 84 / 86, penoplast + agraf kesimlari 15–20,
 `02_render_35_4`, «riflyoniy» 80 (bizning PL-004 qayta qurilishidan farq qiladi), 25/26/36/39/41/56–58/76/82.
+
+### 2-o'tish (o'sha kun, egasi: «shu qoliplarda hammasi shunaqa bo'lsin» — studiya renderlari 12/13/14)
+
+Mahsulot rasmi endi hamma karnizda egasining **studiya renderi** (och kulrang studiya, krem rang, ankerlar): KRN-005 ← `12_3_karniz`,
+KRN-006 ← `14_1_karniz`, KRN-007 ← `13_2_karniz`, KRN-008 ← `08`, KRN-010 ← `09`, KRN-004-35 ← `10_6_karniz` (mahsulot katalogi 51-bet va
+`/ready`). Avvalgi 06/07/03 PNG renderlari (pushti, to'q kulrang uchli) almashtirildi. Moslash profil shakli bo'yicha (12_3: tokcha + katta kov +
+pastda zinalar; 13_2: kov + pastda dumaloq valik; 14_1: 50 sm, zinali). Niqoblar `niqob/<KOD>.png` (rembg isnet, bir marta) — `egasi_render.py`
+ularni o'zi oladi. `karniz_mahsulot_pdf.py`: sarlavha chegarasi faqat yuqori 440 qatordan (oldingi mahsulotning to'q uchi chalg'itardi), mahsulot
+tozalash doim sarlavha ostidan boshlanadi. Studiya renderi yo'q: KRN-002/003/004-18/009 (agent renderi qolgan), KRN-011 (muqarnas).
