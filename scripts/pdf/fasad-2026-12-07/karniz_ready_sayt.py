@@ -20,6 +20,11 @@ PAD = 0.06
 SAHNA = False
 tmp = '/tmp/karniz_ready.png'
 for k, s in SLUG.items():
+    if os.path.exists(f'{SRC}/sq_{k}.jpg'):  # 2026-12-08: studiya renderi o'z foni bilan, kesilmagan
+        sq = Image.open(f'{SRC}/sq_{k}.jpg').convert('RGB')
+        for size, suf in ((2000, 'scene'), (600, 'scene-sm')):
+            sq.resize((size, size), Image.LANCZOS).save(tmp); encode_webp(['convert', tmp], f'{OUT}/tayyor-{s}-tayyor-{suf}.webp', 90)
+        continue
     im = Image.open(f'{SRC}/tileL_{k}.png').convert('RGBA'); im = im.crop(im.getchannel('A').getbbox())
     for size, suf in ((2000, 'scene'), (600, 'scene-sm')):
         inner = round(size * (1 - 2 * PAD)); q = min(inner / im.width, inner / im.height)

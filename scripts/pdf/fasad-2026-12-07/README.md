@@ -120,3 +120,10 @@ KRN-006 ← `14_1_karniz`, KRN-007 ← `13_2_karniz`, KRN-008 ← `08`, KRN-010 
 pastda zinalar; 13_2: kov + pastda dumaloq valik; 14_1: 50 sm, zinali). Niqoblar `niqob/<KOD>.png` (rembg isnet, bir marta) — `egasi_render.py`
 ularni o'zi oladi. `karniz_mahsulot_pdf.py`: sarlavha chegarasi faqat yuqori 440 qatordan (oldingi mahsulotning to'q uchi chalg'itardi), mahsulot
 tozalash doim sarlavha ostidan boshlanadi. Studiya renderi yo'q: KRN-002/003/004-18/009 (agent renderi qolgan), KRN-011 (muqarnas).
+
+### 3-o'tish (o'sha kun, egasi: «studiya renderini» — o'z foni bilan, kesmasdan)
+
+Studiya renderi endi kesilmaydi: och kulrang fon va yumshoq soya bilan qoladi. `egasi_render.py` JPG manbadan `cast_` (1400 kvadrat,
+qolip katalogi ИЗДЕЛИЕ), `sq_` (2000 kvadrat, sayt `-mahsulot-3d` va `/ready` `-tayyor-scene`) va `full_` (mahsulot katalogi chap yarmi —
+yumaloq burchakli kartochka) yozadi; kvadratga tepa/past chetdagi qatorni takrorlab to'ldiriladi (fon gradienti uzilmaydi).
+`tileL_`/`tile_` (kesma) faqat PNG manba uchun ishlatiladi.

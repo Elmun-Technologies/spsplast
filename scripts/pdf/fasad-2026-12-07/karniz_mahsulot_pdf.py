@@ -58,6 +58,15 @@ def clean_bg(a):
 
 
 def product(code, size=(2150, 1380)):
+    if os.path.exists(f'{R}/full_{code}.jpg'):  # 2026-12-08: studiya renderi o'z foni bilan, yumaloq burchakli kartochka
+        im = Image.open(f'{R}/full_{code}.jpg').convert('RGB')
+        k = min(size[0] / im.width, size[1] / im.height)
+        im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS).convert('RGBA')
+        m = Image.new('L', im.size, 0)
+        from PIL import ImageDraw
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, im.width - 1, im.height - 1), radius=36, fill=255)
+        im.putalpha(m)
+        return im
     im = Image.open(f'{R}/tileL_{code}.png').convert('RGBA')
     im = im.crop(im.getchannel('A').getbbox())
     k = min(size[0] / im.width, size[1] / im.height)
@@ -75,7 +84,7 @@ for pn, code in PAGES.items():
     bg, (y0, y1) = clean_bg(a)
     bg = Image.fromarray(bg.astype(np.uint8)).convert('RGBA')
     p = product(code)
-    cx, cy = 1260, (y0 + y1) // 2
+    cx, cy = 1260, max((y0 + y1) // 2, y0 + p.height // 2)  # kartochka sarlavha tasmasiga chiqmasin
     bg.alpha_composite(p, (cx - p.width // 2, cy - p.height // 2))
     put(left, bg, 94)
     if sk is not None and os.path.exists(f'{R}/sk/{code}.png'): put(sk, Image.open(f'{R}/sk/{code}.png'))  # KRN-004-35: chizma yo'q — asli qoladi

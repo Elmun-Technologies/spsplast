@@ -4,7 +4,8 @@
 
 Chiqish (sayt.py, karniz_pdf.py, karniz_mahsulot_pdf.py, karniz_ready_sayt.py shu papkani o'qiydi):
   tileL_<KOD>.png  2600×2600, alfa, 6% hoshiya   tile_<KOD>.png  1400×1400
-  cast_<KOD>.jpg   1400×1400, fon (17,17,17), mahsulot 1250 px ga sig'diriladi   (sk/ — chizmalar alohida ko'chiriladi)
+  cast_<KOD>.jpg   1400×1400 — studiya renderi o'z och fonida (kesilmagan; egasi 2026-12-08), PNG renderda fon (17,17,17)
+  sq_<KOD>.jpg     2000×2000 studiya renderi (sayt), full_<KOD>.jpg — renderning o'zi (mahsulot katalogi)   (sk/ — chizmalar alohida ko'chiriladi)
 
 PNG renderlar (3508×2480 RGBA): shaffof joyda RGB = osmon rangi — yarim shaffof chet piksellari eng yaqin
 to'liq piksel rangi bilan almashtiriladi (aks holda to'q fonda ko'k hoshiya). JPG studiya renderlari: niqob
@@ -55,6 +56,16 @@ def fit(im, box):
     return im.resize((max(1, round(im.size[0] * s)), max(1, round(im.size[1] * s))), Image.LANCZOS)
 
 
+def square(path, size):
+    """Studiya renderi o'z foni bilan (kesilmagan, 2026-12-08 egasi): kvadratga — eni size, tepa/past chetdagi qator takrori bilan."""
+    im = Image.open(path).convert('RGB')
+    im = im.resize((size, round(im.height * size / im.width)), Image.LANCZOS)
+    a = np.asarray(im)
+    t = (size - a.shape[0]) // 2
+    a = np.pad(a, ((t, size - a.shape[0] - t), (0, 0), (0, 0)), mode='edge')
+    return Image.fromarray(a)
+
+
 def main():
     src_dir, out = sys.argv[1], sys.argv[2]
     here = os.path.dirname(os.path.abspath(__file__))
@@ -67,10 +78,15 @@ def main():
             q = fit(p, size * 0.88)
             c.alpha_composite(q, ((size - q.size[0]) // 2, (size - q.size[1]) // 2))
             c.save(f'{out}/{name}_{kod}.png')
-        c = Image.new('RGBA', (1400, 1400), (17, 17, 17, 255))
-        q = fit(p, 1250)
-        c.alpha_composite(q, ((1400 - q.size[0]) // 2, (1400 - q.size[1]) // 2))
-        c.convert('RGB').save(f'{out}/cast_{kod}.jpg', quality=95)
+        if f.endswith('.jpg'):  # studiya renderi — o'z foni bilan, kesilmagan
+            square(f'{src_dir}/{f}', 1400).save(f'{out}/cast_{kod}.jpg', quality=95)
+            square(f'{src_dir}/{f}', 2000).save(f'{out}/sq_{kod}.jpg', quality=95)
+            Image.open(f'{src_dir}/{f}').convert('RGB').save(f'{out}/full_{kod}.jpg', quality=95)
+        else:
+            c = Image.new('RGBA', (1400, 1400), (17, 17, 17, 255))
+            q = fit(p, 1250)
+            c.alpha_composite(q, ((1400 - q.size[0]) // 2, (1400 - q.size[1]) // 2))
+            c.convert('RGB').save(f'{out}/cast_{kod}.jpg', quality=95)
         print(kod, f, p.size)
 
 
