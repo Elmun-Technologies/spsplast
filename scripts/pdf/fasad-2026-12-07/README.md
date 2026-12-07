@@ -56,3 +56,15 @@ O'ng yarimda qolipning yaqin surati («ФОРМА · ПАНЖАРА») turgan ed
 `PANJARA-sahna.jpg` (1736×1736) rasmi: tik kadr (o'ng tomon, yon qism ko'rinadi), 2400×3394 ga Lanczos (manba kichik — AI
 kattalashtirish ishlatilmagan). Yorliq «СКАМЕЙКА · ПАНЖАРА»: 18-betdagi «СКАМЕЙКА» gliflar bloki ko'chirilgan (shrift bir xil),
 keyingi ikki blok Td va fon to'rtburchagi (162 → 186) moslangan.
+
+## Karnizlar — mahsulot katalogi va /ready (2026-12-07, kechki tekshiruv)
+
+Qolip katalogi (35–39) bilan bir manba (`scripts/3d/sahna/karniz-2026-12-07/profil.json`):
+
+```bash
+# render papkasi: sk/<KOD>.png, scene_<KOD>.jpg, tileL_<KOD>.png (karniz.html m=cast alpha=1, 2600×2600)
+python3 karniz_mahsulot_pdf.py <mahsulot MAX.pdf> <chiqish.pdf> <render papkasi>   # 52–55, 57-betlar
+python3 karniz_ready_sayt.py <render papkasi>                                     # /ready: -scene, -scene-sm, -fasad
+python3 ../compress_catalog.py <MAX> public/catalog/pdf/sps-katalog-fasad-mahsulot.pdf --max 2400 --q 90 --ss 2 --recompress
+```
+KRN-009 (56-bet) va qolipi arxivlangan boshqa tayyor karnizlar — qolip surati yo'q, tegilmagan.

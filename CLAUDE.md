@@ -863,7 +863,11 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     sayt rasmlari (`sayt.py`: `public/3d/<id>/r_04.jpg`, `*-mahsulot-3d.webp`). PDF: `scripts/pdf/fasad-2026-12-07/karniz_pdf.py`
     (35–39-betlar; sahna tik, betning o'ng yarmini to'liq qoplaydi). Hammasi bitta profildan — chizma, natija va 3D bir-biriga mos.
   - Haqiqiy mm (eni, chuqurlik, zina balandliklari) egasidan kelsa: `traces.json` ga tegmang, `W`/`D` ni yangilab zanjirni qayta yurgizing.
-  - Ochiq: fasad MAHSULOT katalogi va `/ready` dagi tayyor karnizlar (KRN-005…010) hali eski profil rasmlarida.
+  - Mahsulot katalogi (52–55, 57-betlar: `karniz_mahsulot_pdf.py` — chap yarim betdagi mahsulot fon davri 504 px bilan o'chiriladi)
+    va `/ready` tayyor karnizlari (`karniz_ready_sayt.py`) ham shu profildan; `build_ready_fasad_2027.py` va
+    `ready_hires_2026_12_02.py` bu 5 ta tayyor karnizni agent PNG'i bilan qayta yozmaydi. Tekshiruv (2026-12-07): qolip surati izi ↔
+    chizma ↔ изделие ↔ sahna ↔ 3D xarita (`hm` = `profil.json`, farq 0 mm) — mos. KRN-001…004, 009, 011, 012 (faqat tayyor
+    mahsulot, qolip surati yo'q) — tekshirib bo'lmaydi, agent rasmida qolgan.
 - **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
   37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan
   (`*-qolip.webp`, fonsiz, 1200 px; eski `-qolip-3d` yo'llari `catalog-keep-2026-11-29.txt` da). Faqat render bo'lgan yoki

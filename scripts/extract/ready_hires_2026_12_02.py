@@ -35,8 +35,12 @@ def cut(src, dst, size):
     encode_webp(["convert", src, "-trim", "+repage", "-filter", "Lanczos", "-resize", f"{inner}x{inner}",
                  "-background", "none", "-gravity", "center", "-extent", f"{size}x{size}", "-strip"], dst, 90)
 
+# 2026-12-07: bu karnizlar rasmi qolip suratidagi profildan (scripts/pdf/fasad-2026-12-07/karniz_ready_sayt.py) — eski PNG bilan bosmang
+KEEP = {'krn-005-35x120-karniz-tayyor', 'krn-006-50x120-karniz-tayyor', 'krn-007-35x120-karniz-tayyor',
+        'krn-008-30x120-karniz-tayyor', 'krn-010-20x120-karniz-tayyor'}
 done = skip = 0
 for m in add:
+    if m['slug'] in KEEP: continue
     src = pick(m); w, h = trimmed(src)
     size = min(2000, int(max(w, h) / (1 - 2 * PAD)) // 10 * 10)
     if size <= 1100: skip += 1; continue
