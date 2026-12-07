@@ -844,6 +844,17 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     Bu faqat sokol sahnalariga tegishli ruxsat: boshqa joyda AI «tiniqlashtirish» / generatsiya hamon taqiqlangan.
   - Yangi `gul-naqshli-dekor` (kodsiz, o'lchamsiz). Zabor katalogida soty qalpoq/parapet rasmlari egasining suratidan.
 - **Fasad kataloglari: termopanel o'lchamlari birlashtirildi (2026-12-06, egasi)**: bir dizaynning 30×60 / 25×50 (/20×40) variantlari bitta betda (`scripts/pdf/fasad-2026-12-02/termo_merge.py`, README oxiri); qolip katalogi 68 bet, mahsulot katalogi 104 bet. Saytda termopanel modellari alohida URL bo'lib qoladi (`tp-0NN-<o'lcham>-<nom>`). Veb PDF: `compress_catalog.py --max 2000 --q 82`.
+- **Karniz profillari qolip suratidan (2026-12-07, egasi: «karnizlarda chizma va natija qolipga mos emas»)** — keep them:
+  - KRN-005/006/007/008/010 ning AutoCAD xaritasi (`scripts/3d/fasad/hm/47–52.npz`) egasining qolip suratlariga mos EMAS edi
+    (masalan KRN-005: suratda tepada keng yelka + pastda 2 zina, chizmada yo'q). Endi manba — qolip uchidagi kesim:
+    `scripts/3d/sahna/karniz-2026-12-07/traces.json` (surat pikselida, ko'z bilan tekshirilgan) → `profil.py` → `profil.json`
+    (mm; shakl suratdan, eni × chuqurlik katalogdagi raqam — suratdan mm o'lchab bo'lmaydi).
+  - Shu profildan: katalog chizmasi (`chizma.py`, 900×900, eski uslub), «изделие» va sahna (`karniz.html`/`karniz.js`, three.js:
+    rustlangan devor, burchakda karniz uchi osmonga qarshi — profil ko'rinadi), sayt 3D modeli (`hm.py` → `npm run 3d:fasad`),
+    sayt rasmlari (`sayt.py`: `public/3d/<id>/r_04.jpg`, `*-mahsulot-3d.webp`). PDF: `scripts/pdf/fasad-2026-12-07/karniz_pdf.py`
+    (35–39-betlar; sahna tik, betning o'ng yarmini to'liq qoplaydi). Hammasi bitta profildan — chizma, natija va 3D bir-biriga mos.
+  - Haqiqiy mm (eni, chuqurlik, zina balandliklari) egasidan kelsa: `traces.json` ga tegmang, `W`/`D` ni yangilab zanjirni qayta yurgizing.
+  - Ochiq: fasad MAHSULOT katalogi va `/ready` dagi tayyor karnizlar (KRN-005…010) hali eski profil rasmlarida.
 - **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
   37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan
   (`*-qolip.webp`, fonsiz, 1200 px; eski `-qolip-3d` yo'llari `catalog-keep-2026-11-29.txt` da). Faqat render bo'lgan yoki
