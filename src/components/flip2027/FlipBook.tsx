@@ -83,7 +83,8 @@ export function FlipBook({ cats, initial, t }: { cats: Cat[]; initial: string; t
           try {
             const page = await pdf.getPage(i + 1);
             const cssW = Math.max(900, pages[i].clientWidth || 900);
-            const scale = Math.min((cssW * Math.min(window.devicePixelRatio || 1, 2)) / vp.width, 2.2);
+            // Chegara pikselda (2000 px): A5 katalogda eski «2.2×» chegarasi retina ekranda sahifani 1310 px da qoldirardi.
+            const scale = Math.min(cssW * Math.min(window.devicePixelRatio || 1, 2), 2000) / vp.width;
             const v = page.getViewport({ scale });
             const c = canvases[i];
             c.width = Math.round(v.width);
@@ -101,15 +102,15 @@ export function FlipBook({ cats, initial, t }: { cats: Cat[]; initial: string; t
           setCur(i);
           around(i);
         });
-        // Lupa: ochiq turgan sahifa(lar) yuqori aniqlikda (uzun tomoni ~2400 px) qayta chiziladi — naqshlar tiniq ko'rinadi.
+        // Lupa: ochiq turgan sahifa(lar) yuqori aniqlikda (uzun tomoni 3000 px, telefonda 2400 px) qayta chiziladi — naqshlar tiniq ko'rinadi.
         const shot = async (i: number) => {
           const page = await pdf.getPage(i + 1);
-          const v = page.getViewport({ scale: Math.min(2400 / Math.max(vp.width, vp.height), 4.5) });
+          const v = page.getViewport({ scale: Math.min((window.innerWidth >= 1100 ? 3000 : 2400) / Math.max(vp.width, vp.height), 5.2) });
           const c = document.createElement('canvas');
           c.width = Math.round(v.width);
           c.height = Math.round(v.height);
           await page.render({ canvasContext: c.getContext('2d')!, viewport: v }).promise;
-          const src = c.toDataURL('image/jpeg', 0.9);
+          const src = c.toDataURL('image/jpeg', 0.93);
           c.width = c.height = 0;
           return { src, alt: `${cat.label} — ${t.page} ${i + 1}` };
         };

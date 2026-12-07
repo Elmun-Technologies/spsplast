@@ -20,7 +20,7 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from cutout_2027 import compose_cutout, is_cutout_job, mask_path, resolve_src, write_catalog  # noqa: E402
+from cutout_2027 import compose_cutout, encode_webp, is_cutout_job, mask_path, resolve_src, write_catalog  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 JOBS = os.path.join(ROOT, "data/image-jobs-2027.json")
@@ -30,8 +30,11 @@ MODELS = os.path.join(ROOT, "data/models-2027.json")
 SCENE_QUALITY = 92  # 2026-11-25, egasi: "natija" sahnalari eng yuqori sifatda (hajm muhim emas); qolip/plitka 80 da qoladi
 
 
+CUT_QUALITY = 90  # 2026-12-07, egasi: «saytda ham hammasi eng tiniq» — qolip/plitka 80 → 90 (lupa asl faylni ko'rsatadi)
+
+
 def quality_for(dst: str) -> int:
-    return SCENE_QUALITY if "-scene" in os.path.basename(dst) else 80
+    return SCENE_QUALITY if "-scene" in os.path.basename(dst) else CUT_QUALITY
 
 
 def convert(src: str, dst: str, width: int) -> bool:
@@ -41,14 +44,11 @@ def convert(src: str, dst: str, width: int) -> bool:
     if not os.path.exists(src):
         return False
     os.makedirs(os.path.dirname(dst), exist_ok=True)
-    cmd = ["convert", src, "-auto-orient", "-resize", f"{width}x{width}>",
-           "-strip", "-quality", str(q), "-define", "webp:method=6", dst]
-    r = subprocess.run(cmd, capture_output=True)
-    return r.returncode == 0 and os.path.exists(dst) and os.path.getsize(dst) > 500
+    return encode_webp(["convert", src, "-auto-orient", "-resize", f"{width}x{width}>", "-strip"], dst, q)
 
 
 ENCODED = os.path.join(ROOT, "media-src/clean/encoded.json")
-PIPELINE_VERSION = "2"  # kodlash sozlamasi (o'lcham, sifat, kesish) o'zgarsa oshiring — hammasi qayta yoziladi
+PIPELINE_VERSION = "3"  # "3" = 2026-12-07: sifat Pillow orqali (ImageMagick -quality ni e'tiborsiz qoldirardi). Kodlash sozlamasi (o'lcham, sifat, kesish) o'zgarsa oshiring — hammasi qayta yoziladi
 
 
 def _sha(path):
@@ -63,7 +63,7 @@ def _signature(src, mask, width, dst=""):
     if not os.path.isfile(src_abs):
         return None
     parts = [PIPELINE_VERSION, str(width), _sha(src_abs), _sha(mask) if mask else "-"]
-    if quality_for(dst) != 80:  # faqat sahnalar imzosi o'zgaradi — qolip/plitka qayta kodlanmaydi
+    if quality_for(dst) != 80:  # sifat imzoda: 80 dan farqli sozlama o'zgarsa faqat o'sha turdagi rasm qayta kodlanadi
         parts.append(f"q{quality_for(dst)}")
     return ":".join(parts)
 

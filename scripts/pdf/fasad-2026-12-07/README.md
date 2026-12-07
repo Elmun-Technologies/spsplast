@@ -19,7 +19,7 @@ Egasi (2026-12-06): «qolip suratlari bizniki, maksimal ishlating; o'lchamlar es
    soat strelkasi bo'yicha 90° buriladi (mahsulot naqshi bilan solishtirilgan), 50×50 burilmaydi.
    Bitta buyumli betlar (`SINGLE`): KRN ×5, NL-003 (41), PL-002 (42), PL-004 (43), PL-014 (49), SL-002 (58), SL-004 (59).
 3. `patch_max.py <MAX kirish> <MAX chiqish>` — bet rasmidagi kvadrat va `new/scene_<bet>_<w>x<h>.jpg` sahnalar.
-4. `../compress_catalog.py … --max 2000 --q 82` — veb nusxa (uchala katalog).
+4. Veb nusxa (2026-12-07 kechki, «eng tiniq»): `../compress_catalog.py … --max 2400 --q 90 --recompress` (`--ss 0` qolip, `--ss 2` mahsulot); sozlamalar jadvali — CLAUDE.md «Eng yuqori sifat».
 5. `site_imgs.py`, `site2.py` — sayt fayllari (pastga qarang), keyin `npm run photos:import`.
 
 ## Sokollar (egasi tasdiqlagan moslik)

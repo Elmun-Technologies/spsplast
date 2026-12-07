@@ -12,6 +12,7 @@ import {
   moldLetters,
   modelSetSize,
   sectionLabel,
+  isPpOnlySection,
 } from '@/lib/catalogCore';
 import { useModelLookup } from '@/lib/useModelLookup';
 
@@ -79,7 +80,7 @@ export function CompareClient({
         return p.compare.useCar;
       }
       default:
-        return m.section === 'trotuar' ? p.model.materialTagPaving : p.model.materialTag;
+        return isPpOnlySection(m.section) ? p.model.materialTagPaving : p.model.materialTag;
     }
   };
 
@@ -162,7 +163,7 @@ export function CompareClient({
                   <th key={m.slug}>
                     <div className="mc">
                       {modelImage(m) ? (
-                        <Image src={modelImage(m) as string} alt={modelName(m, lang)} width={300} height={225} />
+                        <Image quality={90} src={modelImage(m) as string} alt={modelName(m, lang)} width={300} height={225} />
                       ) : (
                         <div className="ph" style={{ aspectRatio: '4 / 3' }}>
                           {m.code || modelName(m, lang)}

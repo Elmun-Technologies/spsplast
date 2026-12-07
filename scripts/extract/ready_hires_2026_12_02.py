@@ -30,9 +30,10 @@ def trimmed(src):
 
 def cut(src, dst, size):
     inner = round(size * (1 - 2 * PAD))
-    subprocess.run(["convert", src, "-trim", "+repage", "-filter", "Lanczos", "-resize", f"{inner}x{inner}",
-                    "-background", "none", "-gravity", "center", "-extent", f"{size}x{size}", "-strip",
-                    "-quality", "82", "-define", "webp:alpha-quality=90", "-define", "webp:method=6", dst], check=True)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from cutout_2027 import encode_webp  # ImageMagick WebP'da -quality ni e'tiborsiz qoldiradi (2026-12-07)
+    encode_webp(["convert", src, "-trim", "+repage", "-filter", "Lanczos", "-resize", f"{inner}x{inner}",
+                 "-background", "none", "-gravity", "center", "-extent", f"{size}x{size}", "-strip"], dst, 90)
 
 done = skip = 0
 for m in add:

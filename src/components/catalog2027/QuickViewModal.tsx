@@ -70,7 +70,7 @@ export function QuickViewModal({
             {model.images.molds.A || model.images.scene ? <ZoomButton label={ui.a11y.zoom} /> : null}
             {model.images.molds.A ? (
               <span className="sps-card__cutout sps-card__cutout--tilt" style={{ position: 'absolute', inset: 0 }}>
-                <Image src={model.images.molds.A} alt={`${modelName(model, lang)} — ${ui.alt.mold}`} fill sizes="(max-width: 760px) 100vw, 340px" style={{ objectFit: 'contain' }} />
+                <Image quality={90} src={model.images.molds.A} alt={`${modelName(model, lang)} — ${ui.alt.mold}`} fill sizes="(max-width: 760px) 100vw, 340px" style={{ objectFit: 'contain' }} />
               </span>
             ) : model.images.scene ? (
               <Image src={model.images.scene} alt={`${modelName(model, lang)} — ${ui.alt.scene}`} fill sizes="(max-width: 760px) 100vw, 340px" quality={90} style={{ objectFit: 'cover' }} />
@@ -79,7 +79,7 @@ export function QuickViewModal({
             )}
             {model.images.molds.A && model.images.scene ? (
               <span className="sps-card__mold sps-card__scene">
-                <Image src={(model.images.sceneSm || model.images.scene) as string} alt={`${modelName(model, lang)} — ${ui.alt.scene}`} fill sizes="160px" style={{ objectFit: 'cover' }} />
+                <Image quality={90} src={(model.images.sceneSm || model.images.scene) as string} alt={`${modelName(model, lang)} — ${ui.alt.scene}`} fill sizes="160px" style={{ objectFit: 'cover' }} />
               </span>
             ) : null}
           </div>

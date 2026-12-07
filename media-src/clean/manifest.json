@@ -1586,15 +1586,6 @@
   "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
   "sha": "1e14e0772833eb4e"
  },
- "zabor-yevrozabor-gisht-mold-a": {
-  "src": "media-src/live/yevrozabor-gisht-qolip.jpg",
-  "status": "ok",
-  "method": "kompozitsiya alfa",
-  "cover": 0.6204,
-  "edge": 0.0,
-  "note": "2026-12-01: zavoddagi asl DSC surat (6000 px) perspektiva to‘g‘rilangan, soya tekislangan; niqob = qolip to‘rtburchagi (dumaloq burchak); images:bg qayta yasamasin",
-  "sha": "e18a945c0f7f6cf4"
- },
  "zabor-yevrozabor-milli-arka-mold-a": {
   "src": "media-src/live/yevrozabor-milli-arka-qolip.jpg",
   "status": "ok",

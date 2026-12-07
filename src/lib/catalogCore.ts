@@ -106,6 +106,12 @@ export const READY_SECTIONS: Section[] = SECTION_META.filter((x) => x.kind === '
  */
 export const SECTION_SLUGS: Record<Section, string> = Object.fromEntries(SECTION_META.map((x) => [x.key, x.slug]));
 
+/** Qolipi faqat polipropilendan (PP) qilinadigan bo'limlar: trotuar (2026-11-26), yevrozabor va skameyka (2026-12-07, egasi).
+ *  Qolgan bo'limlarda yorliq «PP / ABS» bo'lib qoladi. */
+export function isPpOnlySection(section: Section): boolean {
+  return section === 'trotuar' || section === 'zabor' || section === 'skameyka';
+}
+
 export function isReadySection(section: Section): boolean {
   return READY_SECTIONS.includes(section);
 }

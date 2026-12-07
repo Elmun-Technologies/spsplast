@@ -60,7 +60,7 @@ export function QuickRequestModal({
         <div className="sps-sheet__head">
           <div className="qr-head">
             {model.images.sceneSm || model.images.scene ? (
-              <Image src={(model.images.sceneSm || model.images.scene) as string} alt={`${modelName(model, lang)} — ${ui.alt.scene}`} width={88} height={88} style={{ objectFit: 'cover', borderRadius: 'var(--radius-mini)' }} />
+              <Image quality={90} src={(model.images.sceneSm || model.images.scene) as string} alt={`${modelName(model, lang)} — ${ui.alt.scene}`} width={88} height={88} style={{ objectFit: 'cover', borderRadius: 'var(--radius-mini)' }} />
             ) : null}
             <div>
               <span className="sps-card__code">{model.code ? `№ ${model.code}` : sectionLabel(model.section, lang)}</span>

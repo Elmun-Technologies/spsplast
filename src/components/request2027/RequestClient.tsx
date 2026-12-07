@@ -167,7 +167,7 @@ export function RequestClient({
               return (
                 <div className="ri" key={item.slug}>
                   {modelImage(model) ? (
-                    <Image src={modelImage(model) as string} alt={modelName(model, lang)} width={120} height={90} loading="lazy" />
+                    <Image quality={90} src={modelImage(model) as string} alt={modelName(model, lang)} width={120} height={90} loading="lazy" />
                   ) : (
                     <div className="ph" style={{ width: '100%', height: 66 }}>
                       {model.code || '—'}

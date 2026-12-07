@@ -187,7 +187,7 @@ export default async function ReadyProductPage({ params }: { params: Promise<{ l
                 return (
                   <a className="rc rc--ready" key={x.slug} href={`/${lang}${modelPath(x)}`}>
                     {img ? (
-                      <Image
+                      <Image quality={90}
                         src={img}
                         alt={modelName(x, lang)}
                         className={isPhotoImage(img) ? 'is-photo' : undefined}

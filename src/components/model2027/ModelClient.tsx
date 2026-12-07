@@ -15,6 +15,7 @@ import {
   localizedText,
   sectionLabel,
   isRenderImage,
+  isPpOnlySection,
 } from '@/lib/catalogCore';
 import { formatNumber, type Locale } from '@/lib/i18n';
 import type { UiDictionary } from '@/lib/ui';
@@ -155,7 +156,7 @@ export function ModelClient({
             : '—',
         },
         { k: p.model.spec.kgM2, v: model.kg ? `${formatNumber(lang, model.kg)} ${p.model.keyKg}` : '—' },
-        { k: p.model.spec.material, v: model.section === 'trotuar' ? p.model.spec.materialValuePaving : p.model.spec.materialValue },
+        { k: p.model.spec.material, v: isPpOnlySection(model.section) ? p.model.spec.materialValuePaving : p.model.spec.materialValue },
       ];
 
   const useText =
@@ -221,7 +222,7 @@ export function ModelClient({
                   aria-label={`${p.model.gallery.thumbA11y}: ${g.label}`}
                   aria-pressed={i === shot}
                 >
-                  <Image src={g.src} alt="" width={96} height={96} />
+                  <Image quality={90} src={g.src} alt="" width={96} height={96} />
                 </button>
               ))}
             </div>
@@ -295,7 +296,7 @@ export function ModelClient({
                     {model.code ? `№ ${model.code} · ` : ''}
                     {sectionLabel(model.section, lang)}
                   </span>
-                  {isMold ? <span className="sps-tag">{model.section === 'trotuar' ? p.model.materialTagPaving : p.model.materialTag}</span> : null}
+                  {isMold ? <span className="sps-tag">{isPpOnlySection(model.section) ? p.model.materialTagPaving : p.model.materialTag}</span> : null}
                 </div>
                 <h1 className="disp-l">{modelName(model, lang)}</h1>
                 {subtitle ? <p className="body muted">{subtitle}</p> : null}
@@ -451,7 +452,7 @@ export function ModelClient({
                     style={{ background: 'var(--surface-alt)', aspectRatio: '4 / 3', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden' }}
                   >
                     <ZoomButton label={t.a11y.zoom} />
-                    <Image
+                    <Image quality={90}
                       src={(model.images.tiles.A || model.images.scene) as string}
                       alt={`${modelName(model, lang)} — ${p.model.spec.tile}`}
                       fill
@@ -549,7 +550,7 @@ export function ModelClient({
               {related.map((r) => (
                 <a className="rc" key={r.slug} href={`/${lang}/catalog/${SECTION_SLUGS[r.section]}/${r.slug}`}>
                   {modelImage(r) ? (
-                    <Image src={(r.images.sceneSm || modelImage(r)) as string} alt={modelName(r, lang)} width={400} height={300} sizes="(max-width: 640px) 50vw, (max-width: 1100px) 25vw, 300px" loading="lazy" />
+                    <Image quality={90} src={(r.images.sceneSm || modelImage(r)) as string} alt={modelName(r, lang)} width={400} height={300} sizes="(max-width: 640px) 50vw, (max-width: 1100px) 25vw, 300px" loading="lazy" />
                   ) : (
                     <div className="ph" style={{ aspectRatio: '4 / 3' }}>
                       {r.code || modelName(r, lang)}

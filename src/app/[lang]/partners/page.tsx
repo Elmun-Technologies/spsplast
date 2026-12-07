@@ -77,7 +77,7 @@ export default async function PartnersPage({ params }: { params: Promise<{ lang:
         <div className="pt-wall" role="img" aria-label={p.partners.heroImg}>
           {moldWall.map((src, i) => (
             <span key={src}>
-              <Image src={src} alt="" width={200} height={200} priority={i < 3} />
+              <Image quality={90} src={src} alt="" width={200} height={200} priority={i < 3} />
             </span>
           ))}
         </div>
@@ -101,13 +101,13 @@ export default async function PartnersPage({ params }: { params: Promise<{ lang:
                   <span className="who-media hm-who__molds" role="img" aria-label={w.img}>
                     {(whoMedia[i] as { molds: string[] }).molds.map((src) => (
                       <span key={src}>
-                        <Image src={src} alt="" width={160} height={160} loading="lazy" />
+                        <Image quality={90} src={src} alt="" width={160} height={160} loading="lazy" />
                       </span>
                     ))}
                   </span>
                 ) : (
                   <span className="who-media hm-who__scene">
-                    <Image src={(whoMedia[i] as { scene: string }).scene} alt={w.img} fill sizes="(max-width: 760px) 100vw, 420px" loading="lazy" className="cover" />
+                    <Image quality={90} src={(whoMedia[i] as { scene: string }).scene} alt={w.img} fill sizes="(max-width: 760px) 100vw, 420px" loading="lazy" className="cover" />
                   </span>
                 )}
                 <span className="step-n">{w.n}</span>

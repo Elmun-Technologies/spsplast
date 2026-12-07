@@ -19,7 +19,24 @@ CLEAN_DIR = os.path.join(ROOT, "media-src/clean")
 LEGACY_PREFIX = "public/catalog/2026/"
 LEGACY_DIR = "media-src/studio-2026/"
 PAD = 0.07          # har tomondan chekka (kanvas ulushi)
-QUALITY = "82"
+QUALITY = "90"   # 2026-12-07: 82 → 90 (egasi: eng tiniq); build_images_2027.CUT_QUALITY bilan bir xil bo'lsin
+
+
+def encode_webp(cmd, dst, quality, alpha_quality=100):
+    """ImageMagick buyrug'i (chiqish faylisiz) → PNG → Pillow orqali WebP.
+
+    2026-12-07: ImageMagick 6.9.12-98 WebP yozishda `-quality` ni E'TIBORSIZ qoldiradi (har doim libwebp
+    standarti 75; JPEG'da ishlaydi). Shu sababli "q92" sahnalar ham, "q82" kesmalar ham aslida q75 edi.
+    Sifat endi Pillow'da beriladi — muhitga (ImageMagick versiyasiga) bog'liq emas."""
+    import io
+    from PIL import Image
+    r = subprocess.run([*cmd, "-depth", "8", "-define", "png:compression-level=1", "png:-"], capture_output=True)
+    if r.returncode != 0 or not r.stdout:
+        return False
+    im = Image.open(io.BytesIO(r.stdout))
+    im = im.convert("RGBA" if ("A" in im.getbands() or im.mode in ("LA", "P", "PA")) else "RGB")
+    im.save(dst, "WEBP", quality=int(quality), method=6, alpha_quality=alpha_quality, exact=False)
+    return os.path.exists(dst) and os.path.getsize(dst) > 500
 
 
 def is_cutout_job(dst: str) -> bool:
@@ -79,11 +96,9 @@ def compose_cutout(src: str, mask: str, dst: str, size: int = 1200) -> bool:
         "-crop", f"{w}x{h}+{x}+{y}", "+repage",
         "-filter", "Lanczos", "-resize", f"{inner}x{inner}",
         "-background", "none", "-gravity", "center", "-extent", f"{size}x{size}",
-        "-strip", "-quality", QUALITY, "-define", "webp:alpha-quality=90",
-        "-define", "webp:method=6", "-define", "webp:exact=false", dst,
+        "-strip",
     ]
-    r = subprocess.run(cmd, capture_output=True)
-    return r.returncode == 0 and os.path.exists(dst) and os.path.getsize(dst) > 500
+    return encode_webp(cmd, dst, QUALITY)
 
 
 # --------------------------------------------------------------------------
