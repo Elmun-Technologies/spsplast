@@ -77,3 +77,37 @@ python3 karniz_sahna_qaytar.py <joriy MAX> <karnizdan oldingi MAX> <chiqish> qol
 ```
 Sayt: `public/3d/krn-*/r_04.jpg`, `*-karniz-scene(-sm)-3d.webp`, `tayyor-*-karniz-tayyor-fasad.webp` — git'dan asl render.
 `karniz_pdf.py`, `karniz_mahsulot_pdf.py`, `karniz_ready_sayt.py`, `sayt.py` da `SAHNA = False` (chizma va изделие qoladi).
+
+## Egasining 80 ta fayli: mahsulot rasmi = renderi, suv belgisi olindi (2026-12-08, egasi: «go»)
+
+Egasi `egasi-2026-12-08/` (87 fayl, 7 tasi takror → 80) berdi: karniz mahsulot renderlari, studiya renderlari, penoplast/agraf
+kesimlari, fasad renderlari. Kodga moslash fayl nomi bo'yicha EMAS (egasining «35_1» = bizning KRN-005), profil shakli bo'yicha
+(`profil.json`) va SIFT taqqoslash bilan:
+
+| Kod | Mahsulot rasmi | Sahna (avvaldan) |
+|---|---|---|
+| KRN-005 | `06_render_35_1.png` | `23_35_2_dumaloq` |
+| KRN-006 | `07_render_50.png` | `21_50` |
+| KRN-007 | `03_render_35_3.png` | `22_35_3` |
+| KRN-008 | `08_30x120_karniz.jpg` (+ `niqob/KRN-008.png`) | `60_25_taroq` |
+| KRN-010 | `09_20x120_karniz.jpg` (+ `niqob/KRN-010.png`) | `60_25_taroq` |
+| KRN-004-35 / KRN-009 | `04_render_35_2` / `01_render_25_5` — avval ham shu | `24` / `60` |
+
+```bash
+python3 ../../3d/sahna/karniz-2026-12-07/egasi_render.py <egasi papkasi> <render papkasi> KRN-008=…/niqob/KRN-008.png KRN-010=…/niqob/KRN-010.png
+# <render papkasi>/sk/ — chizmalar: chizma.py chiqishi (profil.json dan), o'zgarmagan
+python3 karniz_pdf.py …; python3 karniz_mahsulot_pdf.py …; python3 karniz_ready_sayt.py <render papkasi>
+python3 ../../3d/sahna/karniz-2026-12-07/sayt.py <render papkasi>
+```
+Qolip katalogi 35–39 (ИЗДЕЛИЕ), mahsulot katalogi 52–55, 57 (chap yarim), sayt `*-karniz-mahsulot-3d.webp` va `/ready`
+`tayyor-*-karniz-tayyor-scene(-sm).webp`. Sahna (`SAHNA = False`) tegilmagan.
+
+**Suv belgisi («STONE PROFY SERVISE», telefon, strelkalar)** 15 ta `public/3d/<id>/r_04.jpg` da edi (QR 3D sahifa «Obyektda»
+va arxivdagi qolip sahnalari). Egasining toza renderidan xuddi shu kadrga (`suv_belgisiz.py`, 1400 → ~2560 px):
+kpl-003 ← 67, krn-002 ← 33, krn-003 ← 34, krn-004_35 ← 24, krn-009 ← 60, krn-012 ← 74, nl-002 ← 38, pl-003 ← 40,
+pl-005 ← 31, pl-010 ← 47, pl-011 / pl-013 ← 49. Kadri boshqa bo'lgani uchun to'liq qo'yilgan: krn-011 ← `75_muqarnas_fasadda`,
+krn-001 / krn-004_18 ← mahsulot katalogi 48 / 47-bet sahnasi (tik). Qolganlari (fsd, tp, sl, kpl-001…008, pl-002/004/006–009/012/014–016)
+— toza. Tayyor mahsulot `-tayyor-scene` (kulrang studiya) va `-tayyor-fasad` rasmlarida suv belgisi yo'q.
+
+Katalogga hali kiritilmagan (kod so'raladi): tishli (dentil) karnizlar 05 / 11 / 84 / 86, penoplast + agraf kesimlari 15–20,
+`02_render_35_4`, «riflyoniy» 80 (bizning PL-004 qayta qurilishidan farq qiladi), 25/26/36/39/41/56–58/76/82.
