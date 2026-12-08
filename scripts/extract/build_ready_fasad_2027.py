@@ -135,12 +135,15 @@ def main():
 
         # --- tayyor mahsulot
         # 2026-12-02: -scene.webp kattaroq asl PNG'dan 2000 px gacha qayta yozilgan (ready_hires_2026_12_02.py) — qayta yig'sangiz o'shani ham ishga tushiring
-        cutout(img(r["img_mahsulot"]), os.path.join(OUT_IMG, f"tayyor-{slug}-scene.webp"), 1100, pad=0.06)
-        cutout(img(r["img_mahsulot"]), os.path.join(OUT_IMG, f"tayyor-{slug}-scene-sm.webp"), 600, pad=0.06)
+        # 2026-12-07: KRN-005/006/007/008/010 rasmi qolip suratidagi profildan (karniz_ready_sayt.py) — agent PNG'i boshqa profil, yozilmaydi
+        own = mold["code"] in ("KRN-005", "KRN-006", "KRN-007", "KRN-008", "KRN-010")
+        if not own:
+            cutout(img(r["img_mahsulot"]), os.path.join(OUT_IMG, f"tayyor-{slug}-scene.webp"), 1100, pad=0.06)
+            cutout(img(r["img_mahsulot"]), os.path.join(OUT_IMG, f"tayyor-{slug}-scene-sm.webp"), 600, pad=0.06)
         images = {"scene": web(f"tayyor-{slug}-scene.webp"), "sceneSm": web(f"tayyor-{slug}-scene-sm.webp"),
                   "molds": {}, "tiles": {}}
         if r.get("img_sahna"):
-            photo(img(r["img_sahna"]), os.path.join(OUT_IMG, f"tayyor-{slug}-fasad.webp"), 1400)
+            if not own: photo(img(r["img_sahna"]), os.path.join(OUT_IMG, f"tayyor-{slug}-fasad.webp"), 1400)
             images["tiles"]["A"] = web(f"tayyor-{slug}-fasad.webp")
         if r.get("img_terilgan"):
             photo(img(r["img_terilgan"]), os.path.join(OUT_IMG, f"tayyor-{slug}-terilgan.webp"), 1000)
