@@ -893,6 +893,13 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     15 ta suv belgili `public/3d/<id>/r_04.jpg` (krn-001…004, 009, 011, 012, nl-002, pl-003/005/010/011/013, kpl-003) egasining toza
     renderidan xuddi shu kadrga o'tkazildi (`scripts/pdf/fasad-2026-12-07/suv_belgisiz.py`, SIFT gomografiya, AI yo'q).
     Egasining katalogda yo'q renderlari (tishli karnizlar, penoplast/agraf kesimlari va b.) — kod so'ralgan, qo'shilmagan.
+- **Termopanel / bilayn / dekor — egasining studiya renderi; sahnada strelka (2026-12-08, `scripts/pdf/fasad-2026-12-07/README.md` oxiri)** — keep them:
+  - Mahsulot rasmi (qolip katalogi ИЗДЕЛИЕ, mahsulot katalogi chap yarim, sayt `*-mahsulot-3d.webp`, `/ready` `-tayyor-scene`) =
+    egasining studiya renderi o'z och fonida, kesilmagan (`egasi_studiya.py`, karnizdagi kabi). Kodga moslash naqsh bo'yicha —
+    egasining fayl raqamlari ishonchsiz. Render yo'q: TP-011, BP-005, FSD-008, FSD-013 (eski rasm qoldi).
+  - Karniz / tyaga / kapitel sahnalarida mahsulot joyi kichik qizil strelka bilan (`strelka.py`; PDF'da vektor, saytda rasmda).
+    Yangi sahna qo'ysangiz — strelkani ham qo'ying (`TIP`), aks holda mahsulot qayerda ekani bilinmaydi.
+  - Bilayn BP-001…004 `r_04.jpg` dagi suv belgisi egasining toza renderi bilan almashtirildi; BP-005 hali suv belgili.
 - **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
   37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan
   (`*-qolip.webp`, fonsiz, 1200 px; eski `-qolip-3d` yo'llari `catalog-keep-2026-11-29.txt` da). Faqat render bo'lgan yoki
