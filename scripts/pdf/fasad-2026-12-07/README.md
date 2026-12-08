@@ -155,3 +155,10 @@ python3 strelka.py sayt <strelkasiz mahsulot MAX>                       # r_04.j
   Sahna rasmi almashsa TIP ni qayta tanlang; skriptni ikki marta yurgizmang (strelka ikki marta chiziladi — PDF'da tekshiriladi).
 - Pilyastr (11 render) va nalichnik (6 render) hali qo'yilmagan — katalogdagi pilyastr shakllari (ramkali, 5–6 kanalli) bilan
   aniq mos kelmaydi, kod egasidan so'raladi.
+
+## Egasining 2-tekshiruvi (2026-12-09)
+
+`mk5.py` (sutrang tus), `mk5b.py` (zavod suratlari: rembg + to'rtburchak qobiq), `mk5c.py` (K-suratlar toza chet bilan, P02), `mk5d.py`
+(kapitel uzunligi — `relen`, juft qolip, P07) → `cut5/`; `compose.py` (`MOLDS_ONLY=1`, kerakli betlar) → `patch_2tekshiruv.py <MAX> <chiqish> <dir>`
+(kvadratlar + KPL-001 sahnasi/strelkasi) → veb nusxa, BOSMA. Sayt: `site_imgs.py` oxiri (`K2026`), `kpl001_sahna_sayt.py <MAX>`.
+Moslik jadvali va ochiq savollar — CLAUDE.md («Fasad qolip katalogi: karniz oilasi»).

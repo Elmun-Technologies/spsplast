@@ -734,12 +734,22 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 - **Fasad qolip katalogi, FSD betlari (19–34): faqat qolip** (2026-12-08, egasi: «oq va qora qolip bo'lsa bo'ldi, mahsulot «ИЗДЕЛИЕ» da bor»):
   `scripts/pdf/fasad-2026-12-07/compose.py` `MOLDS_ONLY=1` → `new2/sq<bet>.png` (qora PP tepada, oq ABS pastda; 50×50 yonma-yon),
   bet chap rasmiga `SQ=(206,516)` qo'yiladi. Mahsulot qatlami (`product_layer`) endi ishlatilmaydi. Veb: `--max 2400 --q 90 --ss 0`.
-- **Fasad qolip katalogi: karniz oilasi egasining suratlaridan** (2026-12-08, egasi: «bergan suratlarim, plakatlardagi qoliplarni ishlat»):
-  `compose.py` `SINGLE` — K-suratlar (`Tyaga_va_karnizlar_26.zip`, pushti fon; `cut_k.py` oq uchun rang kaliti, krem uchun rembg + pushti chet
-  olib tashlash) va plakatlar (P05 «18×120 Nalichnik» → PL-009, P29 «Taroq 2» → PL-012, qavariq qobiq / qo'lda to'rtburchak niqob).
-  Moslik: NL-001←K15, PL-006←K36, PL-015←K17, KPL-001←K05, KPL-002←K09, KPL-004←K10, KPL-005←K11, KPL-007←K08, KPL-006←K12.
-  Sayt: shu nomli `fasad_dekor-<slug>-qolip.webp` (`site_imgs.py` oxiri). Hali aniqlanmagan: PL-007, PL-008, PL-016 (kandidatlar K14/K25/plaster
-  30×120 plakatlari); KRN-005…010 egasining renderlarida qoldi; NL-003/PL-002/PL-004/PL-014 avvaldan egasining suratlari.
+- **Fasad qolip katalogi: karniz oilasi egasining suratlaridan** (2026-12-09, egasining 2-tekshiruvi yakuni; `scripts/pdf/fasad-2026-12-07/`):
+  **35–62-betlarda hamma qolip bir xil sutrang** (`cut4/cream.npy`; oq ABS — kanal ko'paytiruvchisi, kulrang PP — yorqinlik nisbati: `mk5.py tint`).
+  FSD 19–34 — egasining o'zi so'ragan qora PP + sutrang ABS jufti (o'zgarmagan). Moslik (`compose.py SINGLE`, sayt: `site_imgs.py K2026`):
+  KRN-005←K02, **KRN-007←K03** (S-profil; K04 — egasi rad etgan), KRN-010←K27, KRN-006/008 — egasining renderlari (to'g'ri),
+  NL-001←P06 «15×120 Nalichnik 150×60», **NL-003←P07 «15×120» 150×80** (chuqurligi mos emas — eng yaqini), PL-002←K18, **PL-004←P29 «Taroq 2»**
+  (3 keng kanal = mahsulotdagi 3 o'yiq; Taroq 1 da 4 chiziq), PL-006←K36 (+ sahnada strelka), PL-007 eski rasm, **PL-008←K14** (pog'onali chet),
+  **PL-014** — o'sha qolip (shakli mahsulotga mos) sutrang tusda, **PL-016←P02 «30×120 Plaster»** (3 ingichka qirra), PL-009/012/015 — avvalgi
+  rasm (mahsulotga mos; P05/Taroq 2/K17 rad etilgan). Kapitel-baza: profil bir xil, uzunlik har xil — KPL-001←K05, KPL-002←K09, KPL-006←K12,
+  **KPL-005 (450) va KPL-004 (350) = K12 suratining o'rta (bir tekis) qismi perspektivaga mos qisqartirilgan** (`mk5d.py relen`: gomografiya
+  yon chiziqlardan — aks holda qirra bukiladi; AI emas), **KPL-007 = juft qolip K08 + K09** (K10/K11 — rad etilgan, boshqa mahsulotniki).
+  **KPL-001 natijasi** = nalichnik sahnasi (etagidagi baza aynan shu mahsulot), strelka bazaga: `patch_2tekshiruv.py` (PDF 52-bet) va
+  `kpl001_sahna_sayt.py` (sayt: `public/3d/kpl-001/r_04.jpg`, `-scene(-sm)-3d.webp`, `tayyor-…-fasad.webp`). Mahsulot katalogi 81-beti hali eski sahnada.
+  K-kesmalar: `mk5c.py` (rembg + faqat chetdagi pushti piksellar; `cut_k.py` rang kaliti chetda nuqtali iz qoldirardi).
+  **Ochiq (egasining javobi kerak):** sokol — 5 xil qolip surati tayyor (SL-001 4 kvadrat, SL-003 ramka, Sokol 650×300 katalogda yo'q; bet
+  qo'shilsa keyingi bet raqamlari suriladi); F27–F29 — rasmdagi qolip «silikon»ga o'xshaydi, haqiqiy qolip surati faqat F29 da (qora PP);
+  dekor — render o'rniga zavod suratlari (faqat ~6 dizaynda bor); KRN-005/007 profil chizmasi; K01/K04/K10/K11/K15/K17/K19–K25/K33–K35 kodlari.
 - **Yevrozabor qoliplari (2026-12-01, egasi: «maksimal sifat», `scripts/catalog-add-2026-12-01-yevrozabor.json`)**: 9 ta yangi zabor qolipi
   (Milli arka / doira / labirint, Ornament, G‘isht, G‘isht meandr, Tosh, Plitnyak, Tosh bloklar) + Z03 Reykalar rasmi — hammasi zavoddagi asl DSC
   suratlaridan (6000 px, perspektiva to‘g‘rilangan). Sahna = qolip relyefidan qurilgan beton seksiya (`scripts/3d/yevrozabor-2026-12-01/`, AI emas).
