@@ -731,6 +731,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   (MAX + veb PDF, `?v=20261206a`), sayt `…riflyoniy…` rasmlari, `public/3d/pl-004/r_04.jpg` + GLB (`hm/62`). Boshqa qoliplar suratlar bilan solishtirildi:
   PL-002 (IMG_3922–25) mos — tegilmadi; PL-014 (IMG_3918–21) va NL-001/003 (IMG_3935–37) aniq tanilmadi — o'zgartirilmadi (ochiq savol). «Филёнка»
   (IMG_3931–34) faqat ko'rinish rasmi, katalogga/saytga qo'shilmagan.
+- **Fasad qolip katalogi, FSD betlari (19–34): faqat qolip** (2026-12-08, egasi: «oq va qora qolip bo'lsa bo'ldi, mahsulot «ИЗДЕЛИЕ» da bor»):
+  `scripts/pdf/fasad-2026-12-07/compose.py` `MOLDS_ONLY=1` → `new2/sq<bet>.png` (qora PP tepada, oq ABS pastda; 50×50 yonma-yon),
+  bet chap rasmiga `SQ=(206,516)` qo'yiladi. Mahsulot qatlami (`product_layer`) endi ishlatilmaydi. Veb: `--max 2400 --q 90 --ss 0`.
 - **Yevrozabor qoliplari (2026-12-01, egasi: «maksimal sifat», `scripts/catalog-add-2026-12-01-yevrozabor.json`)**: 9 ta yangi zabor qolipi
   (Milli arka / doira / labirint, Ornament, G‘isht, G‘isht meandr, Tosh, Plitnyak, Tosh bloklar) + Z03 Reykalar rasmi — hammasi zavoddagi asl DSC
   suratlaridan (6000 px, perspektiva to‘g‘rilangan). Sahna = qolip relyefidan qurilgan beton seksiya (`scripts/3d/yevrozabor-2026-12-01/`, AI emas).

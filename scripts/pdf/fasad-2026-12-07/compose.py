@@ -6,6 +6,8 @@ PAGE={19:1,20:3,21:2,22:4,23:5,24:7,25:6,26:8,27:9,28:11,29:10,30:12,31:13,32:15
 KRN={35:5,36:7,37:6,38:8,39:10}
 SINGLE={35:'cut2/KRN-005.png',36:'cut2/KRN-007.png',37:'cut2/KRN-006.png',38:'cut2/KRN-008.png',39:'cut2/KRN-010.png',41:'cut3/u13.png',42:'cut3/u16.png',43:'cut3/u17.png',49:'cut3/u19.png',58:'cut3/u23.png',59:'cut3/u24.png'}
 ROT={15:0,16:0}
+import os
+MOLDS_ONLY=os.environ.get('MOLDS_ONLY')=='1'; OUT='new2' if MOLDS_ONLY else 'new'
 def load(name,rot,wmax,hmax):
     c=Image.open(name if name.endswith('.png') else f'cut2/{name}.png').convert('RGBA'); c=c.crop(c.getbbox())
     r=rot if rot is not None else -90
@@ -63,6 +65,12 @@ def build(pn):
         c=load(SINGLE[pn],0,1400,1620)
         return place(base,c,1053,1001)
     fs=PAGE[pn]; rot=ROT.get(fs,-90)
+    if MOLDS_ONLY:   # 2026-12-08 egasi: qolip blokida faqat qora PP + oq ABS (mahsulot «ИЗДЕЛИЕ» oynasida bor)
+        if 19<=pn<=26: wm,hm,P,A=1620,640,(1085,640),(1025,1365)
+        elif pn in (32,34): wm=hm=900; P,A=(585,1000),(1515,1010)
+        else: wm,hm,P,A=1460,680,(1085,615),(1025,1385)
+        pp=load(f'FSD-{fs:03d}-pp',rot,wm,hm); ab=load(f'FSD-{fs:03d}-abs',rot,wm,hm)
+        return place(place(base,pp,*P),ab,*A)
     sq,al=product_layer(pn)
     if 19<=pn<=26:
         wm,hm=1215,520
@@ -80,4 +88,4 @@ def build(pn):
 if __name__=='__main__':
     pns=[int(x) for x in sys.argv[1:]] or list(PAGE)+list(SINGLE)
     for pn in pns:
-        o=build(pn); Image.fromarray(np.clip(o+0.5,0,255).astype(np.uint8)).save(f'new/sq{pn}.png'); print(pn,flush=True)
+        o=build(pn); Image.fromarray(np.clip(o+0.5,0,255).astype(np.uint8)).save(f'{OUT}/sq{pn}.png'); print(pn,flush=True)
