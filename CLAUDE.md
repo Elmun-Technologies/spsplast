@@ -822,6 +822,19 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     hajmni tekshiring; sig'masa `--max`/`--q` ni pasaytiring.
   - Varaqlagich (`FlipBook.tsx`): sahifa kanvasi 2000 px gacha (eski «2.2×» chegarasi A5 katalogni retina ekranda 1310 px da
     qoldirardi), lupa 3000 px (telefonda 2400). PDF rasmlari bundan katta bo'lsa ekranda farqi ko'rinmaydi, faqat og'irlashadi.
+- **Rasm O'LCHAMI ham manba yetgancha (2026-12-07 kunduzi, egasi: «saytda tiniq emas, hammasi shunaqa»)** — keep them:
+  - Sifat (q) ni ko'tarish yetmadi: xiralikning asosiy sababi fayl **o'lchami** edi. Model sahifasidagi kvadrat oyna retina
+    ekranda ~1300 qurilma pikseli; `cover` bilan rasmning KICHIK tomoni shuncha bo'lishi kerak (yotiq surat — eni ≥ 1850).
+    Yangi rasm qo'shganda faylni ochib o'lchamini tekshiring: `-scene`/`-foto` kichik tomoni ≥ 1300 bo'lmasa — manbani so'rang.
+  - **78 trotuar sahnasi** (`media-src/live/*-sahna.jpg`, 1050×1400) bosma katalog MAX PDF'idagi asl nusxa bilan almashtirildi
+    (1532×2160 / 1700×2400; o'sha rasmning o'zi, faqat katalog nisbati 0.708 ga kesilgan). Moslashtirish avtomatik
+    (kichik nusxalar korrelyatsiyasi) + ko'z bilan tekshirilgan; ro'yxat `scripts/pdf/sahna-pdfdan-2026-12-07.json`.
+    Antara sahnasiga tegilmagan (egasi tasdiqlagan maxsus render).
+  - **Skameyka / yevrozabor** (`scripts/extract/hires_bench_fence_2026_12_07.py <ZIP papkasi>`): surat 1400 → 2600 px (manba
+    4000 px), kesma 800 → 1600 px. Skript faqat o'sha manbadan yozilgan fayllarni almashtiradi (boshqa manbadan qayta yozilgan
+    nomlar o'tkazib yuboriladi). Fayl nomlari o'zgarmagan → baza sync kerak emas.
+  - Hali manba cheklagan (bundan tiniq bo'lmaydi, asl fayl kerak): PDF'da topilmagan ~40 trotuar sahnasi (1050×1400),
+    dekor/skameyka/zabor 3D sahnalari (1168–1400 px), trotuar plitka kesmalari (800 px), tayyor fasad rasmlari (1100–1400 px).
 - **Zabor / skameyka katalogi: takrorsiz, faqat PP, kodsiz (2026-12-07, egasi)** — keep them:
   - «Кирпич» va «Кирпич меандр» — BITTA qolipning qora va oq surati edi. Katalogda bitta bet («Кирпич», oq surat; 22 bet), saytda
     `yevrozabor-gisht` arxivga (`retire` → `yevrozabor-gisht-meandr`, nomi «G‘isht» / «Кирпич»; `catalog-add-2026-12-07-z-gisht-takror.json`).
