@@ -22,6 +22,7 @@ def blackfix(im):
 
 W,H=4000,1096; INS=30
 for p in sorted(glob.glob('r1d/*.png')):
+    if len(sys.argv)>1 and os.path.basename(p)[:-4] not in sys.argv[1:]: continue
     n=os.path.basename(p)[:-4]
     if n=='kirpich_rect2_qora': continue
     im=cv2.imread(p); h,w=im.shape[:2]

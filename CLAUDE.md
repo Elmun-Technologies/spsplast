@@ -753,6 +753,16 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - **Ustunlar jigarrang** (2026-12-08, egasi): beton ustun + qopqoq `#6a4c3d` (shokolad) — panel kulrang qoladi. Qayta render shart emas
     (aktivlar yo'q): `fence.js` `mask=1` (o'sha kamera, ustun oq / qolgani qora) → `ustun_rang.py <sahna> <niqob> <chiqish> 6a4c3d`
     (yorug'lik/soya saqlanadi, beton faktura 35%). Yangi sahnaga ham shu rang. PDF'da sahna XObject'lari almashtirilgan (muqova + 9 bet).
+  - **Kamen (yevrozabor-tosh) to'g'rilandi** (2026-12-08, egasi: «qolip va natija egri»): `rect.py` dagi DSC00131 burchaklari yuqoridagi
+    qo'shni qolip gardishiga tushgan edi. Endi gomografiya ichki tosh maydoni burchaklaridan (801,611 · 4840,440 · 4867,1328 · 802,1449;
+    haqiqiy nisbat ~4.7 — ikki yo'qolish nuqtasidan), cast CROP (66,140,3934,1046), soya tasmasi 2800–2990. Sahna to'liq qayta render
+    qilinmadi: `fence.js` `mask=2` (panel yuzasi niqobi) + faqat panellar yangi tekstura bilan render → eski sahnaga qo'yildi
+    (tekshiruv: o'zgarmagan naqsh_tor paneli qayta renderda Δ=0.05). HDR (`garden_nook`) qayta yuklandi; conc/pave/lawn o'rnida tekis
+    vaqtinchalik tekstura (panel hududiga ta'sir qilmaydi).
+  - **Skameyka qoliplari va natijalari: naqsh aniq** (2026-12-08, egasi: «gullari bilinmayapti, kir»): `skameyka/enhance.py` — past
+    chastotali yorug'lik tekislanadi (oq qolip toza oq, qora — bir xil grafit), relyef nisbati kuchaytiriladi, suv tomchisi/chang nuqtalari
+    olinadi; `skameyka/sc_enh.py` — natija suratida faqat oq beton yon devorda lokal kontrast + tekis joydagi chang. Panjara sahnasi
+    (o'zi tiniq) va Klassik saytdagi rasmi o'zgarmagan. AI ishlatilmagan.
   - **Alohida skameyka katalogi yo‘q**: skameyka qoliplari (Klassik S02, Usimlik S04, Panjara S07, Royal, Komfort, Modern) shu katalogda;
     `catalogKeyForSection('skameyka')` va tayyor skameyka/zabor → `yevrozabor`; `sps-katalog-skameyka.pdf` o‘chirildi (301 → yevrozabor PDF);
     flip tab: «Еврозаборы и скамейки». S02/S04/S07 nomi — `catalog-add-2026-12-02-z-skameyka.json` `patch` (slug o‘zgarmagan).

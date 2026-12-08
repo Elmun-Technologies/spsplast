@@ -17,7 +17,7 @@ PLAN = {
  'koltsa_past_oq': [('quiltrow', 2680, 3015), ('quiltrow', 2400, 2575)],
  'reyka_oq': [('relight', 2830, 2980)],
  'milli_orta_oq': [('relight', 2715, 2955)],
- 'kamen_mozaika_oq': [('relight', 2630, 2925)],
+ 'kamen_mozaika_oq': [('relight', 2800, 2990)],
  'plitnyak_oq': [('relight', 2745, 2995), ('relight', 2440, 2605)],
  'qoya_tosh_oq': [('quilt', 2740, 2960)],
 }

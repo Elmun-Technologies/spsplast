@@ -1,5 +1,5 @@
 // Yevrozabor seksiyasi (2026-12-01): panel teksturasi = qolip suratidan quyma (scripts/3d/yevrozabor-2026-12-01), fon — HDRI.
-// p=a,b,c,d — yuqoridan pastga panel teksturalari ($SAHNA_ASSETS/tex/zb_<nom>_a|n.png); '!' = vertikal aks; arka=1 — yuqori panel yoysimon.
+// mask=1 — ustun niqobi, mask=2 — panel yuzasi niqobi. p=a,b,c,d — yuqoridan pastga panel teksturalari ($SAHNA_ASSETS/tex/zb_<nom>_a|n.png); '!' = vertikal aks; arka=1 — yuqori panel yoysimon.
 import * as THREE from 'three';
 import { num, str, col, tex, rng } from '/render/kcommon.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -28,7 +28,7 @@ async function main() {
   const specs = str('p', '').split(',');
   const BLACK = new THREE.MeshBasicMaterial({ color: 0x000000 }), WHITE = new THREE.MeshBasicMaterial({ color: 0xffffff });
   const loadPanel = async (s) => {
-    if (MASK) return BLACK;
+    if (MASK) return MASK === 2 ? WHITE : BLACK;   // mask=2: panel yuzasi oq (panel almashtirish uchun)
     const flip = s.startsWith('!'); const nm = s.replace('!', '');
     const a = await tex(`zb_${nm}_a`, true), n = await tex(`zb_${nm}_n`, false);
     if (flip) for (const t of [a, n]) { t.wrapT = THREE.RepeatWrapping; t.repeat.set(1, -1); t.offset.set(0, 1); }
@@ -39,9 +39,9 @@ async function main() {
   };
   const mats = []; for (const s of specs) mats.push(await loadPanel(s));
   const conc = MASK ? {} : { a: await tex('conc_a', true, [1, 3]), n: await tex('conc_n', false, [1, 3]) };
-  const postM = MASK ? WHITE : new THREE.MeshStandardMaterial({ map: conc.a, normalMap: conc.n, roughness: 0.95, color: col('postc', 'e4e0da') });
+  const postM = MASK ? (MASK === 2 ? BLACK : WHITE) : new THREE.MeshStandardMaterial({ map: conc.a, normalMap: conc.n, roughness: 0.95, color: col('postc', 'e4e0da') });
   const edgeM = MASK ? BLACK : new THREE.MeshStandardMaterial({ map: conc.a, roughness: 0.95, color: col('edgec', 'cdc8c0') });
-  const capM = MASK ? WHITE : edgeM;   // ustun qalpog'i (ustun bilan bir rangda bo'yaladi)
+  const capM = MASK ? (MASK === 2 ? BLACK : WHITE) : edgeM;   // ustun qalpog'i (ustun bilan bir rangda bo'yaladi)
   const box = (w, h, d, mat, x, y, z) => { const me = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); me.position.set(x, y, z); me.castShadow = me.receiveShadow = true; scene.add(me); return me; };
   const ARKA = num('arka', 0);
   for (let s = 0; s < NS; s++) {

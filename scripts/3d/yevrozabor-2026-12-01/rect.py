@@ -5,6 +5,7 @@ P={
  'kirpich_rect_qora':(128,[(160,655),(1230,650),(1238,948),(162,952)]),
  'milli_arka_qora':(129,[(170,32),(1265,30),(1265,335),(168,338)]),
  'kirpich_rect2_qora':(129,[(185,345),(1255,345),(1258,636),(188,640)]),
+ # kamen: bu burchaklar XATO (yuqori qo'shni qolip gardishi). 2026-12-08 dan r1c/kamen = rect_kamen.py (ichki tosh maydoni bo'yicha)
  'kamen_mozaika_oq':(131,[(140,50),(1270,45),(1278,385),(140,392)]),
  'milli_orta_oq':(131,[(135,405),(1275,400),(1283,738),(140,742)]),
  'reyka_oq':(132,[(160,5),(1278,2),(1278,318),(162,320)]),

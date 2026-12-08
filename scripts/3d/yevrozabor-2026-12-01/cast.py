@@ -2,7 +2,7 @@ import cv2, numpy as np, sys
 # qolip surati (r3: to'g'rilangan, soya tasmasi olingan, tabiiy oq) -> beton quyma ko'rinishi
 # qolip bo'shlig'i (L,T,R,B) r3 koordinatalarida, qo'lda tekshirilgan (yuqori/past chetdagi gardish kirmaydi)
 CROP = {
- 'kamen_mozaika_oq': (70, 160, 3915, 1090), 'koltsa_past_oq': (45, 100, 3942, 1066),
+ 'kamen_mozaika_oq': (66, 140, 3934, 1046), 'koltsa_past_oq': (45, 100, 3942, 1066),
  'milli_labirint_oq': (58, 132, 3938, 1048), 'milli_orta_oq': (66, 138, 3939, 1044),
  'naqsh_tor_oq': (66, 52, 3917, 1044), 'plitnyak_oq': (67, 67, 3962, 1064),
  'qoya_tosh_oq': (70, 42, 3945, 1075), 'reyka_oq': (53, 38, 3947, 1057),
