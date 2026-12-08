@@ -734,6 +734,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 - **Fasad qolip katalogi, FSD betlari (19–34): faqat qolip** (2026-12-08, egasi: «oq va qora qolip bo'lsa bo'ldi, mahsulot «ИЗДЕЛИЕ» da bor»):
   `scripts/pdf/fasad-2026-12-07/compose.py` `MOLDS_ONLY=1` → `new2/sq<bet>.png` (qora PP tepada, oq ABS pastda; 50×50 yonma-yon),
   bet chap rasmiga `SQ=(206,516)` qo'yiladi. Mahsulot qatlami (`product_layer`) endi ishlatilmaydi. Veb: `--max 2400 --q 90 --ss 0`.
+- **Fasad qolip katalogi: karniz oilasi egasining suratlaridan** (2026-12-08, egasi: «bergan suratlarim, plakatlardagi qoliplarni ishlat»):
+  `compose.py` `SINGLE` — K-suratlar (`Tyaga_va_karnizlar_26.zip`, pushti fon; `cut_k.py` oq uchun rang kaliti, krem uchun rembg + pushti chet
+  olib tashlash) va plakatlar (P05 «18×120 Nalichnik» → PL-009, P29 «Taroq 2» → PL-012, qavariq qobiq / qo'lda to'rtburchak niqob).
+  Moslik: NL-001←K15, PL-006←K36, PL-015←K17, KPL-001←K05, KPL-002←K09, KPL-004←K10, KPL-005←K11, KPL-007←K08, KPL-006←K12.
+  Sayt: shu nomli `fasad_dekor-<slug>-qolip.webp` (`site_imgs.py` oxiri). Hali aniqlanmagan: PL-007, PL-008, PL-016 (kandidatlar K14/K25/plaster
+  30×120 plakatlari); KRN-005…010 egasining renderlarida qoldi; NL-003/PL-002/PL-004/PL-014 avvaldan egasining suratlari.
 - **Yevrozabor qoliplari (2026-12-01, egasi: «maksimal sifat», `scripts/catalog-add-2026-12-01-yevrozabor.json`)**: 9 ta yangi zabor qolipi
   (Milli arka / doira / labirint, Ornament, G‘isht, G‘isht meandr, Tosh, Plitnyak, Tosh bloklar) + Z03 Reykalar rasmi — hammasi zavoddagi asl DSC
   suratlaridan (6000 px, perspektiva to‘g‘rilangan). Sahna = qolip relyefidan qurilgan beton seksiya (`scripts/3d/yevrozabor-2026-12-01/`, AI emas).

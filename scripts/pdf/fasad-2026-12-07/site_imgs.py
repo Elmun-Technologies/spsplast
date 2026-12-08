@@ -34,3 +34,7 @@ SINGLE={'krn-005-35x120-karniz':'cut2/KRN-005.png','krn-006-50x120-karniz':'cut2
  'sl-002-75x40-sokol':'cut3/u23.png','sl-004-80x60-sokol':'cut3/u21.png'}
 for slug,p in SINGLE.items(): done[slug]=save(cut(p),f'fasad_dekor-{slug}-qolip.webp')
 import json; json.dump(done,open('site_done.json','w'),indent=1); print(len(done))
+# 2026-12-08: egasining K-suratlari / plakatlari (compose.py SINGLE bilan bir xil manba)
+K2026={'nl-001-15x120-tyaga':'cut4/K15.png','pl-006-10x120-pilyastra':'cut4/K36.png','pl-009-18x120-nalichnik':'cut4/P05.png','pl-012-40x120-pilyastra':'cut4/P29.png','pl-015-50x120-pilyastra':'cut4/K17.png',
+ 'kpl-001-15-kapitel-baza':'cut4/K05.png','kpl-002-20-kapitel-baza':'cut4/K09.png','kpl-004-30-kapitel-baza':'cut4/K10.png','kpl-005-40-kapitel-baza':'cut4/K11.png','kpl-007-15-kapitel-baza':'cut4/K08.png','kpl-006-50-kapitel-baza':'cut4/K12.png'}
+for slug,p in K2026.items(): save(cut(p),f'fasad_dekor-{slug}-qolip.webp')

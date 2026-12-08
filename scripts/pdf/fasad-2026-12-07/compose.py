@@ -5,6 +5,8 @@ boxes=json.load(open('boxes.json'))
 PAGE={19:1,20:3,21:2,22:4,23:5,24:7,25:6,26:8,27:9,28:11,29:10,30:12,31:13,32:15,33:14,34:16}
 KRN={35:5,36:7,37:6,38:8,39:10}
 SINGLE={35:'cut2/KRN-005.png',36:'cut2/KRN-007.png',37:'cut2/KRN-006.png',38:'cut2/KRN-008.png',39:'cut2/KRN-010.png',41:'cut3/u13.png',42:'cut3/u16.png',43:'cut3/u17.png',49:'cut3/u19.png',58:'cut3/u23.png',59:'cut3/u24.png'}
+# 2026-12-08: egasining suratlari — K (Tyaga_va_karnizlar_26.zip, cut_k.py / rembg) va plakatlar (P05 Nalichnik 18×120, P29 Taroq 2)
+SINGLE.update({40:'cut4/K15.png',44:'cut4/K36.png',47:'cut4/P05.png',48:'cut4/P29.png',50:'cut4/K17.png',52:'cut4/K05.png',53:'cut4/K09.png',54:'cut4/K10.png',55:'cut4/K11.png',56:'cut4/K08.png',57:'cut4/K12.png'})
 ROT={15:0,16:0}
 import os
 MOLDS_ONLY=os.environ.get('MOLDS_ONLY')=='1'; OUT='new2' if MOLDS_ONLY else 'new'
