@@ -835,6 +835,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     nomlar o'tkazib yuboriladi). Fayl nomlari o'zgarmagan → baza sync kerak emas.
   - Hali manba cheklagan (bundan tiniq bo'lmaydi, asl fayl kerak): PDF'da topilmagan ~40 trotuar sahnasi (1050×1400),
     dekor/skameyka/zabor 3D sahnalari (1168–1400 px), trotuar plitka kesmalari (800 px), tayyor fasad rasmlari (1100–1400 px).
+- **Bosmaxona nusxasi (2026-12-08, egasi: «katalog qilib chiqaramiz, eng max»)**: `python3 scripts/pdf/bosma_vylet.py <MAX> <BOSMA>` —
+  3 mm vylet (bet mazmunining vektor ko'zgu aksi, rasmlar qayta kodlanmaydi) + kesish belgilari + TrimBox/BleedBox; ranglar RGB.
+  Fasad sahnalari ~180 dpi (manba 1800 px), karniz/pilyastr/kapitel asl renderlari 3508 px edi — sessiyada qolmagan, kelsa ~270 dpi.
 - **Zabor / skameyka katalogi: takrorsiz, faqat PP, kodsiz (2026-12-07, egasi)** — keep them:
   - «Кирпич» va «Кирпич меандр» — BITTA qolipning qora va oq surati edi. Katalogda bitta bet («Кирпич», oq surat; 22 bet), saytda
     `yevrozabor-gisht` arxivga (`retire` → `yevrozabor-gisht-meandr`, nomi «G‘isht» / «Кирпич»; `catalog-add-2026-12-07-z-gisht-takror.json`).
