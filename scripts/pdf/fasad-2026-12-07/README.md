@@ -127,3 +127,31 @@ Studiya renderi endi kesilmaydi: och kulrang fon va yumshoq soya bilan qoladi. `
 qolip katalogi ИЗДЕЛИЕ), `sq_` (2000 kvadrat, sayt `-mahsulot-3d` va `/ready` `-tayyor-scene`) va `full_` (mahsulot katalogi chap yarmi —
 yumaloq burchakli kartochka) yozadi; kvadratga tepa/past chetdagi qatorni takrorlab to'ldiriladi (fon gradienti uzilmaydi).
 `tileL_`/`tile_` (kesma) faqat PNG manba uchun ishlatiladi.
+
+## Termopanel / bilayn / dekor — egasining studiya renderlari; karniz, tyaga, kapitel sahnalarida strelka (2026-12-08)
+
+Egasi o'lcham guruhlari bo'yicha mahsulot renderlarini berdi (30×60, 25×50, 50×50, 120×40 bilayn, 100×50 / 80×40 dekor,
+nalichnik, pilyastr; old ko'rinish PNG'lari va obyekt sahnalari). Kodga moslash naqsh bo'yicha (fayl nomidagi raqamlar
+egasining o'ziniki va o'zaro mos emas: dekor «4.png» = uchburchak = FSD-005).
+
+```bash
+python3 egasi_studiya.py <egasi papkasi> sayt                          # *-mahsulot-3d.webp, /ready tayyor-*-tayyor-scene(-sm).webp
+python3 egasi_studiya.py <egasi papkasi> qolip    <MAX> <chiqish>      # ИЗДЕЛИЕ 1400×1400 (TP 11–18, FSD 19–34)
+python3 egasi_studiya.py <egasi papkasi> mahsulot <MAX> <chiqish>      # chap yarim betdagi mahsulot (TP 15–22, BP 24–27, FSD 30–45)
+python3 strelka.py qolip|mahsulot <kirish> <chiqish>                   # vektor strelka (qolip 35–41, 52–57; mahsulot 47–63, 81–88)
+python3 strelka.py sayt <strelkasiz mahsulot MAX>                       # r_04.jpg, -scene(-sm)-3d.webp, /ready -fasad.webp (SIFT bilan o'sha joy)
+```
+
+- Studiya renderi yo'q — tegilmagan: TP-011 (20×40), BP-005 (30×120), FSD-008, FSD-013 (faqat oq fonli old/yon ko'rinish).
+- Mahsulot katalogida eski mahsulot fon palitrasi bo'yicha topiladi (karnizdagi «davr bilan solishtirish» bir tekis
+  30×60 «Гладкий» panelda pastki yarmini qoldirib ketardi).
+- Obyekt sahnalari (33 ta): 27 tasi saytdagi va katalogdagi sahna bilan aynan bir xil (piksel farqi 0) — demak egasining
+  o'zi. Yangi: bilayn BP-001/002/003/004 — `public/3d/bp-00N/r_04.jpg` dagi suv belgili («STONE PROFY SERVISE», telefon)
+  sahna egasining toza renderi bilan almashtirildi (`suv_belgisiz.py`: 29→bp-001, 27→bp-002, 28→bp-003, 26→bp-004).
+  BP-005 r_04 hali suv belgili (toza render yo'q).
+- Strelka (egasi: «karnizlar rasmda qayerda ishlatilgani bilinmay qolyapti — kichkina bilinar-bilinmas strelka»): qizil
+  #d7262e ingichka chiziq + oq hoshiya, uchi mahsulot profilida (`TIP`, ko'z bilan tekshirilgan). PDF'da vektor (sahna
+  rasmi qayta kodlanmaydi); saytga rasmga chiziladi. `SAYT_SKIP` / `SAYT_TIP` — r_04 katalogdagidan boshqa render bo'lgan holatlar.
+  Sahna rasmi almashsa TIP ni qayta tanlang; skriptni ikki marta yurgizmang (strelka ikki marta chiziladi — PDF'da tekshiriladi).
+- Pilyastr (11 render) va nalichnik (6 render) hali qo'yilmagan — katalogdagi pilyastr shakllari (ramkali, 5–6 kanalli) bilan
+  aniq mos kelmaydi, kod egasidan so'raladi.
