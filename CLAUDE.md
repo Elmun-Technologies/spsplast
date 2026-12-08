@@ -750,6 +750,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     qatorlarida `quilt.py` (shu qolipning boshqa joyidan yo‘naltirilgan parcha + Poisson). Davr bo‘yicha siljitish (`deseam.py`) chok
     joylashuvini buzgani uchun ishlatilmaydi. Qora PP: tomchi/chang nuqtalari inpaint, osmon aksi tekislanadi. Yangi surat kelsa — 100% kesmada tekshiring.
   - Sahna: `scripts/3d/sahna/fence.html` (three.js, HDRI bog‘, quyosh/soya, brusçatka, poydevor), 1500×2120, birinchi ustun kadrda.
+  - **Ustunlar jigarrang** (2026-12-08, egasi): beton ustun + qopqoq `#6a4c3d` (shokolad) — panel kulrang qoladi. Qayta render shart emas
+    (aktivlar yo'q): `fence.js` `mask=1` (o'sha kamera, ustun oq / qolgani qora) → `ustun_rang.py <sahna> <niqob> <chiqish> 6a4c3d`
+    (yorug'lik/soya saqlanadi, beton faktura 35%). Yangi sahnaga ham shu rang. PDF'da sahna XObject'lari almashtirilgan (muqova + 9 bet).
   - **Alohida skameyka katalogi yo‘q**: skameyka qoliplari (Klassik S02, Usimlik S04, Panjara S07, Royal, Komfort, Modern) shu katalogda;
     `catalogKeyForSection('skameyka')` va tayyor skameyka/zabor → `yevrozabor`; `sps-katalog-skameyka.pdf` o‘chirildi (301 → yevrozabor PDF);
     flip tab: «Еврозаборы и скамейки». S02/S04/S07 nomi — `catalog-add-2026-12-02-z-skameyka.json` `patch` (slug o‘zgarmagan).
