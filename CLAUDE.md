@@ -698,6 +698,10 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 - **Рокки natijasi qolipdan (2026-12-01, egasi)**: 2026-11-26 da qo'yilgan «Limestone and taupe» rasmida boshqa plitka (Farovonga
   o'xshash) edi — endi `scripts/3d/sahna/rokki-2026-12-01/` (GLB shakli/terilishi + qolip suratidan relyef) → `public/3d/t63/r_04.jpg`, PDF 102-bet (`fix17`).
   Farovon (`65-farovon`) ga egasi aytmaguncha tegilmaydi.
+- **Fasad qoliplari — namuna rakursi (2026-12-10, egasi)**: karniz/tyaga/pilyastr/kapitel qolip rasmi = tik turgan uzun kesim, old tomondan, chap-oldindan past
+  rakurs, KATTA CHIQISH TEPADA, ichi bo'sh yupqa devor + orqada gardish (qolipligi bilinsin). Izdeliya (massiv musbat) ham, tepadan «tray» ham RAD ETILGAN.
+  Profil — katalog betidagi chizmadan (`scripts/pdf/fasad-2026-12-07/qolip_*`, README oxiri); 17 kod 89-betli PDF (MAX/BOSMA/veb) va 8 ta mavjud sayt `-qolip.webp` da yangilandi.
+  KRN-011 pog'onali profil (muqarnas emas), NL-003/PL-016 da STL va chizma mos emas — ochiq.
 - **Алтай — 2027 novinkasi, birinchi (2026-12-01, egasi)**: `scripts/catalog-add-2026-12-01-altay.json` (`add`, `novinka` + **`top: true`** —
   statik katalogda ham eng boshida; bazada catalog-sync yangi novinkani baribir tepaga qo'yadi). 9 katakli qolip, 200×100×40, 1 m² ga 6 qolip,
   qolip vazni noma'lum. Rasmlar: `media-src/live/altay-qolip.jpg` (mijoz kartochkasidagi surat, oq fon → floodfill niqob) va `altay-sahna.jpg`
