@@ -191,3 +191,5 @@ python3 ../compress_catalog.py <MAX> /tmp/w.pdf --max 2400 --q 90 --ss 0 --recom
 - Ariqchalar soni mahsulot rasmidan: PL-011 — 5, PL-012 — 5, PL-013 — 6. Kanalli / ramkali pilyastr qolipi ikki bo'lakli (uzun + qisqa tepa).
 - Taxminiy / tasdiqlanmagan: NL-002 chuqurligi 50 mm (suratdan; eski katalogda 80), KPL-008 o'lchami 125×350 (mahsulot katalogida
   xato «500×1200»), KRN-011 qolipi (naqsh mahsulot rasmiga qarab qurilgan), mundarijada «73 формы».
+- **Diqqat — strelka belgisi:** `finish9.py` / `glyphs.write_ops` kontent oqimini qayta yozadi va `% sps-strelka` izohi yo'qoladi (strelkaning o'zi
+  qoladi; oqim «bir qatorda bitta operator» ko'rinishiga o'tadi). 89 betlik faylda strelkani topish: `q\n1 J\n1 j\n1 1 1 RG\n … \nf\nQ\n`.
