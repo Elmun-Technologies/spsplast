@@ -6,8 +6,8 @@ PAGE={19:1,20:3,21:2,22:4,23:5,24:7,25:6,26:8,27:9,28:11,29:10,30:12,31:13,32:15
 KRN={35:5,36:7,37:6,38:8,39:10}
 SINGLE={35:'cut2/KRN-005.png',36:'cut2/KRN-007.png',37:'cut2/KRN-006.png',38:'cut2/KRN-008.png',39:'cut2/KRN-010.png',41:'cut3/u13.png',42:'cut3/u16.png',43:'cut3/u17.png',49:'cut3/u19.png',58:'cut3/u23.png',59:'cut3/u24.png'}
 # 2026-12-08: egasining suratlari — K (Tyaga_va_karnizlar_26.zip, cut_k.py / rembg) va plakatlar (P05 Nalichnik 18×120, P29 Taroq 2)
-SINGLE.update({35:'cut5/K02.png',36:'cut5/K03.png',39:'cut4/K27.png',40:'cut4/P06m.png',41:'cut5/P07m.png',42:'cut4/K18m.png',43:'cut5/P29m.png',44:'cut4/K36m.png',
- 46:'cut5/K14m.png',49:'cut5/u19m.png',51:'cut5/P02m.png',52:'cut5/K05.png',53:'cut5/K09.png',54:'cut5/K12_350.png',55:'cut5/K12_450.png',56:'cut5/KPL007.png',57:'cut5/K12.png'})
+SINGLE.update({35:'cut5/K02.png',36:'cut5/K03.png',39:'cut5/K27.png',40:'cut4/P06m.png',41:'cut5/P07m.png',42:'cut5/K18m.png',43:'cut5/P29m.png',44:'cut5/K36m.png',
+ 46:'cut5/K14m.png',49:'cut5/u19m.png',51:'cut5/i3919c.png',52:'cut5/K05.png',53:'cut5/K09.png',54:'cut5/K12_350.png',55:'cut5/K12_450.png',56:'cut5/KPL007.png',57:'cut5/K12.png'})
 # Egasining 2-tekshiruvi (2026-12-09 yakuni). Hamma qolip sutrang (cream.npy): oq ABS -> kanal ko'paytiruvchisi, kulrang PP (u19) -> yorqinlik nisbati.
 # K-suratlar: mk5c.py (rembg + pushti chet), plakatlar: P02/P06/P07/P30 (to'rtburchak kesma). KRN-007 = K03 (S-profil; K04 emas),
 # PL-008 = K14 (pog'onali chet), PL-016 = P02 «30×120 Plaster» (3 ingichka qirra), PL-004 = P29 «Taroq 2» (3 keng kanal — mahsulotdagi 3 ta o'yiq; Taroq 1 da 4 chiziq), NL-003 = P07 «15×120», PL-014 = u19 sutrang tusda.

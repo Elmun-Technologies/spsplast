@@ -740,13 +740,16 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   KRN-005←K02, **KRN-007←K03** (S-profil; K04 — egasi rad etgan), KRN-010←K27, KRN-006/008 — egasining renderlari (to'g'ri),
   NL-001←P06 «15×120 Nalichnik 150×60», **NL-003←P07 «15×120» 150×80** (chuqurligi mos emas — eng yaqini), PL-002←K18, **PL-004←P29 «Taroq 2»**
   (3 keng kanal = mahsulotdagi 3 o'yiq; Taroq 1 da 4 chiziq), PL-006←K36 (+ sahnada strelka), PL-007 eski rasm, **PL-008←K14** (pog'onali chet),
-  **PL-014** — o'sha qolip (shakli mahsulotga mos) sutrang tusda, **PL-016←P02 «30×120 Plaster»** (3 ingichka qirra), PL-009/012/015 — avvalgi
+  **PL-014** — o'sha qolip (shakli mahsulotga mos) sutrang tusda, **PL-016←zavod surati IMG_3919** (kulrang PP, 3 pog'ona; `mk5f.py`: perspektiva to'g'rilangan + sutrang; P02 plakati oq-oq, xira edi — egasi «aniq ko'rinmayapti»), PL-009/012/015 — avvalgi
   rasm (mahsulotga mos; P05/Taroq 2/K17 rad etilgan). Kapitel-baza: profil bir xil, uzunlik har xil — KPL-001←K05, KPL-002←K09, KPL-006←K12,
   **KPL-005 (450) va KPL-004 (350) = K12 suratining o'rta (bir tekis) qismi perspektivaga mos qisqartirilgan** (`mk5d.py relen`: gomografiya
   yon chiziqlardan — aks holda qirra bukiladi; AI emas), **KPL-007 = juft qolip K08 + K09** (K10/K11 — rad etilgan, boshqa mahsulotniki).
   **KPL-001 natijasi** = nalichnik sahnasi (etagidagi baza aynan shu mahsulot), strelka bazaga: `patch_2tekshiruv.py` (PDF 52-bet) va
   `kpl001_sahna_sayt.py` (sayt: `public/3d/kpl-001/r_04.jpg`, `-scene(-sm)-3d.webp`, `tayyor-…-fasad.webp`). Mahsulot katalogi 81-beti hali eski sahnada.
   K-kesmalar: `mk5c.py` (rembg + faqat chetdagi pushti piksellar; `cut_k.py` rang kaliti chetda nuqtali iz qoldirardi).
+  **Kesma cheti tishli bo'lmasin** (egasi 2026-12-09: «orqasi g'adir-budir kesilgan»): `mk5e.py smooth` — kontur egri chiziq bo'ylab
+  silliqlanadi (faqat alfa). Yangi K-kesmadan keyin albatta ishlating va chetni 2× kattalashtirib ko'ring.
+  KPL-004 va KPL-005 rasmlari bir xil ko'rinadi — ikkalasi K12 suratidan (profil bir xil, uzunligi 350/450, chuqurligi 65/85); asl surat kelsa almashtiring.
   **Ochiq (egasining javobi kerak):** sokol — 5 xil qolip surati tayyor (SL-001 4 kvadrat, SL-003 ramka, Sokol 650×300 katalogda yo'q; bet
   qo'shilsa keyingi bet raqamlari suriladi); F27–F29 — rasmdagi qolip «silikon»ga o'xshaydi, haqiqiy qolip surati faqat F29 da (qora PP);
   dekor — render o'rniga zavod suratlari (faqat ~6 dizaynda bor); KRN-005/007 profil chizmasi; K01/K04/K10/K11/K15/K17/K19–K25/K33–K35 kodlari.
