@@ -753,6 +753,15 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   **Ochiq (egasining javobi kerak):** sokol — 5 xil qolip surati tayyor (SL-001 4 kvadrat, SL-003 ramka, Sokol 650×300 katalogda yo'q; bet
   qo'shilsa keyingi bet raqamlari suriladi); F27–F29 — rasmdagi qolip «silikon»ga o'xshaydi, haqiqiy qolip surati faqat F29 da (qora PP);
   dekor — render o'rniga zavod suratlari (faqat ~6 dizaynda bor); KRN-005/007 profil chizmasi; K01/K04/K10/K11/K15/K17/K19–K25/K33–K35 kodlari.
+- **Fasad qolip katalogi 89 bet: eski mahsulot katalogidagi hamma kod qolipi bilan (2026-12-09, `scripts/pdf/fasad-2026-12-07/README.md` oxiri)** — keep them:
+  - +21 kod (BP-001…005, KRN-001/002/003/004×2/009/011/012, NL-002, PL-003/005/010/011/013, KPL-003/008), 10 bet tuzatildi; `build9.py` → `finish9.py`
+    (bet raqamlari, mundarija qayta teriladi). Veb nusxa 94 MB (GitHub chegarasi 100 MiB — yana bet qo'shilsa `--max`/`--q` ni pasaytiring).
+  - **Qolipni kodga moslashda relyefni mahsulot bilan solishtiring** (ariqcha/pog'ona soni, tartibi). Egasi kodlarni o'zi ham aniq bilmaydi;
+    tasdiqlagan juftlaridan K10→KRN-001 va K23→KRN-011 baribir noto'g'ri chiqdi. Mos surat bo'lmasa — mahsulot profilidan Blender renderi
+    (egasi ruxsati: «nimani topolmasang render qil»; `blender_qolip.py`, sutrang, fonsiz). Rad etilgan mosliklar ro'yxati README'da.
+  - Katalog chizgilarining bir qismi qolipga mos emas edi (NL-002/003, KRN-002/003/004-18, KPL) — qolip toretsidan qayta chizildi
+    (qolip katalogida). Mahsulot katalogi va `scripts/3d/fasad/hm` (sayt 3D) hali eski chizgida — ochiq.
+  - Ochiq: saytda bu 21 kodning qolip sahifasi (2026-11-29 da `retire` qilingan — `restore` + rasmlar kerak); sokol SL-001/003 beti; F27–F29.
 - **Yevrozabor qoliplari (2026-12-01, egasi: «maksimal sifat», `scripts/catalog-add-2026-12-01-yevrozabor.json`)**: 9 ta yangi zabor qolipi
   (Milli arka / doira / labirint, Ornament, G‘isht, G‘isht meandr, Tosh, Plitnyak, Tosh bloklar) + Z03 Reykalar rasmi — hammasi zavoddagi asl DSC
   suratlaridan (6000 px, perspektiva to‘g‘rilangan). Sahna = qolip relyefidan qurilgan beton seksiya (`scripts/3d/yevrozabor-2026-12-01/`, AI emas).
