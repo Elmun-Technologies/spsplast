@@ -186,6 +186,8 @@ python3 ../compress_catalog.py <MAX> /tmp/w.pdf --max 2400 --q 90 --ss 0 --recom
 - **Chizmalar qolip toretsidan qayta chizildi** (`sketch_new.py` nuqtalari → `chizma.draw`): NL-002, NL-003, KRN-002, KRN-003 (tepadagi
   «shoxcha»siz), KRN-004 18×120, KPL-008, KPL baza (001/003/004/005/006 — eski chizgi hamma KPL'da bir xil shablon edi). Mahsulot katalogi
   va sayt 3D modellari (`scripts/3d/fasad/hm`) hali eski chizgida.
+  → **Mahsulot katalogi ham tenglashtirildi** (`sync9.py`): shu chizmalar 47, 49, 50, 62, 63, 81, 82, 84, 85, 87, 88-betlarda; KPL-008 o'lchami
+  125×350, NL-002 qalinligi 50 mm, 81-bet KPL-001 sahnasi = qolip katalogidagi (nalichnik + strelka). Sayt 3D (`hm`) hali eski.
 - Ariqchalar soni mahsulot rasmidan: PL-011 — 5, PL-012 — 5, PL-013 — 6. Kanalli / ramkali pilyastr qolipi ikki bo'lakli (uzun + qisqa tepa).
 - Taxminiy / tasdiqlanmagan: NL-002 chuqurligi 50 mm (suratdan; eski katalogda 80), KPL-008 o'lchami 125×350 (mahsulot katalogida
   xato «500×1200»), KRN-011 qolipi (naqsh mahsulot rasmiga qarab qurilgan), mundarijada «73 формы».

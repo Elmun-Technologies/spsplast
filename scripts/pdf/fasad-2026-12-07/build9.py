@@ -9,7 +9,9 @@ import addpage as A
 X9=''
 # ---------- profil chizmalari (t: tepadan mm, z: chiqish mm)
 def sk(code,W,D,pts):
-    pts=sorted([(float(t),float(z)) for t,z in pts]); zmax=max(z for _,z in pts); pts=[(t,z*D/zmax) for t,z in pts]
+    pts=[(float(t),float(z)) for t,z in pts]
+    if pts[0][0]>pts[-1][0]: pts=pts[::-1]
+    zmax=max(z for _,z in pts); pts=[(t,z*D/zmax) for t,z in pts]
     chizma.draw(code,W,D,pts,'sk9'); return Image.open(f'sk9/{code}.png').convert('RGB')
 from sketch_new import K4 as _K4, KPL8 as _K8
 N2=[[0.0,0.0],[1.1,26.1],[3.2,27.9],[27.9,28.4],[29.9,30.5],[31.0,48.9],[33.1,51.0],[117.1,51.0],[119.3,48.9],[120.2,35.5],[126.1,33.6],[129.8,33.2],[133.5,32.0],[136.9,30.0],[140.1,27.2],[143.0,23.8],[145.4,19.8],[147.4,15.3],[148.8,10.4],[149.7,5.3],[150.0,0.0]]

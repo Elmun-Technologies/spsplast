@@ -760,7 +760,8 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     tasdiqlagan juftlaridan K10→KRN-001 va K23→KRN-011 baribir noto'g'ri chiqdi. Mos surat bo'lmasa — mahsulot profilidan Blender renderi
     (egasi ruxsati: «nimani topolmasang render qil»; `blender_qolip.py`, sutrang, fonsiz). Rad etilgan mosliklar ro'yxati README'da.
   - Katalog chizgilarining bir qismi qolipga mos emas edi (NL-002/003, KRN-002/003/004-18, KPL) — qolip toretsidan qayta chizildi
-    (qolip katalogida). Mahsulot katalogi va `scripts/3d/fasad/hm` (sayt 3D) hali eski chizgida — ochiq.
+    (qolip katalogida va mahsulot katalogida — `sync9.py`). `scripts/3d/fasad/hm` (sayt 3D, QR sahifalar) hali eski chizgida — ochiq:
+    katalogdagi QR ochadigan 3D model shu 21 kodda katalogdagi qolipdan farq qiladi.
   - Ochiq: saytda bu 21 kodning qolip sahifasi (2026-11-29 da `retire` qilingan — `restore` + rasmlar kerak); sokol SL-001/003 beti; F27–F29.
 - **Yevrozabor qoliplari (2026-12-01, egasi: «maksimal sifat», `scripts/catalog-add-2026-12-01-yevrozabor.json`)**: 9 ta yangi zabor qolipi
   (Milli arka / doira / labirint, Ornament, G‘isht, G‘isht meandr, Tosh, Plitnyak, Tosh bloklar) + Z03 Reykalar rasmi — hammasi zavoddagi asl DSC
