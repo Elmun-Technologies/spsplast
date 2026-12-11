@@ -15,6 +15,7 @@ import pikepdf
 
 # sahna rasmi pikselida (W×H — mahsulot katalogidagi o'lcham), egasining asl renderlari
 TIP = {  # kod: (x, y, ANG)
+    'PL-006': (745, 880, -150),   # 2026-12-08 egasi: pilyastr sahnasida ham strelka
     'KRN-004-18': (650, 720, -135),
     'KRN-001': (800, 1625, 55),
     'KRN-003': (600, 700, -60),

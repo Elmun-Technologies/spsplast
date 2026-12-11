@@ -155,3 +155,55 @@ python3 strelka.py sayt <strelkasiz mahsulot MAX>                       # r_04.j
   Sahna rasmi almashsa TIP ni qayta tanlang; skriptni ikki marta yurgizmang (strelka ikki marta chiziladi — PDF'da tekshiriladi).
 - Pilyastr (11 render) va nalichnik (6 render) hali qo'yilmagan — katalogdagi pilyastr shakllari (ramkali, 5–6 kanalli) bilan
   aniq mos kelmaydi, kod egasidan so'raladi.
+
+## Egasining 2-tekshiruvi (2026-12-09)
+
+`mk5.py` (sutrang tus), `mk5b.py` (zavod suratlari: rembg + to'rtburchak qobiq), `mk5c.py` (K-suratlar toza chet bilan, P02), `mk5d.py`
+(kapitel uzunligi — `relen`, juft qolip, P07) → `cut5/`; `compose.py` (`MOLDS_ONLY=1`, kerakli betlar) → `patch_2tekshiruv.py <MAX> <chiqish> <dir>`
+(kvadratlar + KPL-001 sahnasi/strelkasi) → veb nusxa, BOSMA. Sayt: `site_imgs.py` oxiri (`K2026`), `kpl001_sahna_sayt.py <MAX>`.
+Moslik jadvali va ochiq savollar — CLAUDE.md («Fasad qolip katalogi: karniz oilasi»).
+
+## Eski mahsulot katalogidagi HAMMA kod qolipi bilan (2026-12-09, egasi: «hammasi bo'lishi shart qoliplari bilan»)
+
+Qolip katalogi 68 → **89 bet**: +21 kod (BP-001…005, KRN-001, 002, 003, 004 18×120, 004 35×120, 009, 011, 012, NL-002, PL-003, 005, 010,
+011, 013, KPL-003, 008) va 10 ta mavjud bet tuzatildi (NL-001, NL-003, PL-009, 012, 014, 015, KPL-001, 004, 005, 006).
+
+```bash
+python3 build9.py <qolip MAX 68 bet> <mahsulot MAX> /tmp/b9_full.pdf      # yangi betlar + tuzatishlar + tartib (qpdf)
+python3 finish9.py /tmp/b9_full.pdf <chiqish MAX>                          # bet raqamlari + mundarija (HTML → Chromium)
+python3 ../compress_catalog.py <MAX> /tmp/w.pdf --max 2400 --q 90 --ss 0 --recompress && qpdf --linearize /tmp/w.pdf …/sps-katalog-fasad.pdf   # 94 MB
+```
+- **Yangi bet = o'xshash betning nusxasi** (`addpage.dup`): chap rastrga yangi qolip kvadrati; chizma, sahna (matritsasi va strelkasi bilan),
+  «ИЗДЕЛИЕ» (mahsulot rastridan kvadrat kesma) — mahsulot katalogining shu kod betidan; QR `https://spsplast.uz/3d/<kod>/`; matn glif
+  darajasida (`glyphs.replace_in_block`; yetmagan harf — mahsulot PDF'i donor). Rasmlar betdagi o'rni bo'yicha emas, `cm` matritsasi
+  bo'yicha topiladi (518.75 = chizma, 744 px = QR, 421.875 = изделие) — mahsulot betlarida tartib har xil.
+- **Qolip manbasi** — qoida: har qolip betga qo'yishdan oldin eski katalogdagi mahsulot bilan RELYEFMA-RELYEF solishtiriladi; mos surat
+  bo'lmasa — mahsulot profilidan Blender renderi (`blender_qolip.py`; egasi 2026-12-09: «nimani topolmasang render qil», «izdeliyaga tushsa bo'ldi»).
+  Suratdan: BP-001/004 ← u19 (bitta qolip, egasi), BP-002 ← K17, BP-003 ← K19, BP-005 ← K25, KRN-004 18×120 ← K11, KRN-009 ← K21, PL-003 ← «Taroq 1».
+  Blender: KRN-001, 002, 003, 004 35×120, 011, 012, NL-001, 002, 003, PL-005, 009, 010, 011, 012, 013, 014, 015, KPL-003, 004, 005, 008.
+  **Rad etilgan mosliklar** (qayta qo'ymang): K10 ≠ KRN-001, K23 (tishli karniz) ≠ KRN-011 (muqarnas), K24 ≠ KRN-009/004, K19/K04 ≠ KRN-003,
+  K20 ≠ BP-001, K34 ≠ NL-001, 3567–3569 ≠ KRN-004, 3637–3642 ≠ KRN-009, 3570 ≠ KPL-008; 3665–3671 — zina qoliplari (bu katalogga kirmaydi).
+- **Chizmalar qolip toretsidan qayta chizildi** (`sketch_new.py` nuqtalari → `chizma.draw`): NL-002, NL-003, KRN-002, KRN-003 (tepadagi
+  «shoxcha»siz), KRN-004 18×120, KPL-008, KPL baza (001/003/004/005/006 — eski chizgi hamma KPL'da bir xil shablon edi). Mahsulot katalogi
+  va sayt 3D modellari (`scripts/3d/fasad/hm`) hali eski chizgida.
+  → **Mahsulot katalogi ham tenglashtirildi** (`sync9.py`): shu chizmalar 47, 49, 50, 62, 63, 81, 82, 84, 85, 87, 88-betlarda; KPL-008 o'lchami
+  125×350, NL-002 qalinligi 50 mm, 81-bet KPL-001 sahnasi = qolip katalogidagi (nalichnik + strelka). Sayt 3D (`hm`) hali eski.
+- Ariqchalar soni mahsulot rasmidan: PL-011 — 5, PL-012 — 5, PL-013 — 6. Kanalli / ramkali pilyastr qolipi ikki bo'lakli (uzun + qisqa tepa).
+- Taxminiy / tasdiqlanmagan: NL-002 chuqurligi 50 mm (suratdan; eski katalogda 80), KPL-008 o'lchami 125×350 (mahsulot katalogida
+  xato «500×1200»), KRN-011 qolipi (naqsh mahsulot rasmiga qarab qurilgan), mundarijada «73 формы».
+- **Diqqat — strelka belgisi:** `finish9.py` / `glyphs.write_ops` kontent oqimini qayta yozadi va `% sps-strelka` izohi yo'qoladi (strelkaning o'zi
+  qoladi; oqim «bir qatorda bitta operator» ko'rinishiga o'tadi). 89 betlik faylda strelkani topish: `q\n1 J\n1 j\n1 1 1 RG\n … \nf\nQ\n`.
+
+## Qolip renderi — namuna rakursida (2026-12-10, egasi: «qoliplarni shunaqa qo'y», Pinterest/Politrimax namunalari)
+
+17 ta karniz / tyaga / pilyastr / kapitel qolipi (KRN-001, 002, 003, 005, 007, 009, 010, 011, 012, NL-002, 003, PL-002, 005, 014, 016, KPL-007, 008)
+qayta yasaldi. Avvalgi `blender_qolip.py` (profil ekstruziyasi + gardish) «izdeliya»ga o'xshab qolgan edi; undan oldingi botiq «tray» (ichi tepadan) rad etildi.
+Qoida (egasi): **tik turgan uzun kesim, old tomondan, chap-oldindan past rakurs; katta chiqish TEPADA; qolipligi bilinsin** (ichi bo'sh yupqa devor + orqada gardish).
+- Profil: `qolip_profil_chiqar.py` — qolip katalogi (89 bet) profil panelidan (qora kesim) z(x) ni oladi; STL (`scripts/3d/fasad/hm`) bilan 4 qolipda 1–2 mm ichida mos
+  (KRN-005/007/010, PL-002/014). **NL-003 va PL-016 da STL bilan chizma mos emas** (chizma olindi); **KRN-011 pog'onali profil, muqarnas EMAS**; KPL-007 da juft (kapitel+baza) yo'q, bitta kesim.
+- Render: `qolip_shell.py` (Blender, Cycles CPU, ~70 s/dona), sozlamalar fayl boshida.
+  **Tasdiqlangan rakurs (2026-12-11, egasi «2-variant»)**: `CAMDIR=0.42,-0.86,0.34 KEY=20 FILL=45 TOP=90 WORLD=0.12` — chap uchi (profil kesimi) ochiq ko'rinadi,
+  yorug'lik ustdan, pog'onalar aniq. Avvalgi `CAMDIR=0.80,-0.58,0.22` (yon tomondan) rad etildi: «izlari bilinmayapti». Material sutrang ABS (0.80,0.74,0.60).
+- Betga: `qolip_bet_qoyish.py <kirish MAX/BOSMA> <chiqish>` (compose.py `place()` — soya/fon; BOSMA'da raster `/P` Form ichida). 89-bet raqamlari: KRN-001 41, 003 42, 002 43, 005 45, 007 46, 009 49, 010 50, 011 51, 012 52, NL-003 54, 002 55, PL-002 56, 005 60, PL-014 67, 016 70, KPL-007 76, KPL-008 78.
+- Sayt: faqat mavjud `-qolip.webp` (KRN-005/007/010, NL-003, PL-002/014/016, KPL-007) yangilandi (fayl nomi o'zgarmagan → baza sync kerak emas). Retire qilingan 9 kod (KRN-001/002/003/009/011/012, NL-002, PL-005, KPL-008) sayti hali qaytarilmagan.
+- Dekor (FSD-001…016): STL relyefdan Blender'da botiq qolip (qora PP + sutrang ABS) — `render_fsd.py`; egasiga ko'rsatildi, hali PDF/saytga qo'yilmagan.

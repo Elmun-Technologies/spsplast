@@ -698,6 +698,10 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 - **Рокки natijasi qolipdan (2026-12-01, egasi)**: 2026-11-26 da qo'yilgan «Limestone and taupe» rasmida boshqa plitka (Farovonga
   o'xshash) edi — endi `scripts/3d/sahna/rokki-2026-12-01/` (GLB shakli/terilishi + qolip suratidan relyef) → `public/3d/t63/r_04.jpg`, PDF 102-bet (`fix17`).
   Farovon (`65-farovon`) ga egasi aytmaguncha tegilmaydi.
+- **Fasad qoliplari — namuna rakursi (2026-12-10, egasi)**: karniz/tyaga/pilyastr/kapitel qolip rasmi = tik turgan uzun kesim, old tomondan, chap-oldindan past
+  rakurs (uchidan ~65°, ustdan yorug'lik — profil kesimi va pog'onalar aniq ko'rinsin; yon tomondan qarash rad etilgan), KATTA CHIQISH TEPADA, ichi bo'sh yupqa devor + orqada gardish (qolipligi bilinsin). Izdeliya (massiv musbat) ham, tepadan «tray» ham RAD ETILGAN.
+  Profil — katalog betidagi chizmadan (`scripts/pdf/fasad-2026-12-07/qolip_*`, README oxiri); 17 kod 89-betli PDF (MAX/BOSMA/veb) va 8 ta mavjud sayt `-qolip.webp` da yangilandi.
+  KRN-011 pog'onali profil (muqarnas emas), NL-003/PL-016 da STL va chizma mos emas — ochiq.
 - **Алтай — 2027 novinkasi, birinchi (2026-12-01, egasi)**: `scripts/catalog-add-2026-12-01-altay.json` (`add`, `novinka` + **`top: true`** —
   statik katalogda ham eng boshida; bazada catalog-sync yangi novinkani baribir tepaga qo'yadi). 9 katakli qolip, 200×100×40, 1 m² ga 6 qolip,
   qolip vazni noma'lum. Rasmlar: `media-src/live/altay-qolip.jpg` (mijoz kartochkasidagi surat, oq fon → floodfill niqob) va `altay-sahna.jpg`
@@ -731,6 +735,38 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   (MAX + veb PDF, `?v=20261206a`), sayt `…riflyoniy…` rasmlari, `public/3d/pl-004/r_04.jpg` + GLB (`hm/62`). Boshqa qoliplar suratlar bilan solishtirildi:
   PL-002 (IMG_3922–25) mos — tegilmadi; PL-014 (IMG_3918–21) va NL-001/003 (IMG_3935–37) aniq tanilmadi — o'zgartirilmadi (ochiq savol). «Филёнка»
   (IMG_3931–34) faqat ko'rinish rasmi, katalogga/saytga qo'shilmagan.
+- **Fasad qolip katalogi, FSD betlari (19–34): faqat qolip** (2026-12-08, egasi: «oq va qora qolip bo'lsa bo'ldi, mahsulot «ИЗДЕЛИЕ» da bor»):
+  `scripts/pdf/fasad-2026-12-07/compose.py` `MOLDS_ONLY=1` → `new2/sq<bet>.png` (qora PP tepada, oq ABS pastda; 50×50 yonma-yon),
+  bet chap rasmiga `SQ=(206,516)` qo'yiladi. Mahsulot qatlami (`product_layer`) endi ishlatilmaydi. Veb: `--max 2400 --q 90 --ss 0`.
+- **Fasad qolip katalogi: karniz oilasi egasining suratlaridan** (2026-12-09, egasining 2-tekshiruvi yakuni; `scripts/pdf/fasad-2026-12-07/`):
+  **35–62-betlarda hamma qolip bir xil sutrang** (`cut4/cream.npy`; oq ABS — kanal ko'paytiruvchisi, kulrang PP — yorqinlik nisbati: `mk5.py tint`).
+  FSD 19–34 — egasining o'zi so'ragan qora PP + sutrang ABS jufti (o'zgarmagan). Moslik (`compose.py SINGLE`, sayt: `site_imgs.py K2026`):
+  KRN-005←K02, **KRN-007←K03** (S-profil; K04 — egasi rad etgan), KRN-010←K27, KRN-006/008 — egasining renderlari (to'g'ri),
+  NL-001←P06 «15×120 Nalichnik 150×60», **NL-003←P07 «15×120» 150×80** (chuqurligi mos emas — eng yaqini), PL-002←K18, **PL-004←P29 «Taroq 2»**
+  (3 keng kanal = mahsulotdagi 3 o'yiq; Taroq 1 da 4 chiziq), PL-006←K36 (+ sahnada strelka), PL-007 eski rasm, **PL-008←K14** (pog'onali chet),
+  **PL-014** — o'sha qolip (shakli mahsulotga mos) sutrang tusda, **PL-016←zavod surati IMG_3919** (kulrang PP, 3 pog'ona; `mk5f.py`: perspektiva to'g'rilangan + sutrang; P02 plakati oq-oq, xira edi — egasi «aniq ko'rinmayapti»), PL-009/012/015 — avvalgi
+  rasm (mahsulotga mos; P05/Taroq 2/K17 rad etilgan). Kapitel-baza: profil bir xil, uzunlik har xil — KPL-001←K05, KPL-002←K09, KPL-006←K12,
+  **KPL-005 (450) va KPL-004 (350) = K12 suratining o'rta (bir tekis) qismi perspektivaga mos qisqartirilgan** (`mk5d.py relen`: gomografiya
+  yon chiziqlardan — aks holda qirra bukiladi; AI emas), **KPL-007 = juft qolip K08 + K09** (K10/K11 — rad etilgan, boshqa mahsulotniki).
+  **KPL-001 natijasi** = nalichnik sahnasi (etagidagi baza aynan shu mahsulot), strelka bazaga: `patch_2tekshiruv.py` (PDF 52-bet) va
+  `kpl001_sahna_sayt.py` (sayt: `public/3d/kpl-001/r_04.jpg`, `-scene(-sm)-3d.webp`, `tayyor-…-fasad.webp`). Mahsulot katalogi 81-beti hali eski sahnada.
+  K-kesmalar: `mk5c.py` (rembg + faqat chetdagi pushti piksellar; `cut_k.py` rang kaliti chetda nuqtali iz qoldirardi).
+  **Kesma cheti tishli bo'lmasin** (egasi 2026-12-09: «orqasi g'adir-budir kesilgan»): `mk5e.py smooth` — kontur egri chiziq bo'ylab
+  silliqlanadi (faqat alfa). Yangi K-kesmadan keyin albatta ishlating va chetni 2× kattalashtirib ko'ring.
+  KPL-004 va KPL-005 rasmlari bir xil ko'rinadi — ikkalasi K12 suratidan (profil bir xil, uzunligi 350/450, chuqurligi 65/85); asl surat kelsa almashtiring.
+  **Ochiq (egasining javobi kerak):** sokol — 5 xil qolip surati tayyor (SL-001 4 kvadrat, SL-003 ramka, Sokol 650×300 katalogda yo'q; bet
+  qo'shilsa keyingi bet raqamlari suriladi); F27–F29 — rasmdagi qolip «silikon»ga o'xshaydi, haqiqiy qolip surati faqat F29 da (qora PP);
+  dekor — render o'rniga zavod suratlari (faqat ~6 dizaynda bor); KRN-005/007 profil chizmasi; K01/K04/K10/K11/K15/K17/K19–K25/K33–K35 kodlari.
+- **Fasad qolip katalogi 89 bet: eski mahsulot katalogidagi hamma kod qolipi bilan (2026-12-09, `scripts/pdf/fasad-2026-12-07/README.md` oxiri)** — keep them:
+  - +21 kod (BP-001…005, KRN-001/002/003/004×2/009/011/012, NL-002, PL-003/005/010/011/013, KPL-003/008), 10 bet tuzatildi; `build9.py` → `finish9.py`
+    (bet raqamlari, mundarija qayta teriladi). Veb nusxa 94 MB (GitHub chegarasi 100 MiB — yana bet qo'shilsa `--max`/`--q` ni pasaytiring).
+  - **Qolipni kodga moslashda relyefni mahsulot bilan solishtiring** (ariqcha/pog'ona soni, tartibi). Egasi kodlarni o'zi ham aniq bilmaydi;
+    tasdiqlagan juftlaridan K10→KRN-001 va K23→KRN-011 baribir noto'g'ri chiqdi. Mos surat bo'lmasa — mahsulot profilidan Blender renderi
+    (egasi ruxsati: «nimani topolmasang render qil»; `blender_qolip.py`, sutrang, fonsiz). Rad etilgan mosliklar ro'yxati README'da.
+  - Katalog chizgilarining bir qismi qolipga mos emas edi (NL-002/003, KRN-002/003/004-18, KPL) — qolip toretsidan qayta chizildi
+    (qolip katalogida va mahsulot katalogida — `sync9.py`). `scripts/3d/fasad/hm` (sayt 3D, QR sahifalar) hali eski chizgida — ochiq:
+    katalogdagi QR ochadigan 3D model shu 21 kodda katalogdagi qolipdan farq qiladi.
+  - Ochiq: saytda bu 21 kodning qolip sahifasi (2026-11-29 da `retire` qilingan — `restore` + rasmlar kerak); sokol SL-001/003 beti; F27–F29.
 - **Yevrozabor qoliplari (2026-12-01, egasi: «maksimal sifat», `scripts/catalog-add-2026-12-01-yevrozabor.json`)**: 9 ta yangi zabor qolipi
   (Milli arka / doira / labirint, Ornament, G‘isht, G‘isht meandr, Tosh, Plitnyak, Tosh bloklar) + Z03 Reykalar rasmi — hammasi zavoddagi asl DSC
   suratlaridan (6000 px, perspektiva to‘g‘rilangan). Sahna = qolip relyefidan qurilgan beton seksiya (`scripts/3d/yevrozabor-2026-12-01/`, AI emas).
@@ -750,6 +786,19 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     qatorlarida `quilt.py` (shu qolipning boshqa joyidan yo‘naltirilgan parcha + Poisson). Davr bo‘yicha siljitish (`deseam.py`) chok
     joylashuvini buzgani uchun ishlatilmaydi. Qora PP: tomchi/chang nuqtalari inpaint, osmon aksi tekislanadi. Yangi surat kelsa — 100% kesmada tekshiring.
   - Sahna: `scripts/3d/sahna/fence.html` (three.js, HDRI bog‘, quyosh/soya, brusçatka, poydevor), 1500×2120, birinchi ustun kadrda.
+  - **Ustunlar jigarrang** (2026-12-08, egasi): beton ustun + qopqoq `#6a4c3d` (shokolad) — panel kulrang qoladi. Qayta render shart emas
+    (aktivlar yo'q): `fence.js` `mask=1` (o'sha kamera, ustun oq / qolgani qora) → `ustun_rang.py <sahna> <niqob> <chiqish> 6a4c3d`
+    (yorug'lik/soya saqlanadi, beton faktura 35%). Yangi sahnaga ham shu rang. PDF'da sahna XObject'lari almashtirilgan (muqova + 9 bet).
+  - **Kamen (yevrozabor-tosh) to'g'rilandi** (2026-12-08, egasi: «qolip va natija egri»): `rect.py` dagi DSC00131 burchaklari yuqoridagi
+    qo'shni qolip gardishiga tushgan edi. Endi gomografiya ichki tosh maydoni burchaklaridan (801,611 · 4840,440 · 4867,1328 · 802,1449;
+    haqiqiy nisbat ~4.7 — ikki yo'qolish nuqtasidan), cast CROP (66,140,3934,1046), soya tasmasi 2800–2990. Sahna to'liq qayta render
+    qilinmadi: `fence.js` `mask=2` (panel yuzasi niqobi) + faqat panellar yangi tekstura bilan render → eski sahnaga qo'yildi
+    (tekshiruv: o'zgarmagan naqsh_tor paneli qayta renderda Δ=0.05). HDR (`garden_nook`) qayta yuklandi; conc/pave/lawn o'rnida tekis
+    vaqtinchalik tekstura (panel hududiga ta'sir qilmaydi).
+  - **Skameyka qoliplari va natijalari: naqsh aniq** (2026-12-08, egasi: «gullari bilinmayapti, kir»): `skameyka/enhance.py` — past
+    chastotali yorug'lik tekislanadi (oq qolip toza oq, qora — bir xil grafit), relyef nisbati kuchaytiriladi, suv tomchisi/chang nuqtalari
+    olinadi; `skameyka/sc_enh.py` — natija suratida faqat oq beton yon devorda lokal kontrast + tekis joydagi chang. Panjara sahnasi
+    (o'zi tiniq) va Klassik saytdagi rasmi o'zgarmagan. AI ishlatilmagan.
   - **Alohida skameyka katalogi yo‘q**: skameyka qoliplari (Klassik S02, Usimlik S04, Panjara S07, Royal, Komfort, Modern) shu katalogda;
     `catalogKeyForSection('skameyka')` va tayyor skameyka/zabor → `yevrozabor`; `sps-katalog-skameyka.pdf` o‘chirildi (301 → yevrozabor PDF);
     flip tab: «Еврозаборы и скамейки». S02/S04/S07 nomi — `catalog-add-2026-12-02-z-skameyka.json` `patch` (slug o‘zgarmagan).

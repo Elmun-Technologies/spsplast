@@ -1,5 +1,5 @@
 // Yevrozabor seksiyasi (2026-12-01): panel teksturasi = qolip suratidan quyma (scripts/3d/yevrozabor-2026-12-01), fon — HDRI.
-// p=a,b,c,d — yuqoridan pastga panel teksturalari ($SAHNA_ASSETS/tex/zb_<nom>_a|n.png); '!' = vertikal aks; arka=1 — yuqori panel yoysimon.
+// mask=1 — ustun niqobi, mask=2 — panel yuzasi niqobi. p=a,b,c,d — yuqoridan pastga panel teksturalari ($SAHNA_ASSETS/tex/zb_<nom>_a|n.png); '!' = vertikal aks; arka=1 — yuqori panel yoysimon.
 import * as THREE from 'three';
 import { num, str, col, tex, rng } from '/render/kcommon.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -13,15 +13,22 @@ async function main() {
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   document.body.appendChild(renderer.domElement);
   const scene = new THREE.Scene();
+  // mask=1: ustun va uning qalpoqlari oq, qolgan hammasi qora (yorug'liksiz) — tayyor sahnada ustunni qayta bo'yash uchun niqob
+  const MASK = num('mask', 0);
+  if (MASK) { scene.background = new THREE.Color(0x000000); renderer.toneMapping = THREE.NoToneMapping; }
+  else {
   const hdrName = str('hdr', 'garden_nook');
   const bgT = await new Promise((res) => new THREE.TextureLoader().load(`/hdr/${hdrName}.jpg`, res));
   bgT.mapping = THREE.EquirectangularReflectionMapping; bgT.colorSpace = THREE.SRGBColorSpace;
   scene.background = bgT; scene.backgroundRotation.y = num('bgrot', 0) * Math.PI / 180;
   scene.environment = new THREE.PMREMGenerator(renderer).fromEquirectangular(bgT).texture; scene.environmentIntensity = num('env', 0.6);
   scene.environmentRotation.y = scene.backgroundRotation.y;
+  }
   const SP = 2.12, PW = 0.12, PH = 2.25, NS = num('ns', 3), TH = 0.05;
   const specs = str('p', '').split(',');
+  const BLACK = new THREE.MeshBasicMaterial({ color: 0x000000 }), WHITE = new THREE.MeshBasicMaterial({ color: 0xffffff });
   const loadPanel = async (s) => {
+    if (MASK) return MASK === 2 ? WHITE : BLACK;   // mask=2: panel yuzasi oq (panel almashtirish uchun)
     const flip = s.startsWith('!'); const nm = s.replace('!', '');
     const a = await tex(`zb_${nm}_a`, true), n = await tex(`zb_${nm}_n`, false);
     if (flip) for (const t of [a, n]) { t.wrapT = THREE.RepeatWrapping; t.repeat.set(1, -1); t.offset.set(0, 1); }
@@ -31,9 +38,10 @@ async function main() {
     return m;
   };
   const mats = []; for (const s of specs) mats.push(await loadPanel(s));
-  const conc = { a: await tex('conc_a', true, [1, 3]), n: await tex('conc_n', false, [1, 3]) };
-  const postM = new THREE.MeshStandardMaterial({ map: conc.a, normalMap: conc.n, roughness: 0.95, color: col('postc', 'e4e0da') });
-  const edgeM = new THREE.MeshStandardMaterial({ map: conc.a, roughness: 0.95, color: col('edgec', 'cdc8c0') });
+  const conc = MASK ? {} : { a: await tex('conc_a', true, [1, 3]), n: await tex('conc_n', false, [1, 3]) };
+  const postM = MASK ? (MASK === 2 ? BLACK : WHITE) : new THREE.MeshStandardMaterial({ map: conc.a, normalMap: conc.n, roughness: 0.95, color: col('postc', 'e4e0da') });
+  const edgeM = MASK ? BLACK : new THREE.MeshStandardMaterial({ map: conc.a, roughness: 0.95, color: col('edgec', 'cdc8c0') });
+  const capM = MASK ? (MASK === 2 ? BLACK : WHITE) : edgeM;   // ustun qalpog'i (ustun bilan bir rangda bo'yaladi)
   const box = (w, h, d, mat, x, y, z) => { const me = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); me.position.set(x, y, z); me.castShadow = me.receiveShadow = true; scene.add(me); return me; };
   const ARKA = num('arka', 0);
   for (let s = 0; s < NS; s++) {
@@ -49,9 +57,12 @@ async function main() {
   }
   for (let k = 0; k <= NS; k++) {
     const x = k * SP; box(PW, PH, PW, postM, x, PH / 2, 0);
-    box(PW + 0.05, 0.05, PW + 0.05, edgeM, x, PH + 0.025, 0);
-    const cap = new THREE.Mesh(new THREE.ConeGeometry((PW + 0.05) * 0.72, 0.07, 4), edgeM); cap.rotation.y = Math.PI / 4; cap.position.set(x, PH + 0.085, 0); cap.castShadow = true; scene.add(cap);
+    box(PW + 0.05, 0.05, PW + 0.05, capM, x, PH + 0.025, 0);
+    const cap = new THREE.Mesh(new THREE.ConeGeometry((PW + 0.05) * 0.72, 0.07, 4), capM); cap.rotation.y = Math.PI / 4; cap.position.set(x, PH + 0.085, 0); cap.castShadow = true; scene.add(cap);
   }
+  if (MASK) { const g = new THREE.Mesh(new THREE.PlaneGeometry(60, 40), BLACK); g.rotation.x = -Math.PI / 2; scene.add(g);
+    box(NS * SP + 0.6, 0.07, 0.16, BLACK, NS * SP / 2, 0.035, 0); }
+  else {
   // yer: brusçatka yo'lak + maysa
   const pav = new THREE.MeshStandardMaterial({ map: await tex('pave_a', true, [18, 12]), normalMap: await tex('pave_n', false, [18, 12]), roughness: 0.9, color: col('pave', 'ffffff') });
   // brusçatka zabor ostigacha (orqada maysa ko'rinmasin), zabor bo'ylab past beton poydevor tasmasi
@@ -59,7 +70,8 @@ async function main() {
   box(NS * SP + 0.6, 0.07, 0.16, edgeM, NS * SP / 2, 0.035, 0);
   const lm = new THREE.MeshStandardMaterial({ map: await tex('lawn_a', true, [40, 30]), normalMap: await tex('lawn_n', false, [40, 30]), roughness: 1, color: col('lawnc', 'a3a88f') });
   const lw = new THREE.Mesh(new THREE.PlaneGeometry(60, 40), lm); lw.rotation.x = -Math.PI / 2; lw.position.set(3, -0.002, -5); lw.receiveShadow = true; scene.add(lw);
-  const props = str('props', '');
+  }
+  const props = MASK ? '' : str('props', '');
   if (props) { const gl = new GLTFLoader();
     for (const it of props.split(';')) { const [nm, px, pz, sc = '1', ry = '0'] = it.split(':'); const g = (await gl.loadAsync(`/props/${nm}/${nm}.gltf`)).scene;
       g.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; if (o.material.alphaMap || o.material.transparent) { o.material.alphaTest = 0.4; o.material.transparent = false; } o.material.side = THREE.DoubleSide; } });
@@ -74,7 +86,7 @@ async function main() {
   sun.target.position.copy(tg); sun.castShadow = true;
   Object.assign(sun.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8, near: 1, far: 60 });
   sun.shadow.mapSize.set(num('sm', 4096), num('sm', 4096)); sun.shadow.bias = -0.0002; sun.shadow.normalBias = 0.003; sun.shadow.radius = 2.5;
-  scene.add(sun, sun.target, new THREE.HemisphereLight(0xdbe8ff, 0x8a947a, num('hemi', 0.45)));
+  if (!MASK) scene.add(sun, sun.target, new THREE.HemisphereLight(0xdbe8ff, 0x8a947a, num('hemi', 0.45)));
   renderer.render(scene, cam);
   window.__png = () => renderer.domElement.toDataURL('image/png'); window.__done = true;
 }
