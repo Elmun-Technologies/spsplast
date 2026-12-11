@@ -201,7 +201,9 @@ qayta yasaldi. Avvalgi `blender_qolip.py` (profil ekstruziyasi + gardish) «izde
 Qoida (egasi): **tik turgan uzun kesim, old tomondan, chap-oldindan past rakurs; katta chiqish TEPADA; qolipligi bilinsin** (ichi bo'sh yupqa devor + orqada gardish).
 - Profil: `qolip_profil_chiqar.py` — qolip katalogi (89 bet) profil panelidan (qora kesim) z(x) ni oladi; STL (`scripts/3d/fasad/hm`) bilan 4 qolipda 1–2 mm ichida mos
   (KRN-005/007/010, PL-002/014). **NL-003 va PL-016 da STL bilan chizma mos emas** (chizma olindi); **KRN-011 pog'onali profil, muqarnas EMAS**; KPL-007 da juft (kapitel+baza) yo'q, bitta kesim.
-- Render: `qolip_shell.py` (Blender, Cycles CPU, ~70 s/dona), sozlamalar fayl boshida. Material sutrang ABS (0.80,0.74,0.60).
+- Render: `qolip_shell.py` (Blender, Cycles CPU, ~70 s/dona), sozlamalar fayl boshida.
+  **Tasdiqlangan rakurs (2026-12-11, egasi «2-variant»)**: `CAMDIR=0.42,-0.86,0.34 KEY=20 FILL=45 TOP=90 WORLD=0.12` — chap uchi (profil kesimi) ochiq ko'rinadi,
+  yorug'lik ustdan, pog'onalar aniq. Avvalgi `CAMDIR=0.80,-0.58,0.22` (yon tomondan) rad etildi: «izlari bilinmayapti». Material sutrang ABS (0.80,0.74,0.60).
 - Betga: `qolip_bet_qoyish.py <kirish MAX/BOSMA> <chiqish>` (compose.py `place()` — soya/fon; BOSMA'da raster `/P` Form ichida). 89-bet raqamlari: KRN-001 41, 003 42, 002 43, 005 45, 007 46, 009 49, 010 50, 011 51, 012 52, NL-003 54, 002 55, PL-002 56, 005 60, PL-014 67, 016 70, KPL-007 76, KPL-008 78.
 - Sayt: faqat mavjud `-qolip.webp` (KRN-005/007/010, NL-003, PL-002/014/016, KPL-007) yangilandi (fayl nomi o'zgarmagan → baza sync kerak emas). Retire qilingan 9 kod (KRN-001/002/003/009/011/012, NL-002, PL-005, KPL-008) sayti hali qaytarilmagan.
 - Dekor (FSD-001…016): STL relyefdan Blender'da botiq qolip (qora PP + sutrang ABS) — `render_fsd.py`; egasiga ko'rsatildi, hali PDF/saytga qo'yilmagan.
