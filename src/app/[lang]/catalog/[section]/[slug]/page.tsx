@@ -34,6 +34,16 @@ export function generateStaticParams() {
   );
 }
 
+/**
+ * Bir xil bo'lim + o'lcham modellari bir xil tavsif olardi (~560 sahifa, SERP'da takror). Model nomi bosh qismga qo'shiladi;
+ * tavsif nomni allaqachon o'z ichiga olsa yoki 160 belgidan oshsa — o'zgarmaydi.
+ */
+function modelDescription(name: string, base: string): string {
+  if (base.toLowerCase().includes(name.toLowerCase())) return base;
+  const full = `${name} — ${base}`;
+  return full.length <= 160 ? full : base;
+}
+
 export async function generateMetadata({ params }: { params: Promise<Params> }) {
   const { lang, section, slug } = await params;
   const locale = isValidLocale(lang) ? (lang as Locale) : 'uz';
@@ -48,10 +58,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
     path: `/catalog/${section}/${model.slug}`,
     title: modelSeoTitle(model, locale),
     // Qisqa tavsif ("Termopanel") SERP uchun yetmaydi (≥ 50 belgi): bo'lim/o'lcham/CTA bilan to'ldiriladi.
-    description:
+    description: modelDescription(
+      name,
       subtitle && subtitle.length >= 50
         ? subtitle
         : `${subtitle || sectionLabel(model.section, locale)}${size ? ` · ${size} mm` : ''}. ${getUi(locale).seo.leadCta}`,
+    ),
     image: modelImage(model) ?? undefined,
     imageAlt: name,
     // Rasmsiz model — yupqa sahifa: rasm kelguncha indekslanmaydi (havolalar kuchi saqlanadi).
