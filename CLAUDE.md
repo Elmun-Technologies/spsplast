@@ -804,6 +804,16 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     flip tab: «Еврозаборы и скамейки». S02/S04/S07 nomi — `catalog-add-2026-12-02-z-skameyka.json` `patch` (slug o‘zgarmagan).
     Skameyka qolip rasmlari zavoddagi DSC00141–00153 dan rembg kesma (`skameyka/`), sahna — asl DSC surat; Klassik rasmi va Panjara sahnasi o‘zgarmagan.
   - Katalog: `scripts/pdf/yevrozabor-2026-12-01.py <web|max>` (A4 yotiq, 21 bet; yevrozabor 10 + skameyka 6). Model raqami («№») va «2026» yo‘q.
+- **Sutrang qoliplar katalogi 2027 (2026-12-14, egasi)** — keep them:
+  - `public/catalog/pdf/sps-sutrang-qoliplar-2027.pdf` (o'zbekcha, 60 bet, 55 qolip; Telegram nusxasi, linearized). Maket va manba
+    sayt repozitoriysida yo'q (`sk/sps-katalog`: `data/make_data.py` → `build.py`). `CATALOG_PDFS` kaliti `sutrang`:
+    fasad / termopanel / fasad dekor bo'limida **uz** tilida shu ochiladi, ru/en da — ruscha `fasad` (`catalogKeyForSection(sec, lang)`).
+  - 15 ta qolip rasmi sutrang suratiga almashtirildi (fayl nomi o'zgarmagan → baza sync kerak emas): TP-001/003/004/007/008/009/012,
+    FSD-001/002, NL-001, PL-006/007/008, KPL-006, SL-002 — faqat katalog bilan TASDIQLANGAN juftlar. WebP to'g'ridan-to'g'ri yozilgan
+    (1200², 86% to'ldirish); `termopanel-tp-012-…-mold-a.webp` pipeline fayli — manba/niqob o'zgarsa `models:images` uni qayta yozadi.
+  - Taxminiy juftlar (karniz, kapitel, pilyastra — ~28 ta) saytga qo'yilmadi: ichki en/chuqurlik o'lchanmaguncha kod aniq emas.
+  - TP-010: egasining bukletida nomi «25×50 Билайн», rasmi g'ovak faktura — ochiq savol. KRN-004 kodi bukletda ikki mahsulotda.
+  - SL-003 qolipi = Q-56 (ko'p pog'onali ramka; saytdagi SL-003 rasmi — egasining o'z surati), Q-29 emas.
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan

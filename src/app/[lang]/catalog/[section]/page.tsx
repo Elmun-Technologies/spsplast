@@ -93,7 +93,7 @@ export default async function SectionPage({
         ]}
         title={o?.h1 || sectionLabel(sec, lang)}
         intro={o?.intro}
-        catalog={catalogKeyForSection(sec)}
+        catalog={catalogKeyForSection(sec, lang)}
         pattern={sectionPattern(sec)}
         lead={t.seo.leadCta}
       />

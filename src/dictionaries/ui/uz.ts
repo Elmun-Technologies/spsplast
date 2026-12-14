@@ -117,7 +117,7 @@ export const uz = {
     error: 'Varaqlagich ochilmadi. PDF’ni yuklab oling:',
     hint: 'Burchakdan torting yoki o‘q tugmalarini bosing',
     note: 'Kataloglar rus tilida.',
-    tabs: { trotuar: 'Trotuar plitkasi', fasad: 'Fasad qoliplari', 'fasad-mahsulot': 'Tayyor fasad mahsulotlari', yevrozabor: 'Yevrozabor va skameykalar' },
+    tabs: { trotuar: 'Trotuar plitkasi', fasad: 'Fasad qoliplari', sutrang: 'Sutrang qoliplar 2027', 'fasad-mahsulot': 'Tayyor fasad mahsulotlari', yevrozabor: 'Yevrozabor va skameykalar' },
   },
   catalog: {
     found: 'ta model topildi',
