@@ -804,6 +804,10 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     flip tab: «Еврозаборы и скамейки». S02/S04/S07 nomi — `catalog-add-2026-12-02-z-skameyka.json` `patch` (slug o‘zgarmagan).
     Skameyka qolip rasmlari zavoddagi DSC00141–00153 dan rembg kesma (`skameyka/`), sahna — asl DSC surat; Klassik rasmi va Panjara sahnasi o‘zgarmagan.
   - Katalog: `scripts/pdf/yevrozabor-2026-12-01.py <web|max>` (A4 yotiq, 21 bet; yevrozabor 10 + skameyka 6). Model raqami («№») va «2026» yo‘q.
+- **Tayyor skameyka va urnalar (2026-12-14, egasi)**: yevrozabor + skameyka PDF'iga 4 bet «Готовые скамейки и урны» (S-001…S-020,
+  U-001…U-004 — egasining narx jadvalidagi kodlar; narx yozilmaydi) — 22–25-betlar, «ЗАКАЗ» oxirida, jami 26 bet.
+  `scripts/pdf/skameyka-tayyor-2026-12-14.py` (rasmlar — egasining «SPS_24_unikal_model_HD» arxivi, repoda yo'q) → `qpdf --pages`
+  bilan eski 1–21 + yangi 4 + eski 22. Saytda bu mahsulotlar hali yo'q (faqat PDF).
 - **Sutrang qoliplar katalogi 2027 (2026-12-14, egasi)** — keep them:
   - `public/catalog/pdf/sps-sutrang-qoliplar-2027.pdf` (o'zbekcha, 60 bet, 55 qolip; Telegram nusxasi, linearized). Maket va manba
     sayt repozitoriysida yo'q (`sk/sps-katalog`: `data/make_data.py` → `build.py`). `CATALOG_PDFS` kaliti `sutrang`:
