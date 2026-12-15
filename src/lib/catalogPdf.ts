@@ -11,7 +11,7 @@ export const CATALOG_PDFS = [
   { key: 'fasad', file: '/catalog/pdf/sps-katalog-fasad.pdf?v=20261211a' },
   // 2026-12-14: «Sutrang qoliplar katalogi 2027» (o'zbekcha, 60 bet, 55 qolip; maket va manba — sayt repozitoriysidan tashqarida,
   // `sk/sps-katalog`). Fasad bo'limlarida o'zbek tilida shu ochiladi, ru/en da — ruscha `fasad` (ikkalasi ham tablarda).
-  { key: 'sutrang', file: '/catalog/pdf/sps-sutrang-qoliplar-2027.pdf?v=20261215f' },
+  { key: 'sutrang', file: '/catalog/pdf/sps-sutrang-qoliplar-2027.pdf?v=20261215g' },
   // Tayyor fasad mahsulotlari (bosma "FASAD MAHSULOT" 2027, 104 bet) — faqat /ready sahifalarida
   { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261209b' },
   // 2026-12-01: yevrozabor qoliplari (A4 yotiq, zavoddagi asl qolip suratlari + qolip relyefidan qurilgan seksiya).
