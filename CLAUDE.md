@@ -876,8 +876,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     ko‘rsatilmaydi — `node scripts/gen-3d-photos.mjs` (QR sahifa galereyasi va posterini ham shu tozalaydi).
   - Tashqi 3D pipeline bu sahifalarni/modellarni qayta eksport qilsa: `npm run 3d:fasad && node scripts/gen-3d-photos.mjs`.
   - Zabor, skameyka, dekor (`z*`, `s*`, `d*`) 3D modellari hali eski paketda (aniq xarita yo‘q).
-  - Ochiq: telefonda (tik ekran) model-viewer kadri modelni chetidan kesadi (`camera-orbit … 72%`) — eski holat, barcha
-    3D sahifalarga taalluqli; o‘zgartirilmagan.
+  - **Telefonda model kadrdan chiqmaydi (2026-12-23, `tests/fit3d.test.js`)**: `camera-orbit … 72%` keng ekran uchun tanlangan — tor (tik)
+    ekranda uzun mahsulot (karniz, pilyastra, yevrozabor) ikki chetidan kesilardi. `public/3d/assets/mv-fit.js` model yuklangach kamera
+    masofasini modelning istalgan aylanish burchagida sig‘adigan qilib oshiradi (eni/bo‘yi ≥ 1.25 bo‘lsa hech narsa o‘zgarmaydi).
+    QR sahifalarga `npm run 3d:fit` (`scripts/3d/fit-viewer.mjs`, idempotent) ulaydi, sayt komponenti (`Model3D.tsx`) ham shu faylni
+    yuklaydi. Tashqi pipeline sahifalarni qayta eksport qilsa: `npm run 3d:dark && npm run 3d:tering && npm run 3d:fit`. Fayl mazmuni
+    o‘zgarsa `FIT_VERSION` (va `Model3D.tsx` dagi `?v=`) ni oshiring — `/3d/*` 7 kun keshlanadi.
 - **Eng yuqori sifat — sayt rasmlari va PDF (2026-12-07, egasi: «hammasi eng tiniq»)** — keep them:
   - **ImageMagick 6.9.12-98 WebP yozishda `-quality` ni e'tiborsiz qoldiradi** (har doim libwebp standarti 75; JPEG'da
     ishlaydi). Shuning uchun 2026-11-25 dagi «sahna q92» ham, «kesma q82» ham aslida **q75** edi (fayl hajmi Pillow q75 bilan
