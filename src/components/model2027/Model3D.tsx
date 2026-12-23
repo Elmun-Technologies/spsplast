@@ -48,7 +48,7 @@ export function Model3D({ slug, lang }: { slug: string; lang: Locale }) {
       // Tor (telefon) ekranda uzun mahsulot kadrdan chiqib ketmasin — /3d/assets/mv-fit.js (QR sahifalar bilan bitta kod).
       if (!document.querySelector('script[data-sps-fit]')) {
         const f = document.createElement('script');
-        f.src = '/3d/assets/mv-fit.js?v=1';
+        f.src = '/3d/assets/mv-fit.js?v=2';
         f.async = true;
         f.dataset.spsFit = '1';
         document.head.appendChild(f);

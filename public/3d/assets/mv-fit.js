@@ -2,7 +2,8 @@
  * model-viewer `camera-orbit="25deg 62deg 72%"` keng ekran uchun tanlangan: tor ekranda uzun mahsulot
  * (karniz, pilyastra, yevrozabor) ikki chetidan kesilib qolardi. Bu skript model yuklangach kamera
  * masofasini model aylanishining istalgan burchagida kadrga sig'adigan qilib oshiradi.
- * Keng ekranda (eni/bo'yi >= 1.25) hech narsa o'zgarmaydi. */
+ * Keng ekranda ham ishlaydi: baland «terilgan» devor (fasad dekor, yevrozabor) tepa-pastdan kesilardi.
+ * Kadrga 90% dan kam joy egallaydigan model uchun hech narsa o'zgarmaydi (masofa faqat oshiriladi). */
 (function () {
   var TH = 25 * Math.PI / 180, PH = 62 * Math.PI / 180, BASE = '25deg 62deg 72%', M = 0.9;
   var d = [Math.sin(PH) * Math.sin(TH), Math.cos(PH), Math.sin(PH) * Math.cos(TH)];
@@ -15,7 +16,6 @@
       mv.cameraOrbit = BASE;
       mv.jumpCameraToGoal();
       var a = b.width / b.height;
-      if (a >= 1.25) return;
       var R0 = mv.getCameraOrbit().radius, s = mv.getDimensions(), c = mv.getBoundingBoxCenter(), t = mv.getCameraTarget();
       var tv = Math.tan(mv.getFieldOfView() * Math.PI / 360), th = tv * a, R = R0;
       var o = [c.x - t.x, c.y - t.y, c.z - t.z];
