@@ -112,6 +112,14 @@ const nextConfig = {
         headers: [{ key: 'Cache-Control', value: 'public, max-age=3600, stale-while-revalidate=604800' }],
       },
       {
+        // PDF kataloglar (35–95 MB) siqilmasin: Traefik `compress` ularni yo'l-yo'lakay gzip/br qilardi —
+        // foyda ~3%, lekin javobda Content-Length yo'qoladi va pdf.js Range bilan bo'laklab yuklay olmaydi:
+        // varaqlagich birinchi betni ko'rsatish uchun butun faylni kutardi (95 MB). `Content-Encoding`
+        // sarlavhasi qo'yilgan javobni Traefik siqmaydi, `identity` = «siqilmagan».
+        source: '/catalog/pdf/(.*)',
+        headers: [{ key: 'Content-Encoding', value: 'identity' }],
+      },
+      {
         source: '/images/(.*)',
         headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=604800' }],
       },

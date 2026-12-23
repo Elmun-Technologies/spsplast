@@ -7,17 +7,17 @@ import type { Locale } from '@/lib/i18n';
  * Trotuar fayli eski nom bilan qoldi — tashqi havolalar uzilmasin.
  */
 export const CATALOG_PDFS = [
-  { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261207m' },
-  { key: 'fasad', file: '/catalog/pdf/sps-katalog-fasad.pdf?v=20261211a' },
+  { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261223a' },
+  { key: 'fasad', file: '/catalog/pdf/sps-katalog-fasad.pdf?v=20261223a' },
   // «Fasad dekori uchun qoliplar 2027» (sutrang, o'zbekcha; 2026-12-23 dan 78 bet, 87 qolip — avval 60 bet; maket va manba — sayt
   // repozitoriysidan tashqarida). Fasad bo'limlarida o'zbek tilida shu ochiladi, ru/en da — ruscha `fasad` (ikkalasi ham tablarda).
-  { key: 'sutrang', file: '/catalog/pdf/sps-sutrang-qoliplar-2027.pdf?v=20261223b' },
+  { key: 'sutrang', file: '/catalog/pdf/sps-sutrang-qoliplar-2027.pdf?v=20261223c' },
   // Tayyor fasad mahsulotlari (bosma "FASAD MAHSULOT" 2027, 104 bet) — faqat /ready sahifalarida
-  { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261209b' },
+  { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261223a' },
   // 2026-12-01: yevrozabor qoliplari (A4 yotiq, zavoddagi asl qolip suratlari + qolip relyefidan qurilgan seksiya).
   // 2026-12-02, egasi: alohida skameyka katalogi yo'q — skameyka qoliplari ham shu katalogda (eski
   // sps-katalog-skameyka.pdf o'chirildi, 301 -> shu fayl: scripts/extract/build_redirects_2027.py).
-  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261214a' },
+  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261223a' },
 ] as const;
 
 export type CatalogKey = (typeof CATALOG_PDFS)[number]['key'];
