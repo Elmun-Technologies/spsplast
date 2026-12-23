@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 
 const PUB3D = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../public/3d');
 const CHECK = process.argv.includes('--check');
-export const FIT_VERSION = '1';
+export const FIT_VERSION = '2';
 const MV = '<script type="module" src="/3d/assets/model-viewer.min.js"></script>';
 const TAG_RE = /\n?<script src="\/3d\/assets\/mv-fit\.js\?v=[^"]*" defer><\/script>/g;
 export const tag = () => `\n<script src="/3d/assets/mv-fit.js?v=${FIT_VERSION}" defer></script>`;

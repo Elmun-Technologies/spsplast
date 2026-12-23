@@ -25,9 +25,10 @@ test('3D sahifalar: har bir model-viewer sahifasiga mv-fit.js ulangan (`npm run 
   assert.ok(n > 150, `kutilgandan kam 3D sahifa: ${n}`);
 });
 
-test('mv-fit.js: keng ekranda ko‘rinish o‘zgarmaydi, tor ekranda masofa oshadi; sayt komponenti ham shu faylni ishlatadi', () => {
+test('mv-fit.js: masofa faqat oshadi (sig‘ib turgan model o‘zgarmaydi); sayt komponenti ham shu faylni ishlatadi', () => {
   const js = fs.readFileSync(path.join(PUB3D, 'assets/mv-fit.js'), 'utf8');
-  assert.match(js, /a >= 1\.25\) return/, 'keng ekran uchun chiqish sharti yo‘q');
+  assert.doesNotMatch(js, /a >= 1\.25\) return/, 'fit keng ekranda ham ishlashi kerak (baland «terilgan» modellar kesilardi)');
+  assert.match(js, /R > R0 \* 1\.01/, 'masofa faqat oshirilishi kerak — sig‘ib turgan model o‘zgarmaydi');
   assert.match(js, /25deg 62deg 72%/, 'asosiy kamera burchagi sahifalardagi bilan bir xil bo‘lishi kerak');
   const m3d = fs.readFileSync(path.join(ROOT, 'src/components/model2027/Model3D.tsx'), 'utf8');
   assert.ok(m3d.includes(`/3d/assets/mv-fit.js?v=${FIT_VERSION}`), 'Model3D.tsx mv-fit.js ni yuklamaydi yoki versiyasi boshqa');
