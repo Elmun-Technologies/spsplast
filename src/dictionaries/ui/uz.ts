@@ -116,7 +116,7 @@ export const uz = {
     loading: 'Katalog yuklanmoqda…',
     error: 'Varaqlagich ochilmadi. PDF’ni yuklab oling:',
     hint: 'Burchakdan torting yoki o‘q tugmalarini bosing',
-    note: 'Kataloglar rus tilida.',
+    note: 'Sutrang qoliplar katalogi o‘zbek tilida, qolganlari rus tilida.',
     tabs: { trotuar: 'Trotuar plitkasi', fasad: 'Fasad qoliplari', sutrang: 'Sutrang qoliplar 2027', 'fasad-mahsulot': 'Tayyor fasad mahsulotlari', yevrozabor: 'Yevrozabor va skameykalar' },
   },
   catalog: {

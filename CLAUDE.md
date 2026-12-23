@@ -812,6 +812,16 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - `public/catalog/pdf/sps-sutrang-qoliplar-2027.pdf` (o'zbekcha, 60 bet, 55 qolip; Telegram nusxasi, linearized). Maket va manba
     sayt repozitoriysida yo'q (`sk/sps-katalog`: `data/make_data.py` → `build.py`). `CATALOG_PDFS` kaliti `sutrang`:
     fasad / termopanel / fasad dekor bo'limida **uz** tilida shu ochiladi, ru/en da — ruscha `fasad` (`catalogKeyForSection(sec, lang)`).
+  - **2026-12-23: yangi nashr — 78 bet, 87 qolip** («Fasad dekori uchun qoliplar. Katalog 2027»; fayl nomi eski, `?v=20261223b`).
+    Bir xil shakldagi, faqat o'lchami boshqa qoliplar bitta betda; juft qoliplar birga; «3D maket» belgisi (21 bet) — fasad sahnasi
+    3D da qurilgan betlar. Qolip rasmi iloji boricha egasining surati (egasi, 2026-12-23: «qoliplar tabiiy bo'lsin, yo'qlarini generatsiya»);
+    qolipning o'zi 3D model bo'lgan betlar 10 ta («Qolip · 3D»: Q-53, Q-54/71, Q-61, 62, 63, 66, 67, 68, Q-73, Q-81) — surat kelsa almashtiring. Veb nusxa: `compress_catalog.py --max 2000 --q 82 --ss 0 --recompress` (93 MiB — **chegaraga yaqin**,
+    bet qo'shilsa `--q` ni pasaytiring). Pilyastra betlari (Q-53, Q-71/Q-54): natija — mijozning mahsulot katalogi PDF'idagi sahnaning o'zi
+    (PL-016 83-bet 1726×2480, PL-005 73-bet 1640×2356; `pdfimages` bilan olinadi — sayt `r_04.jpg` dan tiniqroq), mahsulot rasmi —
+    mijozning o'z renderi (Drive «tayyor render / karnizla»). Bu betlarga o'z 3D fasadimizni qo'ymang (egasi rad etdi). Q-61…Q-95 kodlari va Q-01 / Q-40 o'lchamlari egasi tasdig'ini kutmoqda — sayt kartochkalariga
+    ko'chirilmadi. Dekor (FSD) betlarida egasining o'z sahnasi va studiya renderi — 3D render bilan almashtirmang (egasi rad etdi). **Diqqat**: FSD-001/002/007/009/011/013/015 xaritalarida
+    chetda baland devor bor — STL qolipdan olingan, mahsulot relyefi shu xaritaning teskarisi va ko'zgusi (`gen3d_fasad.py` buni hisobga
+    olmaydi — saytdagi 3D mahsulot shu kodlarda teskari bo'lishi mumkin, tekshirish kerak). Q-04, 08, 21, 22, 29, 30, 34, 37, 41, 56 o'lchamlari noma'lum («so'rov bo'yicha»).
   - 15 ta qolip rasmi sutrang suratiga almashtirildi (fayl nomi o'zgarmagan → baza sync kerak emas): TP-001/003/004/007/008/009/012,
     FSD-001/002, NL-001, PL-006/007/008, KPL-006, SL-002 — faqat katalog bilan TASDIQLANGAN juftlar. WebP to'g'ridan-to'g'ri yozilgan
     (1200², 86% to'ldirish); `termopanel-tp-012-…-mold-a.webp` pipeline fayli — manba/niqob o'zgarsa `models:images` uni qayta yozadi.
