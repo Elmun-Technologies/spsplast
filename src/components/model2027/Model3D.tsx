@@ -45,6 +45,14 @@ export function Model3D({ slug, lang }: { slug: string; lang: Locale }) {
         s.src = '/3d/assets/model-viewer.min.js';
         document.head.appendChild(s);
       }
+      // Tor (telefon) ekranda uzun mahsulot kadrdan chiqib ketmasin — /3d/assets/mv-fit.js (QR sahifalar bilan bitta kod).
+      if (!document.querySelector('script[data-sps-fit]')) {
+        const f = document.createElement('script');
+        f.src = '/3d/assets/mv-fit.js?v=1';
+        f.async = true;
+        f.dataset.spsFit = '1';
+        document.head.appendChild(f);
+      }
       setOn(true);
     };
     if (!('IntersectionObserver' in window)) return start();
@@ -83,6 +91,9 @@ export function Model3D({ slug, lang }: { slug: string; lang: Locale }) {
             {on && (
               <MV
                 key={tab}
+                ref={(el: HTMLElement | null) => {
+                  if (el) (window as unknown as { spsFit?: (m: HTMLElement) => void }).spsFit?.(el);
+                }}
                 src={`${base}/${tab}.glb`}
                 poster={tab === 'qolip' && e.poster ? `${base}/qolip_tik.jpg` : undefined}
                 camera-controls=""
