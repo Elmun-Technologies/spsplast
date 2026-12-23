@@ -7,6 +7,8 @@
 > - Admin: 2 ta admin akkaunt; parol unutilsa `npm run admin:reset -- --email E` (Coolify terminali).
 > - Ochiq: Coolify paneli HTTP'da (`COOLIFY_URL`) — DNS'da `coolify.spsplast.uz` tayyor bo'lgach HTTPS'ga ko'chirish;
 >   PR #81 (tayyor mahsulotlar) va #78 (Dockerfile/standalone, konflikt bor) egasi qarorini kutmoqda; `dekor` bo'limida 0 model.
+> - **2026-12-23**: sutrang fasad qoliplari katalogi yangi nashr — 78 bet, 87 qolip (`?c=sutrang`, uz fasad bo'limlarida ochiladi). Mahsulot
+>   kartochkalari o'zgarmagan: Q-61…Q-95 kodlari tasdiqlanmaguncha. Tafsilot: `CLAUDE.md` → "Sutrang qoliplar katalogi 2027".
 > - **2026-11-29**: fasad katalogi sayt bilan tenglashtirildi — sahnalar (53 ta, bosma katalogdagi bilan bir xil manba, 2600 px gacha),
 >   37 ta qolip haqiqiy suratdan, 27 ta qolip arxiv + 301, fasad PDF 72 bet (saytda vektor 43 MB). **3D ko'rinish**: 53 ta fasad /
 >   termopanel / dekor modeli egasining STL/AutoCAD manbasidan qayta yasaldi (`npm run 3d:fasad`, `scripts/3d/fasad/README.md`),
