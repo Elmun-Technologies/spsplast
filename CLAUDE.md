@@ -812,7 +812,7 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - `public/catalog/pdf/sps-sutrang-qoliplar-2027.pdf` (o'zbekcha, 60 bet, 55 qolip; Telegram nusxasi, linearized). Maket va manba
     sayt repozitoriysida yo'q (`sk/sps-katalog`: `data/make_data.py` → `build.py`). `CATALOG_PDFS` kaliti `sutrang`:
     fasad / termopanel / fasad dekor bo'limida **uz** tilida shu ochiladi, ru/en da — ruscha `fasad` (`catalogKeyForSection(sec, lang)`).
-  - **2026-12-23: yangi nashr — 78 bet, 87 qolip** («Fasad dekori uchun qoliplar. Katalog 2027»; fayl nomi eski, `?v=20261223b`).
+  - **2026-12-23: yangi nashr — 78 bet, 87 qolip** («Fasad dekori uchun qoliplar. Katalog 2027»; fayl nomi eski, `?v=20261223c`).
     Bir xil shakldagi, faqat o'lchami boshqa qoliplar bitta betda; juft qoliplar birga; «3D maket» belgisi (21 bet) — fasad sahnasi
     3D da qurilgan betlar. Qolip rasmi iloji boricha egasining surati (egasi, 2026-12-23: «qoliplar tabiiy bo'lsin, yo'qlarini generatsiya»);
     qolipning o'zi 3D model bo'lgan betlar 10 ta («Qolip · 3D»: Q-53, Q-54/71, Q-61, 62, 63, 66, 67, 68, Q-73, Q-81) — surat kelsa almashtiring. Veb nusxa: `compress_catalog.py --max 2000 --q 82 --ss 0 --recompress` (93 MiB — **chegaraga yaqin**,
@@ -1319,6 +1319,17 @@ dashboard, content/global, launch) and the full gap analysis: **`docs/ROADMAP-20
 - **Og'irlik byudjeti.** Sahifa boshiga zamonaviy JS+CSS gzip ~170 KB (`nomodule` polyfill
   39 KB bundan tashqari). Yangi kutubxona qo'shishdan oldin auditni ishga tushiring —
   200 KB dan oshsa ogohlantirish chiqadi.
+- **PDF varaqlagich tez ochiladi (2026-12-23, `tests/pdfRange.test.js`)** — keep them:
+  - **Sabab 1**: Coolify'dagi Traefik `compress` PDF'ni yo'l-yo'lakay gzip/br qilardi (foyda ~3%) — javobda `Content-Length` yo'qolib,
+    pdf.js Range bilan bo'laklab yuklay olmasdi: «Sahifa 1 / 78» chiqishi uchun butun fayl (95 MB) kutilardi (ofis internetida 24 s,
+    4 Mbit/s da 3 daqiqadan ko'p). `next.config.js`: `/catalog/pdf/(.*)` → `Content-Encoding: identity` — Traefik bunday javobni siqmaydi
+    (lokal Traefik 3.3 da tekshirilgan). Bu qoidani olib tashlamang; yangi katta statik fayl turi qo'shilsa shu usul.
+  - **Sabab 2**: pdf.js hujjatni ochishda oxirgi betni tekshiradi va tekis bet daraxtida hamma bet lug'atini birma-bir o'qiydi.
+    Linearizatsiyalangan faylda ular butun fayl bo'ylab sochilgan (har bet = alohida so'rov, 78 betda ~15 s). Shuning uchun saytdagi
+    PDF'lar **linearizatsiyasiz, obyekt oqimlari bilan** saqlanadi (`qpdf --object-streams=generate`; `compress_catalog.py` endi shunday
+    yozadi) — bet lug'atlari bir joyda, hujjat ~3 s da ochiladi (4 Mbit/s, 5 katalogda o'lchangan). `qpdf --linearize` ISHLATMANG
+    (ilgarigi qaydlarda «linearized» deyilgan — eskirgan). Rasmlar qayta kodlanmagan: betlar piksel-ma-piksel va matn bir xil.
+  - PDF almashtirilsa `src/lib/catalogPdf.ts` dagi `?v=` ni oshiring (`/catalog/*` 1 soat + SWR 7 kun keshlanadi).
 - **3D sahifalar: qora fon + lotok (2026-11-16)** — `npm run 3d:dark` (`scripts/3d/dark-viewer.mjs`) barcha `public/3d/<id>/index.html`
   dagi och bej `model-viewer` fonini qoraga almashtiradi (oq/och mahsulot qo'shilib ketardi); tashqi pipeline sahifani qayta eksport
   qilsa qayta ishga tushiring (`tests/tering3d.test.js` tekshiradi). "Соберите сами": plitka turlari uchun **lotok** (`.tr`/`.tc`) —

@@ -8,7 +8,9 @@ q97 → q90 (4:4:4). GitHub bitta faylga 100 MB dan ko'p qabul qilmaydi — MAX 
 
 Bosma katalog (150–200 MB, 300 dpi) saytda varaqlash uchun og'ir. A4 yotiq sahifa ekranda ~1400 px bo'ladi,
 shuning uchun rasmning uzun tomoni `--max` px gacha tushiriladi. Shaffoflik niqobi (SMask) ham shu o'lchamga.
-Natija `qpdf --linearize` bilan (varaqlagich sahifalarni Range so'rovlari bilan bo'laklab oladi).
+Natija linearizatsiyaSIZ, obyekt oqimlari bilan (`qpdf --object-streams=generate`): varaqlagich (pdf.js) hujjatni
+ochishda oxirgi betgacha barcha bet lug'atlarini o'qiydi — linearizatsiyalangan faylda ular butun fayl bo'ylab
+sochilgan (har bet uchun alohida Range so'rovi, 78 betda ~15 s), obyekt oqimlarida esa bir joyda (~3 s).
 """
 import argparse
 import io
@@ -101,7 +103,7 @@ def main():
     tmp = a.dst + '.tmp.pdf'
     pdf.remove_unreferenced_resources()
     pdf.save(tmp, compress_streams=True, object_stream_mode=pikepdf.ObjectStreamMode.generate)
-    subprocess.run(['qpdf', '--linearize', tmp, a.dst], check=True)
+    subprocess.run(['qpdf', '--object-streams=generate', tmp, a.dst], check=True)
     subprocess.run(['rm', '-f', tmp], check=True)
     print(f'{n} ta rasm kichraytirildi → {a.dst}')
 
