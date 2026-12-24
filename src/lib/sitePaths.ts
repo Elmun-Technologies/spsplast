@@ -30,6 +30,7 @@ export type SitePath = { path: string; kind: PathKind; label: string; priority: 
 const FIXED: { path: string; label: string; priority: number; changeFrequency: ChangeFrequency }[] = [
   { path: '', label: 'Bosh sahifa', priority: 1, changeFrequency: 'weekly' },
   { path: '/catalog', label: 'Katalog', priority: 0.9, changeFrequency: 'weekly' },
+  { path: '/facade-builder', label: 'Fasad konstruktori', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/partners', label: 'Ulgurji va hamkorlik', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/production', label: 'Ishlab chiqarish va eksport', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/contact', label: 'Kontakt', priority: 0.6, changeFrequency: 'monthly' },

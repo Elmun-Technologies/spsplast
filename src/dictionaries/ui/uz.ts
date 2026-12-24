@@ -40,6 +40,7 @@ export const uz = {
     contact: 'Kontakt',
   },
   menu: {
+    builder: 'Fasadni o‘zingiz tering',
     sales: "Savdo bo‘limi",
     telegram: 'Telegram',
     whatsapp: 'WhatsApp',
@@ -50,6 +51,7 @@ export const uz = {
     productionExport: 'Ishlab chiqarish va eksport',
   },
   footer: {
+    builder: 'Fasadni o‘zingiz tering',
     ctaTitle: 'Miqdor va narxni menejer hisoblab beradi',
     about: "Trotuar plitkasi, fasad, zabor va dekor elementlari uchun plastik qoliplar. Toshkent, O‘zbekiston.",
     catalog: 'Katalog',
@@ -116,8 +118,8 @@ export const uz = {
     loading: 'Katalog yuklanmoqda…',
     error: 'Varaqlagich ochilmadi. PDF’ni yuklab oling:',
     hint: 'Burchakdan torting yoki o‘q tugmalarini bosing',
-    note: 'Sutrang qoliplar katalogi o‘zbek tilida, qolganlari rus tilida.',
-    tabs: { trotuar: 'Trotuar plitkasi', fasad: 'Fasad qoliplari', sutrang: 'Sutrang qoliplar 2027', 'fasad-mahsulot': 'Tayyor fasad mahsulotlari', yevrozabor: 'Yevrozabor va skameykalar' },
+    note: 'Fasad dekori qoliplari katalogi o‘zbek tilida, qolganlari rus tilida.',
+    tabs: { trotuar: 'Trotuar plitkasi', fasad: 'Fasad qoliplari', sutrang: 'Fasad dekori qoliplari', 'fasad-mahsulot': 'Tayyor fasad mahsulotlari', yevrozabor: 'Yevrozabor va skameykalar' },
   },
   catalog: {
     found: 'ta model topildi',

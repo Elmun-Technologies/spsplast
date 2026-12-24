@@ -39,6 +39,7 @@ export const en: UiDictionary = {
     contact: 'Contact',
   },
   menu: {
+    builder: 'Build your own facade',
     sales: 'Sales department',
     telegram: 'Telegram',
     whatsapp: 'WhatsApp',
@@ -48,6 +49,7 @@ export const en: UiDictionary = {
     productionExport: 'Production & export',
   },
   footer: {
+    builder: 'Build your own facade',
     ctaTitle: 'A manager will calculate the quantity and price',
     about: 'Plastic molds for paving slabs, facade, fence and decor elements. Tashkent, Uzbekistan.',
     catalog: 'Catalog',
@@ -113,7 +115,7 @@ export const en: UiDictionary = {
     error: 'Could not open the flipbook. Download the PDF instead:',
     hint: 'Drag a corner or use the arrow keys',
     note: 'Catalogues are in Russian.',
-    tabs: { trotuar: 'Paving tiles', fasad: 'Facade molds', sutrang: 'Milk-white molds 2027 (Uzbek)', 'fasad-mahsulot': 'Ready facade products', yevrozabor: 'Euro fences and benches' },
+    tabs: { trotuar: 'Paving tiles', fasad: 'Facade molds', sutrang: 'Facade decor molds (Uzbek)', 'fasad-mahsulot': 'Ready facade products', yevrozabor: 'Euro fences and benches' },
   },
   catalog: {
     found: 'models found',

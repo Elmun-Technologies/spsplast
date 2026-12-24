@@ -74,6 +74,7 @@ export function SiteFooter({ lang }: { lang: Locale }) {
             <a href={`/${lang}/production#eksport`}>{t.footer.export}</a>
             <a href={`/${lang}/partners`}>{t.footer.partners}</a>
             <a href={`/${lang}/partners#faq`}>{t.footer.faq}</a>
+            <a href={`/${lang}/facade-builder`}>{t.footer.builder}</a>
             <a href={flipHref(lang)}>{t.footer.pdf}</a>
           </div>
           <div className="ft-col">

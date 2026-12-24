@@ -828,6 +828,21 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Taxminiy juftlar (karniz, kapitel, pilyastra — ~28 ta) saytga qo'yilmadi: ichki en/chuqurlik o'lchanmaguncha kod aniq emas.
   - TP-010: egasining bukletida nomi «25×50 Билайн», rasmi g'ovak faktura — ochiq savol. KRN-004 kodi bukletda ikki mahsulotda.
   - SL-003 qolipi = Q-56 (ko'p pog'onali ramka; saytdagi SL-003 rasmi — egasining o'z surati), Q-29 emas.
+- **Fasad konstruktori («Lego») va katalog QR'lari (2026-12-25, egasi; `tests/fasadLego.test.js`)** — keep them:
+  - `/{lang}/facade-builder` — 3D uy devoriga SPS mahsulotlarini terish: devor (termopanel/bilayn), dekor, pilyastra, kapitel, karniz, deraza (yon + tepa/ost),
+    sokol. Kod: `src/components/lego/` — `pieces.ts` (82 detal, o'lchamlar katalogdan), `layout.ts` (devor sxemasi, sof hisob, testlanadi), `engine.ts`
+    (three.js, faqat dynamic import), `FacadeBuilder.tsx` (UI), `text.ts` (3 til), `links.ts` (server: detal → sayt sahifasi).
+  - Detallar `public/3d/fasad-lego/` — `npm run 3d:lego` (`scripts/3d/fasad-lego/gen.py`: `public/3d/<id>/mahsulot.glb` → yengil shakl + 1 mm/px relyef
+    normali; profil — aniq ekstruziya). Fayl mazmuni o'zgarsa `engine.ts` dagi `V` (`?v=`) ni oshiring. 6 ta qolipning 3D paketi yo'q (g'ovak-ramkali,
+    g'ovak-tarqoq, donador-tokchali, tishli-karniz, sokol-bir, sokol-ikki) — surat va chizmaga qarab `gen.py` da modellangan; `size: null` = o'lcham egasidan kutilmoqda.
+  - **Bosma katalogdagi QR'lar `https://spsplast.uz/q/<kod>` ga olib boradi** (`src/app/q/[id]/route.ts`, 307). Kitob bosilgach o'zgartirib bo'lmaydi: `/q/` qoidasini va
+    `pieces.ts` dagi `id` larni O'CHIRMANG / nomini almashtirmang (test ro'yxati bor). Noma'lum kod — konstruktor odatiy holatda ochiladi.
+  - Eski bosma kataloglar QR'i `/3d/<id>` ni ochadi — fasad sahifalarida «Собрать на фасаде дома» tugmasi (`npm run 3d:lego-link`, idempotent; tashqi pipeline qayta eksport qilsa ishga tushiring).
+  - Telefonda uy tepada qotib turadi (`.lg-stage` sticky, `.lg` da `overflow: clip` — `hidden` sticky'ni buzadi); `touch-action: pan-y` — sahifa aylanadi.
+  - KPL-007 = 125×200, KPL-008 = 125×350 (eski bukletdagi 400×1200 / 500×1200 xato edi) — `catalog-add-2026-12-25-z-kapitel.json`.
+- **Fasad dekori katalogi — yangi nashr (2026-12-25, egasi)**: `sps-fasad-dekori-qoliplari.pdf` (81 bet, `?c=sutrang`; eski `sps-sutrang-qoliplar-2027.pdf` dan 301):
+  bo'limlarga ajratilgan, Q-kodlarsiz, yilsiz («2027» yozilmaydi), har qolip betida QR. Veb nusxa: `compress_catalog.py --max 2400 --q 88 --ss 0 --recompress --flate`
+  (65 MB); bosma asl nusxa (134 MB, 3 mm vylet) repoda yo'q — egasida.
 - **Trotuar PDF (veb nusxa) qo'lda yangilangan (2026-11-24)**: 7-bet (№004 Girih) — qolip va sahna rasmlari PDF ichida almashtirilgan (pikepdf,
   obyektlar 93/100; qolip `Multiply` bilan qo'yiladi — oq fonli JPEG kerak); 19-bet — yangi "Терраццо №2 · №3" (**№016**, novinkalar bo'limi oxirida, HTML → Chromium PDF, Inter).
   Undan keyingi 105 model **qayta raqamlangan** (Монако №016 → №017 … Вегас 2 №120 → №121) va bet raqamlari +1: eski raqam matni kontent oqimidan
