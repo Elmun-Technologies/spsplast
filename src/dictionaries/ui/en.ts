@@ -39,6 +39,8 @@ export const en: UiDictionary = {
     contact: 'Contact',
   },
   menu: {
+    /** Suzuvchi AI yordamchi tugmasi. */
+    assistant: 'Ask a question',
     builder: 'Build your own facade',
     sales: 'Sales department',
     telegram: 'Telegram',

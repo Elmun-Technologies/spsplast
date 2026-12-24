@@ -40,6 +40,8 @@ export const uz = {
     contact: 'Kontakt',
   },
   menu: {
+    /** Suzuvchi AI yordamchi tugmasi. */
+    assistant: 'Savol bering',
     builder: 'Fasadni o‘zingiz tering',
     sales: "Savdo bo‘limi",
     telegram: 'Telegram',

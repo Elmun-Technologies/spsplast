@@ -43,6 +43,7 @@
     "catalog:sync-2026-11-16": "node --experimental-strip-types scripts/catalog-sync.ts scripts/catalog-add-2026-11-16.json"
   },
   "dependencies": {
+    "@elevenlabs/client": "1.45.0",
     "drizzle-orm": "^0.45.4",
     "lucide-react": "^1.94.0",
     "next": "^16.5.3",

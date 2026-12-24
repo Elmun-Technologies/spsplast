@@ -843,6 +843,11 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Eski bosma kataloglar QR'i `/3d/<id>` ni ochadi — fasad sahifalarida «Собрать на фасаде дома» tugmasi (`npm run 3d:lego-link`, idempotent; tashqi pipeline qayta eksport qilsa ishga tushiring).
   - Telefonda uy tepada qotib turadi (`.lg-stage` sticky, `.lg` da `overflow: clip` — `hidden` sticky'ni buzadi); `touch-action: pan-y` — sahifa aylanadi.
   - KPL-007 = 125×200, KPL-008 = 125×350 (eski bukletdagi 400×1200 / 500×1200 xato edi) — `catalog-add-2026-12-25-z-kapitel.json`.
+- **AI yordamchi — yashil tugma (2026-12-25, egasi; `docs/ASSISTANT.md`, `tests/assistant.test.js`)** — keep them:
+  - `MessengerFab` → `AssistantFab` (kichik qobiq) → oyna birinchi bosishda, `@elevenlabs/client` birinchi savolda yuklanadi. Oyna `createPortal` bilan `body` da.
+  - Agent ID ochiq (maxfiy emas), himoya: ElevenLabs'dagi domen ro'yxati va kunlik chegara. API kalitni saytga QO'YMANG.
+  - Zayafkani agent o'zi yubormaydi — to'ldirilgan formani mijoz tekshirib yuboradi (ovozdan telefon xato eshitilishi mumkin).
+  - CSP: `connect-src` da `api.elevenlabs.io`; worklet'lar `public/vendor/elevenlabs/<versiya>` da (CDN emas); `Permissions-Policy: microphone=(self)`.
 - **Fasad dekori katalogi — yangi nashr (2026-12-25, egasi)**: `sps-fasad-dekori-qoliplari.pdf` (81 bet, `?c=sutrang`; eski `sps-sutrang-qoliplar-2027.pdf` dan 301):
   bo'limlarga ajratilgan, Q-kodlarsiz, yilsiz («2027» yozilmaydi), har qolip betida QR. Veb nusxa: `compress_catalog.py --max 2400 --q 88 --ss 0 --recompress --flate`
   (65 MB); bosma asl nusxa (134 MB, 3 mm vylet) repoda yo'q — egasida.

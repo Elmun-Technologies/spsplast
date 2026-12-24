@@ -54,7 +54,9 @@ test('3. WhatsApp: tayyor mahsulot sahifasi (bosh sahifa endi faqat tanlov ekran
   assert.match(read('src/components/site/SiteFooter.tsx'), /whatsappUrl/);
   assert.match(read('src/components/model2027/ModelClient.tsx'), /p\.model\.waAboutTemplate\.replace\(/);
   const css = read('src/app/globals.css');
-  assert.match(css, /body:has\(\.mbar\) \.wa-fab \{ display: none; \}/);
+  // 2026-12-25: tugma AI yordamchini ochadi va model sahifasida `.mbar` ustida turadi; oddiy WhatsApp varianti esa yashirin.
+  assert.match(css, /body:has\(\.mbar\) \.wa-fab--plain \{ display: none; \}/);
+  assert.match(css, /body:has\(\.mbar\) \.wa-fab \{ bottom:/);
 });
 
 test('4. CI: pipefail va yakuniy natija qadami', () => {

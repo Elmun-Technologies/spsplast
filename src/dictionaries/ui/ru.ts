@@ -39,6 +39,8 @@ export const ru: UiDictionary = {
     contact: 'Контакты',
   },
   menu: {
+    /** Suzuvchi AI yordamchi tugmasi. */
+    assistant: 'Задать вопрос',
     builder: 'Соберите фасад сами',
     sales: 'Отдел продаж',
     telegram: 'Telegram',
