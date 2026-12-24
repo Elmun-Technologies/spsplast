@@ -51,7 +51,8 @@ const leadSchema = z.object({
     .array(
       z.object({
         slug: z.string().trim().min(1).max(120),
-        code: z.string().trim().max(16).optional(),
+        // Kodsiz modellar (Altay va h.k.) formadan `code: null` bo'lib keladi — `.optional()` buni rad etardi.
+        code: z.string().trim().max(16).nullish(),
         m2: z.coerce.number().min(1).max(1_000_000).optional(),
       }),
     )

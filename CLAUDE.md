@@ -1229,6 +1229,7 @@ Audit-only devDependencies: `axe-core`, `jsdom` (no browser needed); browser che
 - Ichki havolalar statik string bo'lsa `next/link` ishlatilsin (eslint `no-html-link-for-pages`); dinamik `${lang}` havolalarda `<a>` qolishi mumkin.
 - Node testlari yuklaydigan modullar (`lib/pages.ts`, `lib/catalog2027.ts`, `lib/catalogFilters.ts`) nisbiy yo'l + `.ts` kengaytmasidan foydalanadi.
 - Analitika: ro'yxat/solishtirish voqealari `store/spsLists.ts` ichida, `generate_lead` esa `lib/leadSubmit.ts` da — chaqiruv joylarida takror kod yozilmaydi. Analitika ID'lari admin → Sozlamalar (yoki env), kodda qattiq yozish taqiqlangan (test).
+- **`/api/leads` `items[].code` — `.nullish()`** (2026-12-24): kodsiz modellar (327 tadan 60 tasi, masalan Altay) `code: null` yuboradi; `.optional()` ularning zayafkasini 400 `validation` bilan rad etardi va mijozga «Ism va telefon raqamini tekshiring» chiqardi. Test: `tests/leadsE2E.test.js`.
 - `/api/leads` xato kodlari: `bad_json`, `validation`, `bad_phone` (faqat telefon xato bo'lsa), `rate_limit` (429). Honeypot `website` to'la bo'lsa — soxta `ok`, Telegram yuborilmaydi.
 
 ## Stage Status (redesign)
