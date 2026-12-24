@@ -7,6 +7,7 @@ import { useRequestList } from '@/lib/store/spsLists';
 import { BY_ID, PIECES, type Cat } from './pieces.ts';
 import { CATS, DEFAULT_SEL, fitSel, type Sel } from './layout.ts';
 import { COLORS, TABS, TEXT } from './text';
+import { WALLS, WALL_BY_ID, type WallId } from './walls.ts';
 import type { Counts, Engine, Paint } from './engine';
 
 export type PieceLinks = Record<string, { href: string; slug: string; code: string | null; name: string }>;
@@ -24,6 +25,7 @@ export function FacadeBuilder({ lang, links }: { lang: Locale; links: PieceLinks
   const t = TEXT[lang];
   const [sel, setSel] = useState<Sel>(DEFAULT_SEL);
   const [cat, setCat] = useState<Cat>('wall');
+  const [wall, setWall] = useState<WallId>('gisht');
   const [paint, setPaint] = useState<Paint>(START_PAINT);
   const [counts, setCounts] = useState<Counts | null>(null);
   const [state, setState] = useState<'loading' | 'ready' | 'nogl' | 'load'>('loading');
@@ -49,14 +51,15 @@ export function FacadeBuilder({ lang, links }: { lang: Locale; links: PieceLinks
       eng.current = mount(view.current, {
         sel: start,
         paint: START_PAINT,
+        wall: 'gisht',
         active: c,
         onChange: setCounts,
         onPickCat: setCat,
         onFail: setState,
         onReady: () => {
           setState('ready');
-          // Bir nechta detal o'zi tushadi — qanday ishlashi ko'rinadi
-          for (let i = 0; i < (c === 'wall' ? 4 : 1); i++) eng.current?.placeNext(c);
+          // Bir qismi o'zi terilib ko'rsatadi: devor, yelim, panel
+          eng.current?.demo(c);
         },
       });
     }).catch(() => !dead && setState('load'));
@@ -167,6 +170,19 @@ export function FacadeBuilder({ lang, links }: { lang: Locale; links: PieceLinks
           {state !== 'ready' && <div className="lg-msg" role="status">{state === 'loading' ? t.loading : state === 'nogl' ? t.nogl : t.fail}</div>}
           <div className="lg-count" aria-live="polite">{t.count.replace('{n}', String(all.n)).replace('{t}', String(all.t))}</div>
         </div>
+        <div className="lg-walls">
+          <div role="radiogroup" aria-label={t.wall}>
+            {WALLS.map((w) => (
+              <button key={w.id} type="button" role="radio" aria-checked={wall === w.id} aria-label={w.name[lang]} title={w.name[lang]} onClick={() => {
+                setWall(w.id);
+                eng.current?.setWall(w.id);
+              }}>
+                <i style={{ backgroundImage: `url(/3d/fasad-lego/devor-${w.id}-k.webp)` }} />
+              </button>
+            ))}
+          </div>
+          <b key={wall}>{WALL_BY_ID[wall].name[lang]}</b>
+        </div>
         <div className="lg-tools">
           <button type="button" onClick={() => eng.current?.home()} aria-label={t.view} title={t.view}><House size={20} aria-hidden /></button>
           <button type="button" onClick={photo} aria-label={t.photo} title={t.photo}><Camera size={20} aria-hidden /></button>
@@ -236,6 +252,11 @@ export function FacadeBuilder({ lang, links }: { lang: Locale; links: PieceLinks
         </div>
       </div>
       <p className="muted lg-hint">{t.hint}</p>
+      <ol className="lg-steps" aria-label={t.steps}>
+        <li><b>{WALL_BY_ID[wall].name[lang]}</b><span>{WALL_BY_ID[wall].note[lang]}</span></li>
+        <li><b>{WALL_BY_ID[wall].glue === 'foam' ? t.foam : t.glue}</b><span>{WALL_BY_ID[wall].glue === 'foam' ? t.foamText : t.glueText}</span></li>
+        <li><b>{t.panel}</b><span>{t.panelText}</span></li>
+      </ol>
       <section className="lg-used" aria-labelledby="lg-used-h">
         <h2 id="lg-used-h">{t.usedTitle}</h2>
         {used.length === 0 ? (

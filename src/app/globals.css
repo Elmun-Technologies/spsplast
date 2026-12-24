@@ -1863,6 +1863,22 @@ html { scroll-padding-top: 164px; }
 .lg-count { position: absolute; left: 10px; top: 10px; z-index: 1; padding: 6px 12px; border-radius: var(--radius-pill); background: var(--surface); font: 600 13px/1.3 var(--font-sans); font-variant-numeric: tabular-nums; pointer-events: none; }
 .lg-tools { position: absolute; right: 10px; top: 10px; z-index: 2; display: flex; gap: 8px; }
 .lg-tools button { width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: var(--radius-btn); background: var(--surface); color: var(--ink); cursor: pointer; }
+.lg-walls { position: absolute; left: 10px; bottom: 10px; z-index: 2; max-width: calc(100% - 20px); display: flex; align-items: center; gap: 8px; padding: 2px 14px 2px 4px; border-radius: 12px; background: rgba(255, 255, 255, .94); }
+.lg-walls > div { display: flex; }
+.lg-walls button { width: 44px; height: 44px; padding: 5px; border: 0; background: none; cursor: pointer; }
+.lg-walls i { display: block; width: 34px; height: 34px; border-radius: 7px; background: center / cover; box-shadow: inset 0 0 0 1px rgba(21, 23, 26, .25); }
+.lg-walls button[aria-checked='true'] i { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--ink); }
+.lg-walls b { font: 600 13px/16px var(--font-sans); min-width: 0; }
+@media (max-width: 760px) {
+  .lg-walls { padding: 2px 4px; }
+  /* Tor ekranda nomi tanlanganda bir zum ustida chiqadi (to'liq nomi pastdagi qadamlarda ham bor) */
+  .lg-walls b { position: absolute; left: 0; bottom: calc(100% + 6px); padding: 6px 10px; border-radius: var(--radius-btn); background: var(--ink); color: var(--on-ink); white-space: nowrap; animation: lg-name 2.6s both; pointer-events: none; }
+}
+@keyframes lg-name { 0%, 80% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+.lg-steps { list-style: none; counter-reset: s; margin: var(--space-3) 0 0; padding: 0; display: grid; gap: var(--space-3); }
+.lg-steps li { counter-increment: s; position: relative; padding-left: 40px; display: flex; flex-direction: column; font-size: 15px; line-height: 22px; }
+.lg-steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: var(--ink); color: var(--on-ink); font: 600 14px/1 var(--font-sans); }
+.lg-steps span { color: var(--ink-muted); }
 .lg-side { min-width: 0; display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-3); }
 .lg-tabs { position: relative; display: flex; gap: 6px; overflow-x: auto; margin: -6px calc(var(--space-3) * -1) 0; padding: 6px var(--space-3) 0; scrollbar-width: none; }
 .lg-tabs::-webkit-scrollbar { display: none; }
@@ -1908,6 +1924,7 @@ html { scroll-padding-top: 164px; }
 }
 @media (min-width: 1000px) {
   .lg { grid-template-columns: minmax(0, 1fr) 372px; }
+  .lg-steps { grid-template-columns: repeat(3, 1fr); gap: var(--space-5); }
   .lg-view { height: min(72vh, 680px); }
   .lg-side { height: min(72vh, 680px); border-left: 1px solid var(--line); padding: var(--space-4); }
   .lg-tabs { display: grid; grid-template-columns: repeat(4, auto); overflow: visible; margin: 0; padding: 0; }

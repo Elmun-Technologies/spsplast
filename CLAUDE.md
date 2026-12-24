@@ -837,6 +837,9 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     g'ovak-tarqoq, donador-tokchali, tishli-karniz, sokol-bir, sokol-ikki) — surat va chizmaga qarab `gen.py` da modellangan; `size: null` = o'lcham egasidan kutilmoqda.
   - **Bosma katalogdagi QR'lar `https://spsplast.uz/q/<kod>` ga olib boradi** (`src/app/q/[id]/route.ts`, 307). Kitob bosilgach o'zgartirib bo'lmaydi: `/q/` qoidasini va
     `pieces.ts` dagi `id` larni O'CHIRMANG / nomini almashtirmang (test ro'yxati bor). Noma'lum kod — konstruktor odatiy holatda ochiladi.
+  - Devor asosi tanlanadi (`walls.ts`, katalog 3-betidagi 6 asos) va har detal tartib bilan o'rnatiladi: yupqa qatlam → yelim → panel (egasi, 2026-12-25).
+    Yelim — `engine.ts` da canvas niqob (`drawMask`), fakturalar Poly Haven (CC0) dan `scripts/3d/fasad-lego/walls.py`. Bo'sh joylar faqat hoshiya bilan
+    ko'rsatiladi — devorni bo'yab yopadigan to'la rang qaytarilmasin.
   - Eski bosma kataloglar QR'i `/3d/<id>` ni ochadi — fasad sahifalarida «Собрать на фасаде дома» tugmasi (`npm run 3d:lego-link`, idempotent; tashqi pipeline qayta eksport qilsa ishga tushiring).
   - Telefonda uy tepada qotib turadi (`.lg-stage` sticky, `.lg` da `overflow: clip` — `hidden` sticky'ni buzadi); `touch-action: pan-y` — sahifa aylanadi.
   - KPL-007 = 125×200, KPL-008 = 125×350 (eski bukletdagi 400×1200 / 500×1200 xato edi) — `catalog-add-2026-12-25-z-kapitel.json`.

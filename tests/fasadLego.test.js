@@ -86,3 +86,11 @@ test('5. three.js sahifa bilan birga yuklanmaydi; matnlarda narx va taqiqlangan 
     assert.strictEqual(patch(html, id), html, `${id}: \`npm run 3d:lego-link\``);
   }
 });
+
+test('6. Devor asoslari: olti xil devor va yelim fakturalari bor, yengil, uch tilda nomlangan', async () => {
+  const { WALLS } = await import(path.join(ROOT, 'src/components/lego/walls.ts'));
+  assert.deepStrictEqual(WALLS.map((w) => w.id).sort(), ['gisht', 'osb', 'penoblok', 'samon', 'shlakoblok', 'suvoq'], 'bosma katalog 3-betidagi olti asos');
+  const files = [...WALLS.flatMap((w) => [`devor-${w.id}`, `devor-${w.id}-n`, `devor-${w.id}-k`]), 'devor-yelim', 'devor-yelim-n'];
+  for (const f of files) assert.ok(fs.statSync(path.join(DIR, `${f}.webp`)).size < 260 * 1024, `${f} juda og‘ir`);
+  for (const w of WALLS) for (const l of ['uz', 'ru', 'en']) assert.ok(w.name[l] && w.note[l], `${w.id}: ${l} matni yo‘q`);
+});

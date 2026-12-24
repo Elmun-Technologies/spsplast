@@ -3,7 +3,7 @@
  * detallar (InstancedMesh), teginish/sudrash, animatsiya. Kadr faqat kerak bo'lganda chiziladi (bo'sh turganda batareya yemaydi).
  */
 import {
-  BoxGeometry, BufferAttribute, BufferGeometry, CanvasTexture, Color, DirectionalLight, Group, HemisphereLight, InstancedBufferAttribute,
+  BoxGeometry, BufferAttribute, BufferGeometry, CanvasTexture, Color, DoubleSide, DirectionalLight, Group, HemisphereLight, InstancedBufferAttribute,
   InstancedMesh, Matrix4, Mesh, MeshBasicMaterial, MeshStandardMaterial, NeutralToneMapping, PCFShadowMap,
   PerspectiveCamera, PlaneGeometry, PMREMGenerator, Quaternion, Raycaster, RepeatWrapping, Scene, SRGBColorSpace, Texture, TextureLoader, Vector2,
   Vector3, Vector4, WebGLRenderer, type Material, type WebGLProgramParametersWithUniforms,
@@ -13,12 +13,14 @@ import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { BY_ID, type Cat } from './pieces.ts';
 import { RELIEF } from './relief.generated.ts';
-import { CATS, FRAMED, H, W, layout, pick, type Layout, type Rect, type Sel, type Slot } from './layout.ts';
+import { WALL_BY_ID, type WallId } from './walls.ts';
+import { CATS, FRAMED, H, W, inRect, layout, pick, type Layout, type Rect, type Sel, type Slot } from './layout.ts';
 
 export type Counts = Record<Cat, { placed: number; total: number }>;
 export type Paint = Record<Cat, string>;
 type Part = { geo: BufferGeometry; n: Texture | null; c: Texture | null };
-type S = Slot & { on: boolean; t0: number; dir: 1 | -1 | 0 };
+/** `t0` — detal harakati boshlanishi; `g0`/`gd` — uning tagidagi qatlam (gruntovka + yelim) surtilishi. */
+type S = Slot & { on: boolean; t0: number; dir: 1 | -1 | 0; g0: number; gd: 1 | -1 | 0; coat: [number, number][]; glue: [number, number][] };
 type Batch = { cat: Cat; top: boolean; mesh: InstancedMesh; mat: MeshStandardMaterial; idx: number[] };
 
 const MM = 0.001;
@@ -27,12 +29,18 @@ const BASE = '/3d/fasad-lego';
 const Z: Record<Cat, number> = { wall: 0, decor: 0, pilaster: 0, capital: 2, cornice: 0, trim: 0, wincap: 4, lintel: 0, plinth: 60 };
 const GAP = 1.5; // mm — detallar orasidagi ingichka chok
 const DROP = 420;
+// Ish tartibi katalogdagidek: devorga yupqa qatlam, ustidan shpatel bilan yelim, keyin detal yopishadi
+const COAT = 300;
+const GLUE_AT = 170;
+const GLUE = 330;
+const LAG = 430;
+const MASK = 8; // yelim niqobi: 1 piksel = 8 mm
 const X90 = new Quaternion().setFromAxisAngle(new Vector3(1, 0, 0), Math.PI / 2);
 const HIDE = new Matrix4().makeScale(0, 0, 0).setPosition(0, -50, 0);
 
 export function mount(
   view: HTMLElement,
-  o: { sel: Sel; paint: Paint; active: Cat; onChange(c: Counts): void; onPickCat(c: Cat): void; onReady(): void; onFail(kind: 'nogl' | 'load'): void },
+  o: { sel: Sel; paint: Paint; wall: WallId; active: Cat; onChange(c: Counts): void; onPickCat(c: Cat): void; onReady(): void; onFail(kind: 'nogl' | 'load'): void },
 ) {
   let renderer: WebGLRenderer;
   try {
@@ -47,6 +55,7 @@ export function mount(
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = PCFShadowMap;
   renderer.shadowMap.autoUpdate = false;
+  renderer.shadowMap.needsUpdate = true;
   const el = renderer.domElement;
   view.prepend(el);
 
@@ -121,7 +130,125 @@ export function mount(
       c.fillRect(rnd() * s, rnd() * s, 1 + rnd() * 3, 1 + rnd() * 3);
     }
   };
-  const plaster = new MeshStandardMaterial({ map: noise((c, s) => speck(c, s, '#a9a59c', 2600, 0.12), 5, 4), roughness: 0.98 });
+  // Devor asosi (g'isht, samon, OSB...): faktura haqiqiy o'lchamida, uv metrda
+  const texL = new TextureLoader();
+  const tile = async (name: string, mm: number, srgb: boolean) => {
+    const t = await texL.loadAsync(`${BASE}/${name}.webp${V}`);
+    t.wrapS = t.wrapT = RepeatWrapping;
+    t.repeat.setScalar(1000 / mm);
+    t.anisotropy = 8;
+    if (srgb) t.colorSpace = SRGBColorSpace;
+    return t;
+  };
+  const plaster = new MeshStandardMaterial({ color: 0x9c988f, roughness: 0.96 });
+  let wallId: WallId = o.wall;
+  async function loadWall(id: WallId) {
+    const w = WALL_BY_ID[id];
+    const [map, normalMap] = await Promise.all([tile(`devor-${id}`, w.mm, true), tile(`devor-${id}-n`, w.mm, false)]);
+    if (dead || wallId !== id) return;
+    plaster.map?.dispose();
+    plaster.normalMap?.dispose();
+    plaster.color.set(0xffffff);
+    Object.assign(plaster, { map, normalMap, needsUpdate: true });
+    glueU.uGlue.value.set(w.glue === 'foam' ? 0xf3ead6 : 0xffffff);
+    glueU.uCoat.value.set(w.glue === 'foam' ? 0xb7afa0 : 0x8d8c89);
+    req();
+  }
+
+  // Yelim qatlami: har detal tagidagi notekis chetli dog'lar niqobga chiziladi (qizil — birinchi qatlam, yashil — yelim)
+  const mask = document.createElement('canvas');
+  mask.width = Math.round(W / MASK);
+  mask.height = Math.round(H / MASK);
+  const mc = mask.getContext('2d')!;
+  const maskT = new CanvasTexture(mask);
+  const glueU = { uMask: { value: maskT }, uGlue: { value: new Color(0xffffff) }, uCoat: { value: new Color(0x8d8c89) }, uPx: { value: new Vector2(1 / mask.width, 1 / mask.height) } };
+  const glueM = new MeshStandardMaterial({ color: 0xffffff, roughness: 0.9 });
+  glueM.onBeforeCompile = (m) => {
+    Object.assign(m.uniforms, glueU);
+    m.vertexShader = m.vertexShader
+      .replace('#include <common>', '#include <common>\nvarying vec2 vM;')
+      .replace('#include <project_vertex>', `#include <project_vertex>\nvM = vec2(modelMatrix * vec4(transformed, 1.0)) / vec2(${(W * MM).toFixed(3)}, ${(H * MM).toFixed(3)}) + vec2(0.5, 0.0);`);
+    m.fragmentShader = m.fragmentShader
+      .replace('#include <common>', '#include <common>\nvarying vec2 vM;\nuniform sampler2D uMask;\nuniform vec3 uGlue;\nuniform vec3 uCoat;\nuniform vec2 uPx;')
+      .replace('#include <map_fragment>', `vec4 mk = texture2D(uMask, vM);
+  if (max(mk.r, mk.g) < 0.5) discard;
+  float isGlue = smoothstep(0.42, 0.58, mk.g);
+  #include <map_fragment>
+  float lum = dot(diffuseColor.rgb, vec3(0.333));
+  diffuseColor.rgb = mix(uCoat * (0.82 + lum * 0.7), diffuseColor.rgb * uGlue, isGlue);`)
+      .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
+  normal = normalize(mix(nonPerturbedNormal, normal, 0.25 + 0.75 * isGlue));
+  vec2 ex = vec2(uPx.x, 0.0), ey = vec2(0.0, uPx.y);
+  vec2 sl = vec2(dot(texture2D(uMask, vM + ex) - texture2D(uMask, vM - ex), vec4(0.6, 1.0, 0.0, 0.0)), dot(texture2D(uMask, vM + ey) - texture2D(uMask, vM - ey), vec4(0.6, 1.0, 0.0, 0.0)));
+  normal = normalize(normal - (viewMatrix * vec4(sl * 0.9, 0.0, 0.0)).xyz);`);
+  };
+  let loadGlue: Promise<void> | null = null;
+  const glueTex = () =>
+    (loadGlue ??= Promise.all([tile('devor-yelim', 1700, true), tile('devor-yelim-n', 1700, false)]).then(([map, normalMap]) => {
+      Object.assign(glueM, { map, normalMap, needsUpdate: true });
+      req();
+    }));
+  /** Cheti qo'lda surtilgandek notekis to'rtburchak (mm, detal markaziga nisbatan). */
+  function smear(w: number, h: number, out: number, wave: number, seed: number): [number, number][] {
+    let q = (seed * 7919 + 13) % 2147483647;
+    const rnd = () => (q = (q * 16807) % 2147483647) / 2147483647;
+    const hw = w / 2 + out;
+    const hh = h / 2 + out;
+    const pts: [number, number][] = [];
+    const side = (x0: number, y0: number, x1: number, y1: number, nx: number, ny: number) => {
+      const n = Math.max(2, Math.round(Math.hypot(x1 - x0, y1 - y0) / 130));
+      for (let i = 0; i < n; i++) {
+        const k = i / n;
+        const d = (i === 0 ? -0.9 : rnd() * 2 - 1) * wave; // burchaklar yumaloq
+        pts.push([x0 + (x1 - x0) * k + nx * d, y0 + (y1 - y0) * k + ny * d]);
+      }
+    };
+    side(-hw, -hh, hw, -hh, 0, -1);
+    side(hw, -hh, hw, hh, 1, 0);
+    side(hw, hh, -hw, hh, 0, 1);
+    side(-hw, hh, -hw, -hh, -1, 0);
+    return pts;
+  }
+  function blob(s: S, pts: [number, number][], k: number) {
+    if (k <= 0) return;
+    // chapdan o'ngga surtiladi
+    const left = Math.min(...pts.map((p) => p[0]));
+    const at = (p: [number, number]) => [(s.x + left + (p[0] - left) * k) / MASK, (H - s.y - p[1]) / MASK] as const;
+    const mid = (a: readonly [number, number], b: readonly [number, number]) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2] as const;
+    const v = pts.map(at);
+    const m0 = mid(v[v.length - 1], v[0]);
+    mc.beginPath();
+    mc.moveTo(m0[0], m0[1]);
+    v.forEach((p, i) => {
+      const m = mid(p, v[(i + 1) % v.length]);
+      mc.quadraticCurveTo(p[0], p[1], m[0], m[1]);
+    });
+    mc.fill();
+  }
+  function drawMask(now: number) {
+    mc.globalCompositeOperation = 'source-over';
+    mc.fillStyle = '#000';
+    mc.fillRect(0, 0, mask.width, mask.height);
+    mc.globalCompositeOperation = 'lighter';
+    for (const s of slots) {
+      let a = s.on ? 1 : 0;
+      let b = a;
+      if (s.gd > 0) {
+        a = ease(Math.min(1, Math.max(0, (now - s.g0) / COAT)));
+        b = ease(Math.min(1, Math.max(0, (now - s.g0 - GLUE_AT) / GLUE)));
+        if (b >= 1) s.gd = 0;
+      } else if (s.gd < 0) {
+        a = b = 1 - Math.min(1, Math.max(0, (now - s.g0) / 220));
+        if (b <= 0) s.gd = 0;
+      }
+      mc.fillStyle = '#f00';
+      blob(s, s.coat, a);
+      mc.fillStyle = '#0f0';
+      blob(s, s.glue, b);
+    }
+    maskT.needsUpdate = true;
+  }
+  const ledge = new MeshStandardMaterial({ color: 0x9a9892, roughness: 0.95 });
   const dark = new MeshStandardMaterial({ color: 0x2b2e33, roughness: 0.7 });
   const frameM = new MeshStandardMaterial({ color: 0x24272b, roughness: 0.45 });
   const pave = new MeshStandardMaterial({
@@ -173,6 +300,19 @@ export function mount(
     metalness: 0.35,
   });
 
+  /** Faktura haqiqiy o'lchamda yotsin: uv — metrda, qutining har yuzi o'z tekisligi bo'yicha. */
+  const metric = (m: Mesh) => {
+    const p = m.geometry.getAttribute('position');
+    const n = m.geometry.getAttribute('normal');
+    const uv = m.geometry.getAttribute('uv') as BufferAttribute;
+    for (let i = 0; i < p.count; i++) {
+      const x = p.getX(i) + m.position.x;
+      const y = p.getY(i) + m.position.y;
+      const z = p.getZ(i) + m.position.z;
+      uv.setXY(i, Math.abs(n.getX(i)) > 0.5 ? z : x, Math.abs(n.getY(i)) > 0.5 ? z : y);
+    }
+    return m;
+  };
   function buildHouse(l: Layout) {
     for (const m of [...house.children] as Mesh[]) {
       m.geometry.dispose();
@@ -180,13 +320,20 @@ export function mount(
     }
     const w = l.win;
     const D = 260; // devor qalinligi
-    const mid = -D / 2;
-    // devor deraza o'rni ochiq qolgan 4 bo'lakdan
-    box(w.x, H, D, plaster, w.x / 2, H / 2, mid);
-    box(W - w.x - w.w, H, D, plaster, (W + w.x + w.w) / 2, H / 2, mid);
-    box(w.w, w.y, D, plaster, w.x + w.w / 2, w.y / 2, mid);
-    box(w.w, H - w.y - w.h, D, plaster, w.x + w.w / 2, (H + w.y + w.h) / 2, mid);
-    box(W, l.plinth, Z.plinth, plaster, W / 2, l.plinth / 2, Z.plinth / 2);
+    // devor deraza o'rni ochiq qolgan 4 bo'lakdan; ustida xuddi shu bo'laklarda yelim qatlami (niqob ko'rsatgan joyi ko'rinadi)
+    const wall = (wd: number, h: number, x: number, y: number, z0: number, z1: number) => {
+      metric(box(wd, h, z1 - z0, plaster, x, y, (z0 + z1) / 2));
+      const g = new Mesh(new PlaneGeometry(wd * MM, h * MM), glueM);
+      g.position.set(gx(x), y * MM, (z1 + 2.5) * MM);
+      g.receiveShadow = true;
+      house.add(metric(g));
+    };
+    wall(w.x, H - l.plinth, w.x / 2, (H + l.plinth) / 2, -D, 0);
+    wall(W - w.x - w.w, H - l.plinth, (W + w.x + w.w) / 2, (H + l.plinth) / 2, -D, 0);
+    wall(w.w, w.y - l.plinth, w.x + w.w / 2, (w.y + l.plinth) / 2, -D, 0);
+    wall(w.w, H - w.y - w.h, w.x + w.w / 2, (H + w.y + w.h) / 2, -D, 0);
+    wall(W, l.plinth, W / 2, l.plinth / 2, -D, Z.plinth);
+    box(W, 6, Z.plinth, ledge, W / 2, l.plinth, Z.plinth / 2, false); // sokol tokchasi sement bilan yopiladi
     // tom
     box(W + 360, 60, 560, dark, W / 2, H + 30, -90);
     box(W + 400, 120, 40, dark, W / 2, H + 80, 200);
@@ -207,7 +354,6 @@ export function mount(
 
   // ---------- detallar ----------
   const loader = new GLTFLoader();
-  const texL = new TextureLoader();
   const parts = new Map<string, Promise<Part>>();
   const relief = (id: string) => RELIEF.has(id);
   function part(name: string): Promise<Part> {
@@ -305,25 +451,55 @@ export function mount(
   }
 
   const cAct = new Color(0xffb021);
-  const cIdle = new Color(0x7fb2e5);
+  const cIdle = new Color(0xd7ecff);
   const cSnap = new Color(0x3ddc84);
   const cHint = new Color(0xffe08a);
+  /** Bo'sh joylar — faqat hoshiya: devor materiali ko'rinib turadi. Tanlangan bo'lim joylari biroz bo'yaladi. */
   function drawGhosts() {
     if (!ghost) return;
+    const op = ghost.geometry.getAttribute('aO') as InstancedBufferAttribute;
     _q.identity();
     slots.forEach((s, i) => {
-      if (s.on && !s.dir) {
-        ghost!.setMatrixAt(i, HIDE);
-        return;
-      }
-      _p.set(gx(s.x), s.y * MM, (Z[s.cat] + 5) * MM);
-      _s.set((s.w - 14) * MM, (s.h - 14) * MM, 0.006);
-      ghost!.setMatrixAt(i, s.on ? HIDE : _m.compose(_p, _q, _s));
+      _p.set(gx(s.x), s.y * MM, (Z[s.cat] + 7) * MM);
+      _s.set((s.w - 10) * MM, (s.h - 10) * MM, 1);
+      ghost!.setMatrixAt(i, s.on || s.dir ? HIDE : _m.compose(_p, _q, _s));
+      const strong = i === snap || s.cat === hint || s.cat === active;
       ghost!.setColorAt(i, i === snap ? cSnap : s.cat === hint ? cHint : s.cat === active ? cAct : cIdle);
+      op.setX(i, i === snap ? 0.6 : strong ? 0.07 : 0);
     });
+    op.needsUpdate = true;
     ghost.instanceMatrix.needsUpdate = true;
     if (ghost.instanceColor) ghost.instanceColor.needsUpdate = true;
   }
+
+  // Panelni ushlab turadigan teshikli oq tasma: tepasidan chiqib turadi, keyingi qator uni yopadi (katalog 3-bet)
+  const tabM = new MeshStandardMaterial({
+    map: (() => {
+      const c = document.createElement('canvas');
+      c.width = 32;
+      c.height = 96;
+      const x = c.getContext('2d')!;
+      x.fillStyle = '#f4f4f2';
+      x.fillRect(0, 0, 32, 96);
+      x.fillStyle = '#7d7f82';
+      for (let i = 0; i < 6; i++) for (const k of [10, 22]) x.fillRect(k - 3, 8 + i * 15, 6, 8);
+      const t = new CanvasTexture(c);
+      t.colorSpace = SRGBColorSpace;
+      return t;
+    })(),
+    roughness: 0.6,
+    side: DoubleSide,
+  });
+  let tabs: InstancedMesh | null = null;
+  let tabIdx: number[] = [];
+  const tabAt = (s: S) => {
+    const x = s.x - s.w * 0.22;
+    const y = s.y + s.h / 2 + 34;
+    // deraza va boshqa bezak ostida yoki maydondan tashqarida tasma yo'q
+    if (!s.on || s.dir || !inRect(L.field, x, y + 50) || !inRect(L.field, x - 20, y) || L.holes.some((h) => inRect({ x: h.x - 20, y: h.y - 55, w: h.w + 40, h: h.h + 110 }, x, y))) return HIDE;
+    _p.set(gx(x), y * MM, (Z.wall + 6) * MM);
+    return _m.compose(_p, _q.identity(), _s.set(1, 1, 1));
+  };
 
   function frame(now: number) {
     raf = 0;
@@ -339,7 +515,12 @@ export function mount(
         });
         if (d) b.mesh.instanceMatrix.needsUpdate = true;
       }
-      for (const i of [...moving]) if (!slots[i].dir) moving.delete(i);
+      if (tabs) {
+        slots.forEach((s, i) => s.cat === 'wall' && moving.has(i) && tabs!.setMatrixAt(tabIdx.indexOf(i), tabAt(s)));
+        tabs.instanceMatrix.needsUpdate = true;
+      }
+      drawMask(now);
+      for (const i of [...moving]) if (!slots[i].dir && !slots[i].gd) moving.delete(i);
       renderer.shadowMap.needsUpdate = true;
     }
     drawGhosts();
@@ -365,7 +546,9 @@ export function mount(
     if (s.on === on) return;
     s.on = on;
     s.dir = reduced ? 0 : on ? 1 : -1;
-    s.t0 = performance.now() + delay;
+    s.gd = s.dir;
+    s.g0 = performance.now() + delay + (on ? 0 : 120);
+    s.t0 = performance.now() + delay + (on ? LAG : 0);
     moving.add(i);
   }
 
@@ -398,14 +581,32 @@ export function mount(
     const seen: Partial<Record<Cat, number>> = {};
     slots = nl.slots.map((s) => {
       const i = (seen[s.cat] = (seen[s.cat] ?? -1) + 1);
-      return { ...s, on: same(s.cat, s.x, s.y, i), t0: 0, dir: 0 };
+      // Kesilgan panel ostiga yelim ham faqat o'z maydonida surtiladi
+      const b = s.cat === 'wall' ? nl.field : s.cat === 'decor' ? nl.band : null;
+      const [x0, x1] = b ? [Math.max(s.x - s.w / 2, b.x), Math.min(s.x + s.w / 2, b.x + b.w)] : [s.x - s.w / 2, s.x + s.w / 2];
+      const [y0, y1] = b ? [Math.max(s.y - s.h / 2, b.y), Math.min(s.y + s.h / 2, b.y + b.h)] : [s.y - s.h / 2, s.y + s.h / 2];
+      const cover = (out: number, wave: number, seed: number) => smear(x1 - x0, y1 - y0, out, wave, seed).map(([x, y]) => [x + (x0 + x1) / 2 - s.x, y + (y0 + y1) / 2 - s.y] as [number, number]);
+      return { ...s, on: same(s.cat, s.x, s.y, i), t0: 0, dir: 0, g0: 0, gd: 0, coat: cover(150, 62, i * 3 + 1), glue: cover(84, 40, i * 3 + 2) };
     });
+    moving.clear();
     L = nl;
     v4(clipU.wall.r.value, L.field);
     L.holes.forEach((h, i) => v4(clipU.wall.h.value[i], h));
     v4(clipU.decor.r.value, L.band);
     clipU.decor.h.value.forEach((h) => v4(h, null));
     buildHouse(L);
+
+    drawMask(0);
+    if (tabs) {
+      scene.remove(tabs);
+      tabs.dispose();
+    }
+    tabIdx = slots.flatMap((s, i) => (s.cat === 'wall' ? [i] : []));
+    tabs = new InstancedMesh(new PlaneGeometry(0.034, 0.1), tabM, tabIdx.length);
+    tabs.frustumCulled = false;
+    tabs.receiveShadow = true;
+    tabIdx.forEach((i, k) => tabs!.setMatrixAt(k, tabAt(slots[i])));
+    scene.add(tabs);
 
     for (const b of batches) {
       scene.remove(b.mesh);
@@ -432,24 +633,27 @@ export function mount(
       scene.remove(ghost);
       ghost.dispose();
     }
-    const gm = new MeshBasicMaterial({ transparent: true, opacity: 0.5, depthWrite: false });
-    ghost = new InstancedMesh(new BoxGeometry(1, 1, 1), gm, slots.length);
+    const gm = new MeshBasicMaterial({ transparent: true, depthWrite: false });
+    ghost = new InstancedMesh(new PlaneGeometry(1, 1), gm, slots.length);
     ghost.frustumCulled = false;
     ghost.renderOrder = 1;
     // panel kataklari ham deraza va chetdan kesilsin: har instansiyaga o'z chegarasi
     const lim = new Float32Array(slots.length);
     slots.forEach((s, i) => (lim[i] = s.cat === 'wall' ? 1 : s.cat === 'decor' ? 2 : 0));
     ghost.geometry.setAttribute('aK', new InstancedBufferAttribute(lim, 1));
+    ghost.geometry.setAttribute('aO', new InstancedBufferAttribute(new Float32Array(slots.length), 1));
+    ghost.geometry.setAttribute('aS', new InstancedBufferAttribute(new Float32Array(slots.flatMap((s) => [s.w, s.h])), 2));
     gm.onBeforeCompile = (s) => {
       s.uniforms.uR = clipU.wall.r;
       s.uniforms.uD = clipU.decor.r;
       s.uniforms.uH = clipU.wall.h;
       s.vertexShader = s.vertexShader
-        .replace('#include <common>', '#include <common>\nattribute float aK;\nvarying float vK;\nvarying vec2 vW;')
-        .replace('#include <project_vertex>', '#include <project_vertex>\nvK = aK;\nvW = (modelMatrix * instanceMatrix * vec4(transformed, 1.0)).xy;');
+        .replace('#include <common>', '#include <common>\nattribute float aK;\nattribute float aO;\nattribute vec2 aS;\nvarying float vK;\nvarying float vO;\nvarying vec2 vS;\nvarying vec2 vE;\nvarying vec2 vW;')
+        .replace('#include <project_vertex>', '#include <project_vertex>\nvK = aK;\nvO = aO;\nvS = aS;\nvE = position.xy + 0.5;\nvW = (modelMatrix * instanceMatrix * vec4(transformed, 1.0)).xy;');
       s.fragmentShader = s.fragmentShader
-        .replace('#include <common>', '#include <common>\nvarying float vK;\nvarying vec2 vW;\nuniform vec4 uR;\nuniform vec4 uD;\nuniform vec4 uH[3];')
-        .replace('void main() {', 'void main() {\n  if (vK > 0.5) { vec4 b = vK > 1.5 ? uD : uR; if (vW.x < b.x || vW.y < b.y || vW.x > b.z || vW.y > b.w) discard;\n  if (vK < 1.5) for (int i = 0; i < 3; i++) if (vW.x > uH[i].x && vW.y > uH[i].y && vW.x < uH[i].z && vW.y < uH[i].w) discard; }');
+        .replace('#include <common>', '#include <common>\nvarying float vK;\nvarying float vO;\nvarying vec2 vS;\nvarying vec2 vE;\nvarying vec2 vW;\nuniform vec4 uR;\nuniform vec4 uD;\nuniform vec4 uH[3];')
+        .replace('void main() {', 'void main() {\n  if (vK > 0.5) { vec4 b = vK > 1.5 ? uD : uR; if (vW.x < b.x || vW.y < b.y || vW.x > b.z || vW.y > b.w) discard;\n  if (vK < 1.5) for (int i = 0; i < 3; i++) if (vW.x > uH[i].x && vW.y > uH[i].y && vW.x < uH[i].z && vW.y < uH[i].w) discard; }')
+        .replace('#include <opaque_fragment>', 'vec2 e = min(vE, 1.0 - vE) * vS;\n  float edge = 1.0 - smoothstep(vO > 0.0 ? 9.0 : 5.0, vO > 0.0 ? 12.0 : 8.0, min(e.x, e.y));\n  diffuseColor.a = max(edge * (vO > 0.0 ? 1.0 : 0.5), vO);\n  #include <opaque_fragment>');
     };
     drawGhosts();
     scene.add(ghost);
@@ -525,7 +729,8 @@ export function mount(
 
   fit();
   home();
-  rebuild(null).then(() => {
+  // Asos fakturasi yuklanmasa ham konstruktor ishlaydi (tekis rangda)
+  Promise.all([rebuild(null), loadWall(wallId).catch(() => {}), glueTex().catch(() => {})]).then(() => {
     if (!dead && slots.length) o.onReady();
   });
 
@@ -533,6 +738,18 @@ export function mount(
     select(next: Sel) {
       sel = { ...next };
       return rebuild({ l: L, slots });
+    },
+    setWall(id: WallId) {
+      wallId = id;
+      return loadWall(id).catch(() => {});
+    },
+    /** Ochilgandagi ko'rinish: sokol va zinapoya bo'lib terilgan panellar — asos, yelim va panel birga ko'rinadi. */
+    demo(c: Cat) {
+      const f = L.field;
+      const first = slots.flatMap((s, i) => (s.cat === 'plinth' || (s.cat === 'wall' && (s.y - f.y) / f.h < 0.06 + 0.5 * ((s.x + s.w / 2 - f.x) / f.w) ** 1.4) ? [i] : [])).sort(order);
+      first.forEach((i, k) => set(i, true, reduced ? 0 : 200 + k * 70));
+      if (c !== 'wall' && c !== 'plinth') empty(c).slice(0, 1).forEach((i) => set(i, true, reduced ? 0 : 300));
+      changed();
     },
     setActive(c: Cat) {
       active = c;
@@ -568,7 +785,7 @@ export function mount(
     fill(c?: Cat) {
       const e = empty(c);
       // pastdan tepaga to'lqin: sokol, devor, bezaklar, tom osti — haqiqiy terish tartibi
-      e.forEach((i, k) => set(i, true, reduced ? 0 : (k / Math.max(1, e.length - 1)) * (c ? 700 : 2200)));
+      e.forEach((i, k) => set(i, true, reduced ? 0 : (k / Math.max(1, e.length - 1)) * (c ? 1100 : 2800)));
       changed();
     },
     clear(c?: Cat) {
