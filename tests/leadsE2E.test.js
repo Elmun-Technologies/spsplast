@@ -204,3 +204,23 @@ test('7. Juda katta so\'rov tanasi — 413, server tanani oxirigacha o\'qimay to
   assert.strictEqual((await res.json()).error, 'bad_json');
   client.setDbForTests(undefined);
 });
+
+test('Kodsiz model (`code: null`, masalan Altay) — zayafka qabul qilinadi', async () => {
+  const { db, schema, client, route } = await setup();
+  client.setDbForTests(db);
+  const tg = fakeTelegram(true);
+  try {
+    for (const type of ['quick', 'list', 'partners']) {
+      const name = `Kodsiz ${type}`;
+      const res = await post(route, { ...base, type, name, items: [{ slug: 'altay', code: null, m2: 100 }] });
+      assert.strictEqual(res.status, 200, JSON.stringify(await res.json()));
+      const row = (await db.select().from(schema.leads)).find((r) => r.name === name);
+      const item = (await db.select().from(schema.leadItems)).find((i) => i.leadId === row.id);
+      assert.strictEqual(item.slug, 'altay');
+      assert.strictEqual(item.code, null);
+    }
+    assert.match(tg.calls[0].body.text, /Altay|Oltoy/i);
+  } finally {
+    tg.restore();
+  }
+});
