@@ -73,7 +73,11 @@ test('3D sahifalar: model-viewer foni qora (och bej fon oq mahsulotni yo\'qotard
 test('Model sahifasi (3D ko‘rinish): "Соберите сами" tabi trotuar modellari uchun, teshiklar generatsiya qilingan', () => {
   const m3d = fs.readFileSync(path.join(ROOT, 'src/components/model2027/Model3D.tsx'), 'utf8');
   assert.match(m3d, /TeringPanel/);
-  assert.match(m3d, /TERING_HOLES/);
+  assert.match(m3d, /\.hole\b/);
+  // Ro'yxatlar faqat serverda o'qiladi (model3dEntry.ts) — mijoz komponentiga qiymat sifatida import qilinsa sahifa 200 KB dan oshadi
+  assert.match(fs.readFileSync(path.join(ROOT, 'src/components/model2027/model3dEntry.ts'), 'utf8'), /TERING_HOLES/);
+  for (const f of ['Model3D.tsx', 'ModelClient.tsx'])
+    assert.doesNotMatch(fs.readFileSync(path.join(ROOT, 'src/components/model2027', f), 'utf8'), /\.generated'|import \{ model3dEntry/);
   const holes = fs.readFileSync(path.join(ROOT, 'src/components/model2027/tering-holes.generated.ts'), 'utf8');
   const n = (holes.match(/"t\d+":/g) || []).length;
   assert.ok(n >= 91, `teshiklar: ${n} ta (kamida 91)`);

@@ -29,6 +29,7 @@ import { Icon } from '@/components/site/icons';
 import { ZoomButton } from '@/components/site/ZoomButton';
 import { trackEvent } from '@/lib/analytics';
 import { Model3D } from './Model3D';
+import type { Model3DEntry } from './model3dEntry';
 
 /** Tez zayafka oynasi faqat ochilganda yuklanadi (yopiqda `null` qaytaradi). */
 const QuickRequestModal = dynamic(
@@ -49,12 +50,15 @@ export function ModelClient({
   lang,
   model,
   related,
+  model3d,
   t,
   p,
 }: {
   lang: Locale;
   model: Model;
   related: Model[];
+  /** 3D yozuvi serverdan (`model3dEntry`) — to'liq ro'yxat JS'ga tushmasin. */
+  model3d: Model3DEntry | null;
   /** Server komponentdan tayyor holda keladi (audit 2026-11-02, 3.4-band): mijozga
    * uch tilning HAM lug'ati emas, faqat joriy til ma'lumoti RSC orqali yuboriladi —
    * `@/lib/ui`/`@/lib/pages` modullari (barcha til obyektlari) klient bundle'iga tushmaydi.
@@ -407,7 +411,7 @@ export function ModelClient({
       </section>
 
       {/* 3D: qolip / mahsulot / terilgan (faqat 3D modeli bor mahsulotlarda) */}
-      <Model3D slug={model.slug} lang={lang} />
+      <Model3D entry={model3d} lang={lang} />
 
       {/* Tablar */}
       <section style={{ paddingBottom: 'var(--space-9)' }}>

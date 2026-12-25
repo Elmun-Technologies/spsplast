@@ -2,15 +2,9 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { Locale } from '@/lib/i18n';
-import { MODEL3D } from './model3d.generated';
-import { MODEL3D_PHOTOS } from './model3d-photos.generated';
-import { TERING_HOLES } from './tering-holes.generated';
 import { TeringPanel } from './TeringPanel';
-import { DETAL3D } from './detal3d.generated';
+import type { Model3DEntry } from './model3dEntry';
 import { Detal3D } from './Detal3D';
-
-type Entry = { id: string; have: string[]; poster: boolean };
-const MAP: Record<string, Entry> = MODEL3D;
 
 const L: Record<Locale, { h: string; qolip: string; mahsulot: string; terilgan: string; sahna: string; tering: string; hint: string }> = {
   uz: { h: '3D ko‘rinish', qolip: 'Qolip', mahsulot: 'Mahsulot', terilgan: 'Terilgan', sahna: 'Obyektda', tering: 'Terib ko‘ring', hint: 'Aylantirish — barmoq bilan, yaqinlashtirish — ikki barmoq bilan' },
@@ -18,20 +12,15 @@ const L: Record<Locale, { h: string; qolip: string; mahsulot: string; terilgan: 
   en: { h: '3D view', qolip: 'Mold', mahsulot: 'Product', terilgan: 'Laid', sahna: 'On site', tering: 'Build it yourself', hint: 'Drag to rotate, pinch to zoom' },
 };
 
-export function hasModel3D(slug: string) {
-  return Boolean(MAP[slug]);
-}
-
 /**
  * Mahsulotning 3D ko'rinishi (qolip / mahsulot / terilgan). `<model-viewer>` skripti
  * `/3d/assets/` dan faqat shu blok ekranga yaqinlashganda yuklanadi.
  */
-export function Model3D({ slug, lang }: { slug: string; lang: Locale }) {
-  const e = MAP[slug];
+export function Model3D({ entry: e, lang }: { entry: Model3DEntry | null; lang: Locale }) {
   const t = L[lang];
   const [on, setOn] = useState(false);
-  const photos = e ? MODEL3D_PHOTOS[e.id] ?? [] : [];
-  const hole = e && e.id in TERING_HOLES ? TERING_HOLES[e.id] : undefined;
+  const photos = e?.photos ?? [];
+  const hole = e?.hole;
   const canTering = Boolean(e && /^t\d+$/.test(e.id) && e.have.includes('terilgan') && hole !== undefined);
   const tabs = e ? [...e.have, ...(photos.length ? ['sahna'] : []), ...(canTering ? ['tering'] : [])] : [];
   const [tab, setTab] = useState(tabs[0] ?? 'qolip');
@@ -88,7 +77,7 @@ export function Model3D({ slug, lang }: { slug: string; lang: Locale }) {
               <img key={f} src={`${base}/${f}`} alt={t.sahna} loading="lazy" style={{ width: '100%', borderRadius: 10, display: 'block' }} />
             ))}
           </div>
-        ) : DETAL3D.includes(e.id) ? (
+        ) : e.detal ? (
           on ? <Detal3D key={tab} id={e.id} tab={tab} lang={lang} /> : <div className="d3" />
         ) : (
         <div className="d3">
