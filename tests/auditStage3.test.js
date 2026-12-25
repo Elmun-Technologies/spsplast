@@ -113,6 +113,7 @@ test('5. Umumiy CSP: butun saytga qo\'yiladi, productionda, haqiqiy xavf (object
   // Faqat haqiqatda ishlatiladigan analitika host'lari — ixtiyoriy domen qolmagan.
   assert.ok(csp.value.includes('googletagmanager.com'));
   assert.ok(csp.value.includes('mc.yandex.ru'));
+  assert.ok(csp.value.includes('https://mc.yandex.com'));
   // 3D ko'ruvchi (GLB teksturalari blob URL orqali) — `blob:` bo'lmasa relyef teksturasiz
   // chiqadi (brauzerda tasdiqlangan, 2026-11-12).
   const directive = (name) => csp.value.split(';').map((d) => d.trim()).find((d) => d.startsWith(`${name} `)) || '';

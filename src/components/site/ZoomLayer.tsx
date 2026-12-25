@@ -3,11 +3,12 @@
 import { useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
 import type { ZoomItem } from './ZoomPanel';
+import { attachLens } from '@/lib/hoverLens';
 
 /**
  * Rasmni katta ko'rish (lupa) — butun sayt uchun bitta qatlam (2026-11-24).
  *
- * Istalgan element `data-zoom="<src>"` (+ `data-zoom-alt`, `data-zoom-bg="studio|deep"`) bilan belgilanadi;
+ * Istalgan element `data-zoom="<src>"` (+ `data-zoom-alt`, `data-zoom-bg="studio|deep|light"`) bilan belgilanadi;
  * bir nechta rasm bo'lsa `data-zoom-list` (JSON: ZoomItem[]) va `data-zoom-index`. Bosish hujjat darajasida
  * ushlanadi (server komponentlar ham ishlata oladi; dasturdan — `sps:zoom` hodisasi), panel esa faqat birinchi bosishda yuklanadi —
  * har sahifa JS'iga faqat shu kichik qobiq tushadi.
@@ -45,9 +46,11 @@ export function ZoomLayer() {
       const d = (e as CustomEvent<{ items: ZoomItem[]; index?: number }>).detail;
       if (d?.items?.length) setOpen({ items: d.items, index: d.index ?? 0, from: document.activeElement as HTMLElement });
     };
+    const detachLens = attachLens();
     document.addEventListener('click', onClick);
     window.addEventListener('sps:zoom', onOpen);
     return () => {
+      detachLens();
       document.removeEventListener('click', onClick);
       window.removeEventListener('sps:zoom', onOpen);
     };

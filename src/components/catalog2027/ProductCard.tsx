@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import { type Model, isPhotoImage, isPpOnlySection, isReadySection, modelPath, modelSetSize, modelName, sectionLabel } from '@/lib/catalogCore';
+import { type Model, isPhotoImage, isPpOnlySection, isReadySection, isStudioImage, modelPath, modelSetSize, modelName, sectionLabel } from '@/lib/catalogCore';
 import { type Locale } from '@/lib/i18n';
 import { formatNumber } from '@/lib/i18n';
 import { useUi } from '@/components/site/UiProvider';
@@ -69,25 +69,26 @@ export function ProductCard({
   const sceneFull = (model.images.scene || model.images.sceneSm || null) as string | null;
   // Studiya sahnasi (2026-11-24): chapda asosiy buyum — qolip yoki tayyor mahsulot (fonsiz, studiya fonida),
   // o'ngda (mobilda pastda) natija surati: terilgan ko'rinish / obyektdagi ko'rinish. Ikkalasi ham yirik va aniq.
-  const stage = ready ? scene : mold;
-  const stageCover = ready ? isPhotoImage(scene) : false;
-  const pane = ready ? (stage && !stageCover ? model.images.tiles.A || null : null) : mold ? sceneFull : null;
+  const stage = ready ? sceneFull : mold;
+  const stagePhoto = ready ? isPhotoImage(sceneFull) : false;
+  const stageCover = stagePhoto || (ready && isStudioImage(sceneFull));
+  const pane = ready ? (stage && !stagePhoto ? model.images.tiles.A || null : null) : mold ? sceneFull : null;
   const fallback = !stage ? (ready ? cutout : scene) : null;
 
   return (
     <article className={`sps-card${ready ? ' sps-card--ready' : ''}`}>
       <div className={`sps-card__media${pane ? ' sps-card__media--duo' : ''}`}>
         {stage ? (
-          <a href={href} tabIndex={-1} aria-hidden="true" className={stageCover ? 'sps-card__photo' : 'sps-card__cutout'}>
+          <a href={href} tabIndex={-1} aria-hidden="true" className={stageCover ? 'sps-card__photo' : 'sps-card__cutout'} data-lens={stage}>
             <Image quality={90} src={stage} alt="" fill sizes={STAGE_SIZES} style={{ objectFit: stageCover ? 'cover' : 'contain' }} {...main} />
           </a>
         ) : fallback ? (
-          <a href={href} tabIndex={-1} aria-hidden="true" className="sps-card__photo">
+          <a href={href} tabIndex={-1} aria-hidden="true" className="sps-card__photo" data-lens={fallback}>
             <Image quality={90} src={fallback} alt="" fill sizes={STAGE_SIZES} style={{ objectFit: 'cover' }} {...main} />
           </a>
         ) : cutout ? (
           // Sahna va qolip rasmi yo'q — mahsulot suratining o'zi (fonsiz) asosiy rasm bo'ladi.
-          <a href={href} tabIndex={-1} aria-hidden="true" className="sps-card__cutout">
+          <a href={href} tabIndex={-1} aria-hidden="true" className="sps-card__cutout" data-lens={cutout}>
             <Image quality={90} src={cutout} alt="" fill sizes={STAGE_SIZES} style={{ objectFit: 'contain' }} {...main} />
           </a>
         ) : (
@@ -97,7 +98,7 @@ export function ProductCard({
           </a>
         )}
         {pane ? (
-          <a href={href} tabIndex={-1} className="sps-card__pane">
+          <a href={href} tabIndex={-1} className="sps-card__pane" data-lens={pane}>
             <Image src={pane} alt={`${modelName(model, lang)} — ${ready ? t.cardOnSite : ui.alt.scene}`} fill sizes={PANE_SIZES} quality={90} style={{ objectFit: 'cover' }} {...inset} />
             <span className="sps-card__panechip" aria-hidden="true">
               {ready ? t.cardOnSite : t.cardResult}

@@ -11,6 +11,7 @@ import {
   getReadyModels,
   hasAnyImage,
   isPhotoImage,
+  isStudioImage,
   localizedText,
   modelImage,
   modelName,
@@ -55,7 +56,7 @@ function gallery(m: Model, lang: Locale, facadeAlt: string): { src: string; alt:
     if (src && !out.some((x) => x.src === src)) out.push({ src, alt, cover });
   };
   const main = m.images.scene || m.images.sceneSm;
-  push(main, name, isPhotoImage(main));
+  push(main, name, isPhotoImage(main) || isStudioImage(main));
   for (const src of Object.values(m.images.tiles)) push(src, `${name} — ${facadeAlt}`, true);
   for (const src of Object.values(m.images.molds)) push(src, name, false);
   return out;
@@ -199,7 +200,7 @@ export default async function ReadyProductPage({ params }: { params: Promise<{ l
                       <Image quality={90}
                         src={img}
                         alt={modelName(x, lang)}
-                        className={isPhotoImage(img) ? 'is-photo' : undefined}
+                        className={isPhotoImage(img) || isStudioImage(img) ? 'is-photo' : undefined}
                         width={400}
                         height={300}
                         sizes="(max-width: 640px) 50vw, (max-width: 1100px) 25vw, 300px"

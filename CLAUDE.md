@@ -539,6 +539,26 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   uzun tomoni 1500 px, JPEG q72, SMask saqlanadi, `qpdf --linearize`). Fasad qolip 96 bet → 35 MB, FASAD MAHSULOT 108 bet → 24 MB.
 - **"Соберите сами" ranglari (2026-11-24)**: plitka katakdan `SEAM`=0.955 kichik (orada qora chok — bir rangli qo'shni plitkalar
   bitta dog'ga qo'shilmaydi), bo'sh katak ko'kish (`GHOST_WHITE` 0x8fb6e0 — palitradagi kulrang/grafitdan farqli), asos 0x1c1d1f.
+- **Fasad 3D v2: quyish, asos, plankalar (2026-12-25, egasi: «qolipligi bilinmayapti», «orqa foni, temirchasi yo'q»; `tests/fasad3d.test.js`)** — keep them:
+  - `Detal3D.tsx` (53 fasad kodi, `detal3d.generated.ts`), qolganlari eski `Model3D.tsx` oynasida; fon hammasida och `.d3`. Qolip GLB ichida `quyish`
+    animatsiyasi: beton to'ladi → quyma ko'tarilib qolip orqasida tik turadi. Mahsulot tik, orqasida asosi va osma plankalar: `TP-*` — alohida qatlam,
+    `penoplast` / `bazalt` (KHR_materials_variants); qolganlari — «Asosi: Penoplast» (tayyor mahsulot spec'idagidek). Terilgan — g'isht devorda.
+    Asos qalinligi (25 mm) va plankalar soni egasining renderidan chamalangan — raqam sifatida yozilmaydi.
+  - Generator `scripts/3d/fasad/gen3d_fasad.py`, fakturalar `asos.py`. GLB o'zgarsa `Detal3D.tsx` `V` ni oshiring; naqsh o'zgarsa `npm run 3d:lego` va
+    `engine.ts` `V` ham. 0-mesh = quymaning o'zi (konstruktor shuni o'qiydi).
+  - **Relyef teskari edi**: FSD-001/002/007/009/011/013/015 xaritasi qolipdan olingan (`inv`), 012/014 180° burilgan (`rot`) — egasining studiya
+    renderlari bilan hisoblab solishtirildi, `items.json` da yozilgan. FSD-015 500×500 ga keltirildi; KPL-007 — juft qolip (`juft`), mahsulot bitta dona.
+    Bosma katalogdagi eski bukletlar QR sahifalari (`/3d/<id>`) ham shu fayllarni ko'rsatadi.
+- **Och studiya va ustiga borganda lupa (2026-12-25, egasi: «atrofi qoracha, g'alati»; `tests/studiya2027.test.js`)** — keep them:
+  - Tayyor mahsulot (`…-tayyor-scene[-sm][-3d].webp`) va «quyma» (`…-mahsulot[-3d].webp`) rasmlari endi hammasi bir xil: kvadrat, shaffof emas,
+    och studiya foni rasmning O'ZIDA, mahsulot kadrning ~84% i — `scripts/extract/studiya_2026_12_25.py`. Sayt ularni `cover` bilan ko'rsatadi
+    (`isStudioImage()`), ostiga boshqa fon qo'yilmaydi: grafit fonda `contain` bilan turganda har kartochkada qora ramka chiqardi. Yangi shunday
+    rasm qo'shsangiz shu skriptdan o'tkazing (fonsiz kesmani ham). Fayl nomlari o'zgarmagan → baza sync kerak emas.
+  - `--studio` (qolip kartochkasi, model sahifasi, lupa) ham och sovuq kulrang — quyidagi 2026-11-24 dagi to'q / `--studio-deep` fon o'rniga.
+  - Lupa: `data-lens="<asl rasm>"` (`src/lib/hoverLens.ts`, `ZoomLayer` ulaydi) — sichqoncha borganda 2×, kursor ortidan suriladi, asl fayl
+    faqat shunda yuklanadi. Sensorli ekranda ishlamaydi (u yerda bosib ochiladigan to'liq ekran lupasi). Bosish avvalgidek.
+  - O'lcham chizig'i (`.dimline`) faqat bitta KVADRAT qolipda chiqadi (`ModelClient`): to'rtburchakda qaysi tomon yotiqligi noma'lum edi.
+  - CSP'da `mc.yandex.com` ham bor (Metrika) — olib tashlamang, aks holda tashriflarning bir qismi sanalmaydi.
 - **Studiya kartochkalari (2026-11-24, PR "ui-studio")** — keep them:
   - Fonsiz buyum (qolip) hamma joyda bir xil o'rta-to'q `--studio` fonida: oq ABS ham, qora PP ham aniq ko'rinadi (och bej
     fonda oq qoliplar yo'qolardi). Tayyor mahsulot — `--studio-deep`. Qiya (tilt) olib tashlangan.
@@ -886,7 +906,7 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   tayyor) → natijalar galereyasi (`GALLERY`, faqat 3D bo'lmagan sahnalar) → uch qadam + kalkulyator → sharhlar → kompaniya haqida.
   Matnlar `pages.home.v2` (3 tilda). Header bosh sahifada ham qidiruv + bo'lim tablari bilan (`forkView` faqat tayyor bo'limlar yo'q bo'lsa).
   Model soni ko'rsatilmaydi (egasi qarori). Eski `home.split` kalitlari lug'atda qoldi (admin matn tahrirlari buzilmasin), sahifada ishlatilmaydi.
-- **Tayyor mahsulot rasmi grafit fonda** (`.sps-card--ready`, `.hm-secs--ready`, `.rd-gal__*`, `.rc--ready`): mahsulotlar och
+- **ESKIRGAN (2026-12-25 dan och fon, yuqorida) — tayyor mahsulot rasmi grafit fonda** (`.sps-card--ready`, `.hm-secs--ready`, `.rd-gal__*`, `.rc--ready`): mahsulotlar och
   (krem, oq beton) — och fonda ko'rinmay qolardi; rasm `contain` (kesilmaydi).
 - **"Natija" sahnalari tiniq (2026-11-29, egasi: sifat birinchi o'rinda)** — keep them:
   - Kartochkadagi natija oynasi `sceneSm` (720 px) ni `sizes=200px` bilan olardi: tor-baland oynada yotiq sahna `cover` bilan
