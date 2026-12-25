@@ -11,6 +11,7 @@ import {
   modelImage,
   modelName,
   modelPerM2,
+  modelPerM2List,
   modelThickness,
   localizedText,
   sectionLabel,
@@ -116,6 +117,7 @@ export function ModelClient({
   const molds = calcMolds(model, volume);
   const weight = calcWeight(model, volume);
   const per = modelPerM2(model);
+  const perAll = modelPerM2List(model);
   const thickness = modelThickness(model);
   const inList = request.has(model.slug);
   const inCompare = compare.has(model.slug);
@@ -126,7 +128,7 @@ export function ModelClient({
   const keyItems: { label: string; value: string }[] = isMold
     ? [
         model.tiles[0]?.size ? { label: p.model.keyTile, value: `${model.tiles[0].size}${model.sizeEstimated ? ' *' : ''}` } : null,
-        per ? { label: p.model.keyPer, value: `${formatNumber(lang, per)} ${p.model.keyPerUnit}` } : null,
+        per ? { label: p.model.keyPer, value: `${perAll ?? formatNumber(lang, per)} ${p.model.keyPerUnit}` } : null,
         model.molds[0]?.g ? { label: p.model.keyMoldWeight, value: `${model.molds[0].g} ${p.model.keyGram}` } : null,
         model.kg ? { label: p.model.keyKgM2, value: `${formatNumber(lang, model.kg)} ${p.model.keyKg}` } : null,
       ].filter((x): x is { label: string; value: string } => !!x)
@@ -148,7 +150,7 @@ export function ModelClient({
           v: m.size ? `${m.size}${m.depth && m.size.split('×').length < 3 ? ` × ${m.depth}` : ''} mm` : m.depth ? `${m.depth} mm` : '—',
         })),
         { k: p.model.spec.tile, v: model.tiles.map((x) => x.size).filter(Boolean).join(', ') || '—' },
-        { k: p.model.spec.per, v: per ? `${formatNumber(lang, per)} ${p.model.keyPerUnit}` : '—' },
+        { k: p.model.spec.per, v: perAll ? `${perAll} ${p.model.keyPerUnit}` : per ? `${formatNumber(lang, per)} ${p.model.keyPerUnit}` : '—' },
         {
           k: p.model.spec.moldWeight,
           v: model.molds.some((m) => m.g)

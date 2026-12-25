@@ -7,6 +7,8 @@
 > - Admin: 2 ta admin akkaunt; parol unutilsa `npm run admin:reset -- --email E` (Coolify terminali).
 > - Ochiq: Coolify paneli HTTP'da (`COOLIFY_URL`) — DNS'da `coolify.spsplast.uz` tayyor bo'lgach HTTPS'ga ko'chirish;
 >   PR #81 (tayyor mahsulotlar) va #78 (Dockerfile/standalone, konflikt bor) egasi qarorini kutmoqda; `dekor` bo'limida 0 model.
+> - **2026-12-25 (kechki)**: trotuar va skameyka kataloglari bosmaga tayyor; 42 ta trotuar modeliga 3D/lego (t93–t135), QR sahifalar katalog bilan sinxron. Egasidan kutilayotgan
+>   raqamlar: `docs/data-questions-katalog-2026-12-25.md` (kelsa — `patch` + PDF jadvali).
 > - **2026-12-25**: fasad konstruktori (`/facade-builder`, «Lego») + bosma katalogning 67 betida QR (`/q/<kod>`), o'zbekcha fasad dekori katalogining yangi nashri (81 bet).
 >   Ochiq (egasidan): 5 qolip o'lchami (g'ovak tosh ramkali, tarqoq g'ovakli tosh, tishli karniz, sokol bir/ikki bo'limli); Bilayn 30×120 qolipining surati.
 > - **2026-12-23**: sutrang fasad qoliplari katalogi yangi nashr — 78 bet, 87 qolip (`?c=sutrang`, uz fasad bo'limlarida ochiladi). Mahsulot

@@ -128,19 +128,19 @@
  "skameyka-s01-skameyka-oyogi-1-mold-a-3d": {
   "src": "media-src/upscaled/s01-qolip.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.2995,
+  "method": "kompozitsiya alfa",
+  "cover": 0.4426,
   "edge": 0.0,
-  "note": "",
+  "note": "2026-12-25: plita konturi (isnet naqsh orasini teshib qo'ygan edi); images:bg qayta yasamasin",
   "sha": "d30e01040c3d4149"
  },
  "skameyka-s03-skameyka-oyogi-3-mold-a-3d": {
   "src": "media-src/upscaled/s03-qolip.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.4382,
+  "method": "kompozitsiya alfa",
+  "cover": 0.4286,
   "edge": 0.0,
-  "note": "",
+  "note": "2026-12-25: plita konturi (isnet naqsh orasini teshib qo'ygan edi); images:bg qayta yasamasin",
   "sha": "ff6ef2472248e6bf"
  },
  "skameyka-s04-skameyka-oyogi-4-mold-a": {
@@ -149,25 +149,25 @@
   "method": "kompozitsiya alfa",
   "cover": 0.0,
   "edge": 0.0,
-  "note": "2026-12-02: zavoddagi asl DSC surat (6000 px, DSC00152), rembg isnet + qo'lda tozalash (yog'och/devor bo'laklari), rang neytral; images:bg qayta yasamasin",
-  "sha": "816ac316035cf3c3"
+  "note": "2026-12-25: egasining asl surati DSC00152 (6000 px), scripts/3d/skameyka-2026-12-25; images:bg qayta yasamasin",
+  "sha": "dfbadb091de8f6af"
  },
  "skameyka-s05-skameyka-oyogi-5-mold-a-3d": {
   "src": "media-src/upscaled/s05-qolip.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.3713,
+  "method": "kompozitsiya alfa",
+  "cover": 0.4275,
   "edge": 0.0,
-  "note": "",
+  "note": "2026-12-25: plita konturi (isnet naqsh orasini teshib qo'ygan edi); images:bg qayta yasamasin",
   "sha": "c86de69227315dce"
  },
  "skameyka-s06-skameyka-oyogi-6-mold-a-3d": {
   "src": "media-src/upscaled/s06-qolip.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.4562,
+  "method": "kompozitsiya alfa",
+  "cover": 0.4467,
   "edge": 0.0,
-  "note": "",
+  "note": "2026-12-25: plita konturi (isnet naqsh orasini teshib qo'ygan edi); images:bg qayta yasamasin",
   "sha": "55c4bd59574c085e"
  },
  "skameyka-s07-skameyka-oyogi-7-mold-a": {
@@ -176,8 +176,8 @@
   "method": "kompozitsiya alfa",
   "cover": 0.0,
   "edge": 0.0,
-  "note": "2026-12-02: zavoddagi asl DSC surat (6000 px, DSC00143), rembg isnet + qo'lda tozalash (yog'och/devor bo'laklari), rang neytral; images:bg qayta yasamasin",
-  "sha": "329f48a5427009ec"
+  "note": "2026-12-25: egasining asl surati DSC00143 (6000 px), scripts/3d/skameyka-2026-12-25; images:bg qayta yasamasin",
+  "sha": "a78638974634ab81"
  },
  "skameyka-skameyka-komfort-mold-a": {
   "src": "media-src/live/skameyka-komfort-qolip.jpg",
@@ -185,8 +185,8 @@
   "method": "kompozitsiya alfa",
   "cover": 0.0,
   "edge": 0.0,
-  "note": "2026-12-02: zavoddagi asl DSC surat (6000 px, DSC00142), rembg isnet + qo'lda tozalash (yog'och/devor bo'laklari), rang neytral; images:bg qayta yasamasin",
-  "sha": "85ba33750f79c929"
+  "note": "2026-12-25: egasining asl surati DSC00142 (6000 px), scripts/3d/skameyka-2026-12-25; images:bg qayta yasamasin",
+  "sha": "5fedf06dd5c5e344"
  },
  "skameyka-skameyka-modern-mold-a": {
   "src": "media-src/live/skameyka-modern-qolip.jpg",
@@ -194,8 +194,8 @@
   "method": "kompozitsiya alfa",
   "cover": 0.0,
   "edge": 0.0,
-  "note": "2026-12-02: zavoddagi asl DSC surat (6000 px, DSC00144), rembg isnet + qo'lda tozalash (yog'och/devor bo'laklari), rang neytral; images:bg qayta yasamasin",
-  "sha": "075cab52a2e55bf0"
+  "note": "2026-12-25: egasining asl surati DSC00144 (6000 px), scripts/3d/skameyka-2026-12-25; images:bg qayta yasamasin",
+  "sha": "8806fb0043c705cd"
  },
  "skameyka-skameyka-royal-mold-a": {
   "src": "media-src/live/skameyka-royal-qolip.jpg",
@@ -203,8 +203,8 @@
   "method": "kompozitsiya alfa",
   "cover": 0.0,
   "edge": 0.0,
-  "note": "2026-12-02: zavoddagi asl DSC surat (6000 px, DSC00141), rembg isnet + qo'lda tozalash (yog'och/devor bo'laklari), rang neytral; images:bg qayta yasamasin",
-  "sha": "7556f9f528affe0b"
+  "note": "2026-12-25: egasining asl surati DSC00141 (6000 px), scripts/3d/skameyka-2026-12-25; images:bg qayta yasamasin",
+  "sha": "bc1db26e80dd7612"
  },
  "termopanel-tp-012-25x50-labirint-mold-a": {
   "src": "media-src/factory/DSC03174.JPG_20260927203010.jpg",
@@ -393,15 +393,6 @@
   "sha": "54f49773f67aed61",
   "defringe": "soya→alfa"
  },
- "trotuar-19-eksklyuziv-mold-a": {
-  "src": "media-src/studio-2026/G014-mold.jpg",
-  "status": "fallback",
-  "method": "rang kaliti max(RGB)<110, B>=R",
-  "cover": 0.0816,
-  "edge": 0.0,
-  "note": "",
-  "sha": "e63b99436db9fb66"
- },
  "trotuar-20-travertin-40-40-mold-a": {
   "src": "media-src/live/t24-qolip.jpg",
   "status": "fallback",
@@ -494,13 +485,12 @@
  },
  "trotuar-29-eksklyuziv-30-30-4-sakkiz-qirra-mold-a": {
   "src": "media-src/live/t33-qolip.jpg",
-  "status": "fallback",
-  "method": "floodfill fuzz 14%",
-  "cover": 0.789,
+  "status": "ok",
+  "method": "kompozitsiya alfa",
+  "cover": 0.7338,
   "edge": 0.0,
-  "note": "",
-  "sha": "2f44f81df8acb0ae",
-  "defringe": "soya→alfa"
+  "note": "Эксклюзив qolipi egasining suratidan (IMG_3939, 2026-12-25) o'lchangan naqsh bo'yicha 3D render — niqob = render alfasi; images:bg qayta yasamasin",
+  "sha": "4d8cd9ae3e0baac8"
  },
  "trotuar-30-aleya-mold-a": {
   "src": "media-src/live/t34-qolip.jpg",
