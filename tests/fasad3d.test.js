@@ -14,7 +14,7 @@ function glbJson(file) {
   return JSON.parse(b.subarray(20, 20 + b.readUInt32LE(12)).toString('utf8'));
 }
 
-test('fasad 3D: har mahsulotda qolip / mahsulot / terilgan — yangi generator, tekstura yo‘q, hajmi me’yorda', () => {
+test('fasad 3D: har mahsulotda qolip / mahsulot / terilgan — yangi generator, hajmi me’yorda', () => {
   assert.ok(items.length >= 50, 'ro‘yxat to‘liq emas');
   for (const it of items) {
     const id = it.code.toLowerCase();
@@ -23,10 +23,21 @@ test('fasad 3D: har mahsulotda qolip / mahsulot / terilgan — yangi generator, 
       const f = path.join(ROOT, 'public/3d', id, `${k}.glb`);
       const j = glbJson(f);
       assert.equal(j.asset.generator, 'SPS gen3d_fasad', `${id}/${k}.glb eski (taxminiy) model — python3 scripts/3d/fasad/gen3d_fasad.py`);
-      assert.ok(!j.images && !j.textures, `${id}/${k}.glb: eski normal-xarita qolmasin`);
       assert.ok(fs.statSync(f).size < 1.5 * 1024 * 1024, `${id}/${k}.glb 1,5 MB dan katta`);
+      // Rasmlar: soya (AO) — fayl ichida; faktura — umumiy /3d/assets/ dan (har modelga nusxa emas).
+      for (const im of j.images ?? []) assert.ok(im.bufferView !== undefined || fs.existsSync(path.join(ROOT, 'public/3d', id, im.uri)), `${id}/${k}.glb: ${im.uri} yo‘q`);
+      const names = j.meshes.map((m) => m.name);
+      if (k === 'qolip') assert.deepEqual(j.animations?.map((a) => a.name), ['quyish'], `${id}: quyish animatsiyasi yo‘q`);
+      if (k === 'mahsulot') {
+        assert.equal(names[0], 'Mahsulot', `${id}: 0-mesh quymaning o‘zi bo‘lsin (fasad konstruktori o‘qiydi)`);
+        assert.ok(names.includes('Asos') && names.includes('Plankalar'), `${id}: asos / osma plankalar yo‘q`);
+        const v = j.extensions?.KHR_materials_variants?.variants.map((x) => x.name);
+        if (id.startsWith('tp-')) assert.deepEqual(v, ['penoplast', 'bazalt'], `${id}: asos tanlovi`);
+      }
     }
   }
+  const gen = fs.readFileSync(path.join(ROOT, 'src/components/model2027/detal3d.generated.ts'), 'utf8');
+  for (const it of items) assert.ok(gen.includes(`"${it.code.toLowerCase()}"`), `${it.code}: detal3d.generated.ts eskirgan`);
 });
 
 test('fasad 3D: "Obyektda" tabida faqat bosma katalogdagi sahna (r_04), QR sahifada ham', () => {

@@ -88,7 +88,8 @@
   "code": "FSD-001",
   "name": "120×40 ДЕКОР 1",
   "dep": "45 мм",
-  "orient": "I"
+  "orient": "I",
+  "inv": 1
  },
  {
   "p": 26,
@@ -102,7 +103,9 @@
   "code": "FSD-002",
   "name": "120×40 ДЕКОР 2",
   "dep": "45 мм",
-  "orient": "I"
+  "orient": "I",
+  "inv": 1,
+  "flip": 1
  },
  {
   "p": 28,
@@ -123,7 +126,8 @@
   "code": "FSD-007",
   "name": "120×40 ДЕКОР 7",
   "dep": "45 мм",
-  "orient": "I"
+  "orient": "I",
+  "inv": 1
  },
  {
   "p": 31,
@@ -144,49 +148,66 @@
   "code": "FSD-009",
   "name": "100×50 ДЕКОР 1",
   "dep": "45 мм",
-  "orient": "I"
+  "orient": "I",
+  "inv": 1,
+  "flip": 1
  },
  {
   "p": 34,
   "code": "FSD-011",
   "name": "100×50 ДЕКОР 3",
   "dep": "45 мм",
-  "orient": "I"
+  "orient": "I",
+  "inv": 1,
+  "flip": 1
  },
  {
   "p": 35,
   "code": "FSD-010",
   "name": "100×50 ДЕКОР 2",
   "dep": "56 мм",
-  "orient": "I"
+  "orient": "I",
+  "kes": 1
  },
  {
   "p": 36,
   "code": "FSD-012",
   "name": "80×40 ДЕКОР 1",
   "dep": "45 мм",
-  "orient": "I"
+  "orient": "I",
+  "rot": 2,
+  "choklar": [
+   3,
+   4
+  ]
  },
  {
   "p": 37,
   "code": "FSD-013",
   "name": "80×40 ДЕКОР 2",
   "dep": "45 мм",
-  "orient": "I"
+  "orient": "I",
+  "inv": 1,
+  "flip": 1
  },
  {
   "p": 38,
   "code": "FSD-015",
   "name": "50×50 ДЕКОР 1",
   "dep": "60 мм",
-  "orient": "I"
+  "orient": "I",
+  "inv": 1,
+  "L": 500,
+  "W": 500,
+  "kes": 1
  },
  {
   "p": 39,
   "code": "FSD-014",
   "name": "80×40 ДЕКОР 3",
   "dep": "45 мм",
-  "orient": "I"
+  "orient": "I",
+  "rot": 2
  },
  {
   "p": 40,
@@ -347,7 +368,8 @@
   "code": "KPL-007",
   "name": "15 КАПИТЕЛЬ БАЗА",
   "dep": "65 мм",
-  "orient": "I"
+  "orient": "I",
+  "juft": 1
  },
  {
   "p": 82,
