@@ -36,12 +36,12 @@ at=lambda x,y,w=None,h=None: f'left:{x}pt;top:{y}pt;'+(f'width:{w}pt;' if w is n
 def build(logo):
     P=[]; molds={n:cv2.imread(f'q_{n}.png',-1) for n,*_ in D}; sc={n:cv2.imread(f'W_{n}.png') for n,*_ in D}; ca={n:cv2.imread(f'K_{n}.png',-1) for n,*_ in D}
     c0=sc['qatlamli']; h=c0.shape[0]
-    div=c0[int(h*.30):int(h*.30)+int(c0.shape[1]*430/492.5),:]
+    div=c0[:,310:310+int(h*492.5/430)]
     P.append(f'''<div class=p><img style="{at(0,0,366.7,429.7)}" src="{b64(put(studio(1500,1758),molds['qatlamli'],.80))}"><img style="{at(366.7,0,492.5,429.7)};object-fit:cover" src="{b64(div)}">
 <div style="{at(40.5,480)};font-weight:800;font-size:69pt;letter-spacing:-.035em;line-height:1.2">Devor gʻishti</div><div style="{at(567,475.5,33,3)};background:#e22128"></div>
 <div style="{at(567.2,492,250)};font-size:10.5pt;line-height:15.75pt">Bir necha gʻisht birga quyiladi: devor tez teriladi, chok bir xil chiqadi.</div><div style="{at(567.2,549)};font-weight:700;font-size:9.75pt;line-height:1">82–84-betlar</div></div>''')
     for i,(n,slug,t,d,cnt) in enumerate(D):
-        s=sc[n]; H_=s.shape[0]; w=int(H_*429.3/612); x0=int((s.shape[1]-w)*.42); s=s[:,x0:x0+w]
+        s=sc[n]; H_=s.shape[0]; w=int(H_*429.3/612); x0,ix,iy={'qoya':(330,695,212),'qatlamli':(430,695,212),'panel':(400,646,205)}[n]; s=s[:,x0:x0+w]
         P.append(f'''<div class=p><div style="{at(0,0,429.7,72.7)};background:#f3f5f7"></div><div class=h style="{at(0,72.7,429.7)};background:#cfd4d9"></div>
 <div style="{at(42.5,30.6)};font-weight:800;font-size:11.5pt;letter-spacing:.06em;line-height:1.15;white-space:nowrap">{t}</div><div style="{at(42.5,49)};font-weight:800;font-size:9pt;color:#e22128;line-height:1.1">{cnt.replace(' ta','')} gʻishtli qolip</div><img style="{at(340.5,21,54.7,33.7)}" src="{logo}">
 <img style="{at(42.7,90.7,352.5,312)};box-shadow:0 5pt 16pt rgba(20,24,30,.20)" src="{b64(put(studio(1800,1593),molds[n],.86 if n!='panel' else .84,ang=0 if n=='panel' else -62))}">
@@ -52,8 +52,8 @@ def build(logo):
 <div class=l style="{at(252.3,544.8)}">QOLIP MATERIALI</div><div class=v style="{at(252.3,553.6)};font-size:7.4pt">Polipropilen · ABS</div><div class=h style="{at(252,566.2,90.7)}"></div>
 <div style="{at(353.2,516.7,42,42)}">{qr(WEB+slug)}</div><div style="{at(353.2,562.2,42)};font-weight:600;font-size:4.2pt;letter-spacing:.1em;line-height:1;text-align:center">BATAFSIL</div><div class=l style="{at(381.4,578.9)};font-size:5.3pt;letter-spacing:.14em">0{82+i}</div>
 <img style="{at(429.7,0,429.3,612)};object-fit:cover" src="{b64(s,94)}">
-<div style="{at(627.7,34.5,195.8,121.5)};border:1.5pt solid #fff;box-shadow:0 3pt 10pt rgba(0,0,0,.28)"><img style="width:100%;height:100%;object-fit:cover;display:block" src="{b64(put(studio(1500,922,(196,193,190),(232,230,228)),ca[n],.80 if n!='panel' else .86,soft=.8))}"></div>
-<div style="{at(629.2,36,50.6,13)};background:#fff;font-weight:700;font-size:5pt;letter-spacing:.14em;display:flex;align-items:center;justify-content:center">MAHSULOT</div>
+<div style="{at(ix-1.5,iy-1.5,150,93)};border:1.5pt solid #fff;box-shadow:0 3pt 10pt rgba(0,0,0,.28)"><img style="width:100%;height:100%;object-fit:cover;display:block" src="{b64(put(studio(1500,922,(196,193,190),(232,230,228)),ca[n],.80 if n!='panel' else .86,soft=.8))}"></div>
+<div style="{at(ix,iy,50.6,13)};background:#fff;font-weight:700;font-size:5pt;letter-spacing:.14em;display:flex;align-items:center;justify-content:center">MAHSULOT</div>
 <div style="{at(429.7,558,67,20.3)};background:#fff;font-weight:700;font-size:6pt;letter-spacing:.18em;display:flex;align-items:center;justify-content:center">3D MAKET</div></div>''')
     # 5-bet: bo'limlar ro'yxatiga qator (shaffof qatlam)
     P.append(f'''<div class=p style="background:none"><div style="{at(388.5,434.2,6.75,6.75)};background:#e22128"></div><div style="{at(404.2,433.6)};font-weight:700;font-size:9.75pt;line-height:1.1">Devor gʻishti</div><div style="{at(500,433.6,92.5)};text-align:right;font-size:9.75pt;line-height:1.1">82–84</div><div class=h style="{at(388.5,453,204)}"></div></div>''')

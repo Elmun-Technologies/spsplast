@@ -47,59 +47,26 @@ st=O.get('st',.45)
 HM={}
 if N!='panel': z=np.load(f'H_{N}.npz'); HM={'UL':z['t1'],'LL':z['t0'],'RU':z['t2'],'LR':z['t4' if N=='qoya' else 't1']}
 Q={(k,p):brick(HM.get(k),M,st if HM else 1.3,f'{k}{p}',p) for k in('UL','LL','RU','LR') for p in(0,1,-1)}
-PX,PZ=(BL+J)*MM,(BW+J)*MM
-X0,X1,Z0,Z1=-2.35,1.30,0.0,3.0; win=O.get('win',(-1.85,-.60,.86,2.55))   # deraza: x0,x1,z0,z1
-rows=int((Z1-Z0)/PZ)+1; cnt=0
-gx=X0
-win=(X0+PX*round((win[0]-X0)/PX*2)/2,X0+PX*round((win[1]-X0)/PX*2)/2,PZ*round(win[2]/PZ),PZ*round(win[3]/PZ))
-def cut(d,x0,x1,zc,keep):   # yarimta g'isht (deraza cheti)
-    o=ob(d,(x0,0,zc)); return o
-for j in range(rows):
-    zc=(j+.5)*PZ; top=(rows-1-j)%2==0
-    for i in range(-1,int((X1-X0)/PX)+2):
-        xc=X0+(i+.5)*PX+(0 if top else PX/2); a,b=xc-BL/2*MM,xc+BL/2*MM
-        k=('UL','LL')[i%2] if top else ('RU','LR')[i%2]
-        if a<X0-.3 or b>X1+.12: continue
-        if win[2]-1e-4<zc<win[3]:
-            if a>win[0]-.02 and b<win[1]+.02: continue
-            if a<win[1]-.02<b: ob(Q[k,1],(xc,0,zc)); continue
-            if a<win[0]+.02<b: ob(Q[k,-1],(xc,0,zc)); continue
-        ob(Q[k,0],(xc,0,zc)); cnt+=1
-print('gisht',cnt)
-# chok asosi (deraza o'rni ochiq)
-wx0,wx1,wz0,wz1=win
-for q in((X0-.4,wx0,Z0,Z1),(wx1,X1+.02,Z0,Z1),(wx0,wx1,Z0,wz0),(wx0,wx1,wz1,Z1)): box(q[0],q[1],0,.05,q[2],q[3],MJ,0)
-PL=mat('suvoq',[(.62,.585,.52)],.9,bump=.25,spots=.05); CO=mat('beton',[(.27,.255,.235)],.85,bump=.3)
-# deraza hoshiyasi (tekis suvoq), tokcha, rom, oyna
-fr=.085; y0=-.034
-box(wx0-.0,wx0+fr,y0,.16,wz0,wz1,PL); box(wx1-fr,wx1,y0,.16,wz0,wz1,PL); box(wx0+fr-.001,wx1-fr+.001,y0+.0015,.16,wz1-fr,wz1-.0005,PL); box(wx0-.03,wx1+.03,y0-.045,.16,wz0,wz0+.055,CO)
-BK=mat('rom',[(.018,.018,.019)],.35,bump=0,spots=0); a0,a1,b0,b1=wx0+fr,wx1-fr,wz0+.055,wz1-fr
-for q in((a0,a0+.055,b0,b1),(a1-.055,a1,b0,b1),(a0+.054,a1-.054,b0,b0+.055),(a0+.054,a1-.054,b1-.055,b1),((a0+a1)/2-.035,(a0+a1)/2+.035,b0+.054,b1-.054)): box(q[0],q[1],.09,.15,q[2],q[3],BK,.003)
-gl=bpy.data.materials.new('oyna'); gl.use_nodes=True; g=gl.node_tree.nodes['Principled BSDF']; g.inputs['Base Color'].default_value=(.02,.024,.026,1); g.inputs['Roughness'].default_value=.02; g.inputs['Specular IOR Level'].default_value=.9; box(a0,a1,.125,.13,b0,b1,gl,0)
-# o'ng burchak: tekis suvoq pilyastr; yer: SPS "Kirpich 10x20" bruschatkasi; sokol
-box(X1,X1+.20,-.035,.5,0,Z1,PL,.006); box(X1+.17,X1+.20,.4,3.5,0,Z1,PL,0)
-box(X0-.4,X1+.22,-.03,.05,-.05,.115,CO,.006)
-PV=mat('brus',[(.33,.315,.295),(.40,.385,.36),(.28,.27,.25)],.92,bump=.5)
-pv=box(-.0985,.0985,-.0485,.0485,-.05,0,PV,.004,'pv'); pm=pv.data; pv.hide_render=True
-for j in range(-34,2):
-    for i in range(-16,19):
-        o=bpy.data.objects.new('p',pm); o.location=(i*.2+(.1 if j%2 else 0),j*.1-.08,-.055+rng.normal()*.0006); S.collection.objects.link(o); bb=o.modifiers.new('b','BEVEL'); bb.width=.004; bb.segments=2
-gp=mat('qum',[(.24,.225,.20)]); box(-6,8,-7,6,-.12,-.066,gp,0)
-def imp(n,loc,h,rot=0):
-    pre=set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=f'as/{n}/{n}.gltf'); new=[o for o in bpy.data.objects if o not in pre]; e=bpy.data.objects.new(n,None); S.collection.objects.link(e)
-    bpy.context.view_layer.update(); c=np.array([o.matrix_world@Vector(v) for o in new if o.type=='MESH' for v in o.bound_box]); s=h/(c[:,2].max()-c[:,2].min()); 
-    for o in new:
-        if o.parent is None: o.parent=e
-    e.scale=(s,)*3; e.rotation_euler=(0,0,math.radians(rot)); e.location=Vector(loc)-Vector((0,0,c[:,2].min()*s)); return e
-for p in O.get('props',[['potted_plant_01',[.40,-.33,-.005],.66,20]]): imp(*p)
-# yorug'lik
+
+# egasining asl renderidagi kameraga mos g'isht devor: python3 wallcam.py <nom> <chiqish> 0 0 <smp> '{"cam":"pl-009"}'
+from mathutils import Matrix
+PX,PZ=(BL+J)*MM,(BW+J)*MM; c=json.load(open('cams.json'))[O['cam']]; W,HH=c['sz']; Rm=np.array(c['R']); tv=np.array(c['t'])
+X0,X1,Z0,Z1=O.get('rng',[-.25,c['W']+.25,-2.7,1.0]); oz=O.get('oz',0); ox=O.get('ox',0); cnt=0
+j=0; z=Z1+oz
+while z>Z0:
+    top=j%2==0; i=-1; x=X0+ox+(0 if top else PX/2)-PX
+    while x<X1:
+        k=('UL','LL')[i%2] if top else ('RU','LR')[i%2]; ob(Q[k,0],(x,0,z)); x+=PX; i+=1; cnt+=1
+    z-=PZ; j+=1
+print('gisht',cnt); box(X0-.5,X1+.5,0,.05,Z0-.3,Z1+.3,MJ,0)
 w=bpy.data.worlds.new('w'); S.world=w; w.use_nodes=True; t=w.node_tree; bg=t.nodes.get('Background') or t.nodes.new('ShaderNodeBackground')
 if not t.nodes.get('World Output'): ow=t.nodes.new('ShaderNodeOutputWorld'); t.links.new(bg.outputs[0],ow.inputs[0])
-en=t.nodes.new('ShaderNodeTexEnvironment'); en.image=bpy.data.images.load('/home/claude/w/dg/garden_nook_4k.hdr'); mp=t.nodes.new('ShaderNodeMapping'); tc=t.nodes.new('ShaderNodeTexCoord'); mp.inputs['Rotation'].default_value[2]=math.radians(O.get('env',200)); t.links.new(tc.outputs['Generated'],mp.inputs[0]); t.links.new(mp.outputs[0],en.inputs[0]); t.links.new(en.outputs[0],bg.inputs[0]); bg.inputs[1].default_value=O.get('sky',.9)
-sl=bpy.data.lights.new('s','SUN'); sl.energy=O.get('sun',4.2); sl.angle=math.radians(1.1); sl.color=(1,.945,.86); so=bpy.data.objects.new('s',sl); S.collection.objects.link(so); so.rotation_euler=(-Vector(O.get('sd',(-.80,-.36,.72)))).to_track_quat('-Z','Y').to_euler()
-cam=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',cam); S.collection.objects.link(co); S.camera=co; co.location=O.get('cam',(.80,-2.35,1.30)); tg=Vector(O.get('tg',(-.06,0,1.1))); co.rotation_euler=(tg-co.location).to_track_quat('-Z','Y').to_euler(); cam.lens=O.get('lens',46); cam.sensor_fit='VERTICAL'; cam.sensor_height=36
-if O.get('vert',1): co.rotation_euler[0]=math.pi/2; cam.shift_y=O.get('sh',-.205)
-S.render.resolution_x=W; S.render.resolution_y=HH; S.render.engine='CYCLES'; S.cycles.device='CPU'; S.cycles.samples=SMP; S.cycles.use_adaptive_sampling=True; S.cycles.adaptive_threshold=.02; S.cycles.use_denoising=True; S.cycles.max_bounces=5; S.cycles.diffuse_bounces=3
+bg.inputs[0].default_value=(*O.get('skyc',(.86,.90,1)),1); bg.inputs[1].default_value=O.get('sky',.62)
+sl=bpy.data.lights.new('s','SUN'); sl.energy=O.get('sun',3.6); sl.angle=math.radians(1.2); sl.color=(1,.93,.80); so=bpy.data.objects.new('s',sl); S.collection.objects.link(so); so.rotation_euler=(-Vector(O.get('sd',(-.95,-.72,.80)))).to_track_quat('-Z','Y').to_euler()
+cam=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',cam); S.collection.objects.link(co); S.camera=co; cam.sensor_fit='HORIZONTAL'; cam.sensor_width=36; cam.lens=c['f']/W*36
+M_=np.eye(4); Rcv=np.diag([1,-1,-1.])@Rm; M_[:3,:3]=Rcv.T; M_[:3,3]=-Rm.T@tv; co.matrix_world=Matrix(M_.tolist())
+S.render.resolution_x=W; S.render.resolution_y=HH; S.render.engine='CYCLES'; S.cycles.device='CPU'; S.cycles.samples=SMP; S.cycles.use_adaptive_sampling=True; S.cycles.adaptive_threshold=.02; S.cycles.use_denoising=True; S.cycles.max_bounces=4
 S.view_settings.view_transform='AgX'; S.view_settings.look='AgX - Medium High Contrast'; S.view_settings.exposure=O.get('exp',.25)
-if 'crop' in O: S.render.use_border=True; S.render.use_crop_to_border=True; S.render.border_min_x,S.render.border_max_x,S.render.border_min_y,S.render.border_max_y=O['crop']
+if 'pct' in O: S.render.resolution_percentage=O['pct']
+if 'crop' in O: S.render.use_border=True; S.render.use_crop_to_border=False; S.render.border_min_x,S.render.border_max_x,S.render.border_min_y,S.render.border_max_y=O['crop']
 S.render.image_settings.file_format='PNG'; S.render.filepath=OUT; T0=time.time(); bpy.ops.render.render(write_still=True); print('sek',time.time()-T0)
