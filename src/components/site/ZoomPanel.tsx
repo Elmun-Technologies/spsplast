@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useUi } from '@/components/site/UiProvider';
 
-export type ZoomItem = { src: string; alt: string; bg?: 'studio' | 'deep' };
+export type ZoomItem = { src: string; alt: string; bg?: 'studio' | 'deep' | 'light' };
 
 const MAX = 5;
 const STEP = 2.5;

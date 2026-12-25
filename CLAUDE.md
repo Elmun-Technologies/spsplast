@@ -539,6 +539,14 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   uzun tomoni 1500 px, JPEG q72, SMask saqlanadi, `qpdf --linearize`). Fasad qolip 96 bet → 35 MB, FASAD MAHSULOT 108 bet → 24 MB.
 - **"Соберите сами" ranglari (2026-11-24)**: plitka katakdan `SEAM`=0.955 kichik (orada qora chok — bir rangli qo'shni plitkalar
   bitta dog'ga qo'shilmaydi), bo'sh katak ko'kish (`GHOST_WHITE` 0x8fb6e0 — palitradagi kulrang/grafitdan farqli), asos 0x1c1d1f.
+- **Och studiya va ustiga borganda lupa (2026-12-25, egasi: «atrofi qoracha, g'alati»; `tests/studiya2027.test.js`)** — keep them:
+  - Tayyor mahsulot (`…-tayyor-scene[-sm][-3d].webp`) va «quyma» (`…-mahsulot[-3d].webp`) rasmlari endi hammasi bir xil: kvadrat, shaffof emas,
+    och studiya foni rasmning O'ZIDA, mahsulot kadrning ~84% i — `scripts/extract/studiya_2026_12_25.py`. Sayt ularni `cover` bilan ko'rsatadi
+    (`isStudioImage()`), ostiga boshqa fon qo'yilmaydi: grafit fonda `contain` bilan turganda har kartochkada qora ramka chiqardi. Yangi shunday
+    rasm qo'shsangiz shu skriptdan o'tkazing (fonsiz kesmani ham). Fayl nomlari o'zgarmagan → baza sync kerak emas.
+  - `--studio` (qolip kartochkasi, model sahifasi, lupa) ham och sovuq kulrang — quyidagi 2026-11-24 dagi to'q / `--studio-deep` fon o'rniga.
+  - Lupa: `data-lens="<asl rasm>"` (`src/lib/hoverLens.ts`, `ZoomLayer` ulaydi) — sichqoncha borganda 2×, kursor ortidan suriladi, asl fayl
+    faqat shunda yuklanadi. Sensorli ekranda ishlamaydi (u yerda bosib ochiladigan to'liq ekran lupasi). Bosish avvalgidek.
 - **Studiya kartochkalari (2026-11-24, PR "ui-studio")** — keep them:
   - Fonsiz buyum (qolip) hamma joyda bir xil o'rta-to'q `--studio` fonida: oq ABS ham, qora PP ham aniq ko'rinadi (och bej
     fonda oq qoliplar yo'qolardi). Tayyor mahsulot — `--studio-deep`. Qiya (tilt) olib tashlangan.

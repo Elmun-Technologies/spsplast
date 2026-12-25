@@ -16,6 +16,7 @@ import {
   sectionLabel,
   isRenderImage,
   isPpOnlySection,
+  isStudioImage,
 } from '@/lib/catalogCore';
 import { formatNumber, type Locale } from '@/lib/i18n';
 import type { UiDictionary } from '@/lib/ui';
@@ -84,7 +85,7 @@ export function ModelClient({
       out.push({ src: model.images.scene, label: render ? p.model.gallery.sceneRender : p.model.gallery.scene, cover: true, render });
     }
     const tile = model.images.tiles.A;
-    if (tile) out.push({ src: tile, label: p.model.gallery.tile, cover: false });
+    if (tile) out.push({ src: tile, label: p.model.gallery.tile, cover: isStudioImage(tile) });
     // `sceneSm` — o'sha sahnaning kichik nusxasi (ko'pincha bayt-ma-bayt bir xil), galereyada takrorlanmaydi.
     return out;
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -232,9 +233,10 @@ export function ModelClient({
               {...(hero
                 ? {
                     'data-zoom': hero.src,
+                    'data-lens': hero.src,
                     'data-zoom-index': Math.max(0, gallery.indexOf(hero)),
                     'data-zoom-list': JSON.stringify(
-                      gallery.map((g) => ({ src: g.src, alt: `${modelName(model, lang)} — ${g.label}`, ...(g.cover ? {} : { bg: 'studio' }) })),
+                      gallery.map((g) => ({ src: g.src, alt: `${modelName(model, lang)} — ${g.label}`, ...(isStudioImage(g.src) ? { bg: 'light' } : g.cover ? {} : { bg: 'studio' }) })),
                     ),
                   }
                 : {})}
@@ -448,7 +450,9 @@ export function ModelClient({
                   <div
                     className="zoomable"
                     data-zoom={(model.images.tiles.A || model.images.scene) as string}
+                    data-lens={(model.images.tiles.A || model.images.scene) as string}
                     data-zoom-alt={`${modelName(model, lang)} — ${p.model.spec.tile}`}
+                    data-zoom-bg={isStudioImage(model.images.tiles.A) ? 'light' : undefined}
                     style={{ background: 'var(--surface-alt)', aspectRatio: '4 / 3', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden' }}
                   >
                     <ZoomButton label={t.a11y.zoom} />
@@ -457,7 +461,7 @@ export function ModelClient({
                       alt={`${modelName(model, lang)} — ${p.model.spec.tile}`}
                       fill
                       sizes="(max-width: 1100px) 100vw, 420px"
-                      style={{ objectFit: 'contain', padding: 16 }}
+                      style={isStudioImage(model.images.tiles.A) ? { objectFit: 'cover' } : { objectFit: 'contain', padding: 16 }}
                       loading="lazy"
                     />
                   </div>

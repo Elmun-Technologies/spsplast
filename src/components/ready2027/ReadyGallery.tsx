@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import { useUi } from '@/components/site/UiProvider';
 import { ZoomButton } from '@/components/site/ZoomButton';
+import { isStudioImage } from '@/lib/catalogCore';
 
 /**
  * Tayyor mahsulot galereyasi: katta rasm + kichik rasmlar (asosiy surat, rang/tekstura variantlari, obyektdagi surat).
@@ -19,8 +20,9 @@ export function ReadyGallery({ images, label }: { images: { src: string; alt: st
       <div
         className="rd-gal__main zoomable"
         data-zoom={cur.src}
+        data-lens={cur.src}
         data-zoom-index={Math.max(0, images.indexOf(cur))}
-        data-zoom-list={JSON.stringify(images.map((x) => ({ src: x.src, alt: x.alt, ...(x.cover ? {} : { bg: 'deep' }) })))}
+        data-zoom-list={JSON.stringify(images.map((x) => ({ src: x.src, alt: x.alt, ...(x.cover && !isStudioImage(x.src) ? {} : { bg: 'light' }) })))}
       >
         <ZoomButton label={zoomLabel} />
         <Image quality={90} src={cur.src} alt={cur.alt} fill sizes="(max-width: 900px) 100vw, 640px" priority style={{ objectFit: cur.cover ? 'cover' : 'contain', padding: cur.cover ? 0 : '6%' }} />

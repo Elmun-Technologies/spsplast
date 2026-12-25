@@ -85,7 +85,7 @@ const TILE_MODEL: Record<string, string> = {
 };
 
 /** "Tayyor mahsulotlar" bo'lim plitkasi — fonsiz skameyka kesmasi (haqiqiy surat). */
-const READY_TILE_IMG = '/catalog/2027/skameyka-skameyka-royal-mahsulot.webp';
+const READY_TILE_IMG = '/images/site/home/ready-tile.webp';
 
 /**
  * Bosh sahifa (2026-11-30, santehnika-online uslubi — egasi tanlovi): katta aylanuvchi banner + o'ng promo plitkalar,

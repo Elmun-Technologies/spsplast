@@ -1692,15 +1692,16 @@ html { scroll-padding-top: 164px; }
   .rd-actions .sps-btn--primary { flex: 1 1 100%; }
   .rd-actions .sps-btn--outline { flex: 1 1 0; justify-content: center; }
 }
-/* Tayyor mahsulotlar och (krem, oq beton): och fonda qo'shilib ketmasin — grafit "studiya" foni. */
+/* Tayyor mahsulotlar: rasmning o'zidagi och studiya foni bilan bir xil (2026-12-25; oldin grafit edi — atrofida qora ramka chiqardi). */
 .hm-secs--ready .hm-sec__media,
 .rd-gal__main,
 .rd-gal__thumb,
-.rc--ready img { background: var(--studio-deep); }
+.rc--ready img { background: var(--studio-light); }
 .rc--ready img { object-fit: contain; padding: 6%; }
 .rc--ready img.is-photo { object-fit: cover; padding: 0; }
+.hm-secs--ready .hm-sec .hm-sec__media, .hm-secs--ready .hm-sec:first-child .hm-sec__media { aspect-ratio: 1 / 1; }
 .hm-secs--ready .hm-sec__media--cutout img { object-fit: contain; padding: 7%; }
-.hm-secs--ready .hm-sec__media--cutout { background-image: var(--studio-deep); background-size: auto; }
+.hm-secs--ready .hm-sec__media--cutout { background-image: var(--studio-light); background-size: auto; }
 .rd-gal__thumb.is-on { border-color: var(--red); }
 .ct-note a:not(.sps-btn) { color: var(--on-ink); text-decoration: underline; }
 
@@ -1794,19 +1795,20 @@ html { scroll-padding-top: 164px; }
 /* ==========================================================================================
    STUDIYA (2026-11-24) — kartochka va model sahifasi rasmlari.
    Muammo: oq ABS qoliplar (skameyka, yevrozabor) och bej fonda yo'qolardi, natija surati juda kichik edi.
-   Yechim: hamma fonsiz buyum bir xil o'rta-to'q "studiya" fonida (oq ham, qora qolip ham aniq ko'rinadi),
-   natija surati kartochkaning yarmiga yaqin joyni oladi. Tayyor mahsulot — chuqurroq grafit fon.
+   2026-12-25 (egasi: «atrofi qoracha, g'alati»): fon och sovuq kulrang — oq ham, qora qolip ham sovuq fon + soya bilan ajraladi
+   (bej fon qaytarilmasin). Yechim: hamma fonsiz buyum bir xil studiya fonida,
+   natija surati kartochkaning yarmiga yaqin joyni oladi. Tayyor mahsulot fonini rasmning o'zi beradi (`isStudioImage`).
    ========================================================================================== */
 :root {
-  --studio: radial-gradient(125% 100% at 50% 28%, #8d9095 0%, #686b70 55%, #515459 100%);
-  --studio-deep: radial-gradient(120% 95% at 50% 36%, #3f4146 0%, #212327 80%);
+  --studio: linear-gradient(180deg, #bcc2ca 0%, #c8cdd4 50%, #d9dce2 100%);
+  --studio-light: linear-gradient(180deg, #ccd0d8 0%, #d3d7dd 50%, #e3e6ea 100%);
 }
 .sps-card { border-color: #d6d2c9; box-shadow: 0 1px 2px rgba(21, 23, 26, .06); }
 .sps-card:hover { transform: translateY(-3px); border-color: var(--ink); box-shadow: 0 20px 40px -16px rgba(21, 23, 26, .38); }
 .sps-card__media { aspect-ratio: 1 / 1; background: var(--studio); overflow: hidden; }
-.sps-card--ready .sps-card__media { background: var(--studio-deep); }
+.sps-card--ready .sps-card__media { background: var(--studio-light); }
 .sps-card__cutout { background: none; }
-.sps-card__cutout img { padding: 7%; filter: drop-shadow(0 12px 12px rgba(0, 0, 0, .42)) drop-shadow(0 2px 3px rgba(0, 0, 0, .3)); transition: transform .35s ease-out; }
+.sps-card__cutout img { padding: 7%; filter: drop-shadow(0 12px 12px rgba(40, 46, 58, .34)) drop-shadow(0 1px 2px rgba(40, 46, 58, .42)); transition: transform .35s ease-out; }
 .sps-card__cutout--tilt img { padding: 7%; transform: none; }
 .sps-card:hover .sps-card__cutout img, .sps-card:hover .sps-card__cutout--tilt img { transform: scale(1.045); }
 .sps-card__photo img { transition: transform .5s ease-out; }
@@ -1848,12 +1850,12 @@ html { scroll-padding-top: 164px; }
 
 /* Model sahifasi: fonsiz qolip — studiya foni (chizma to'ri och chiziqlar bilan), o'lcham chizig'i oq */
 .stage--drawing {
-  background-color: #63666b;
-  background-image: linear-gradient(rgba(255, 255, 255, .055) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .055) 1px, transparent 1px), var(--studio);
+  background-color: #c8cdd4;
+  background-image: linear-gradient(rgba(255, 255, 255, .26) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .26) 1px, transparent 1px), var(--studio);
   background-size: 24px 24px, 24px 24px, auto;
 }
-.stage img.stage-tilt { transform: none; filter: drop-shadow(0 26px 24px rgba(0, 0, 0, .45)) drop-shadow(0 4px 6px rgba(0, 0, 0, .3)); }
-.stage--drawing .dimline { color: rgba(255, 255, 255, .82); }
+.stage img.stage-tilt { transform: none; filter: drop-shadow(0 24px 24px rgba(40, 46, 58, .34)) drop-shadow(0 2px 4px rgba(40, 46, 58, .4)); }
+.stage--drawing .dimline { color: var(--ink); }
 .stage .sps-tag { background: rgba(255, 255, 255, .94); color: var(--ink); font-weight: 600; }
 .th button.contain { background: var(--studio); }
 .th button.on { border-color: var(--red); box-shadow: 0 0 0 1px var(--red); }
@@ -1864,6 +1866,19 @@ html { scroll-padding-top: 164px; }
 .sps-card__cmp.sps-iconbtn { width: 36px; height: 36px; padding: 0; border-radius: 999px; }
 @media (min-width: 761px) { .sps-card__media--duo .sps-card__cmp { right: calc(39% + 10px); } }
 .cat-grid--list .sps-card__media--duo .sps-card__cmp { right: 6px; }
+
+/* === USTIGA BORGANDA LUPA (2026-12-25) — `src/lib/hoverLens.ts`, `data-lens` ===
+   Kursor joyi --lx/--ly, masshtab --lz. Tiniq nusxa (img[data-lens-hi]) yuklanguncha oddiy rasm kattalashib turadi. */
+[data-lens] { overflow: hidden; }
+[data-lens] > img[data-lens-hi] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
+[data-lens][data-lens-on] > img, .sps-card:hover [data-lens][data-lens-on] > img {
+  transform: scale(var(--lz, 2)); transform-origin: var(--lx, 50%) var(--ly, 50%); transition: transform .28s ease-out; will-change: transform;
+}
+[data-lens]:not([data-lens-on]) > img { transform-origin: var(--lx, 50%) var(--ly, 50%); }
+[data-lens][data-lens-on][data-lens-hi] > img[data-lens-hi] { opacity: 1; }
+[data-lens][data-lens-on][data-lens-hi] > img:not([data-lens-hi]) { opacity: 0; }
+.sps-card a[data-lens] { cursor: zoom-in; }
+@media (prefers-reduced-motion: reduce) { [data-lens][data-lens-on] > img { transition: none; } }
 
 /* === RASMNI KATTA KO'RISH (lupa, 2026-11-24) ===========================================
    `data-zoom` li istalgan rasm bosilganda to'liq ekranda ochiladi (ZoomLayer / ZoomPanel). */
@@ -1881,7 +1896,8 @@ html { scroll-padding-top: 164px; }
   position: fixed; inset: 0; z-index: 2000; display: flex; flex-direction: column; color: #fff;
   background: #101113; animation: zm-in .16s ease-out; overscroll-behavior: contain;
 }
-.zm--studio { background: radial-gradient(120% 95% at 50% 40%, #8d9095 0%, #63666b 55%, #46494e 100%); }
+.zm--studio { background: var(--studio); }
+.zm--light { background: linear-gradient(180deg, #cdd1d8 0%, #d5d9df 50%, #e0e3e8 100%); }
 .zm--deep { background: radial-gradient(120% 95% at 50% 40%, #44464b 0%, #1d1f22 80%); }
 @keyframes zm-in { from { opacity: 0; } to { opacity: 1; } }
 .zm__box {
@@ -1895,13 +1911,15 @@ html { scroll-padding-top: 164px; }
   transition: transform .18s ease-out; -webkit-user-drag: none; pointer-events: none;
 }
 .zm__box.is-drag img { transition: none; }
-.zm--studio .zm__box img { filter: drop-shadow(0 24px 26px rgba(0, 0, 0, .4)); }
+.zm--studio .zm__box img { filter: drop-shadow(0 24px 26px rgba(40, 46, 58, .34)) drop-shadow(0 1px 2px rgba(40, 46, 58, .4)); }
 .zm__top {
   position: absolute; left: 0; right: 0; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 10px 12px 10px 16px; pointer-events: none; background: linear-gradient(rgba(0, 0, 0, .5), transparent);
 }
 .zm__cap { font: 500 14px/20px var(--font-sans); display: flex; gap: 10px; align-items: baseline; min-width: 0; text-shadow: 0 1px 2px rgba(0, 0, 0, .5); }
 .zm__cap b { font-weight: 600; opacity: .8; white-space: nowrap; }
+.zm--light .zm__top, .zm--studio .zm__top { background: none; }
+.zm--light .zm__cap, .zm--studio .zm__cap { color: var(--ink); text-shadow: none; }
 .zm__btn {
   pointer-events: auto; flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%;
   background: rgba(20, 21, 23, .66); color: #fff; cursor: pointer; backdrop-filter: blur(6px); transition: background-color .15s ease;
