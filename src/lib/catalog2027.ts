@@ -3,7 +3,7 @@ import {
   READY_SECTIONS,
   SECTIONS,
   hasAnyImage,
-  isPhotoImage,
+  isPhotoImage, isStudioImage,
   isReadySection,
   modelImage,
   modelSizeGroup,
@@ -119,8 +119,8 @@ export function sectionCoverImage(section: Section): { src: string; fit: 'cover'
   const scene = inSection.find((m) => m.images.scene || m.images.sceneSm);
   if (scene) {
     const src = (scene.images.scene || scene.images.sceneSm) as string;
-    // Tayyor mahsulotning asosiy rasmi odatda fonsiz kesma (studiya fonida, contain); haqiqiy surat — cover.
-    return { src, fit: isReadySection(section) && !isPhotoImage(src) ? 'contain' : 'cover' };
+    // Studiya rasmi va haqiqiy surat oynani to'liq egallaydi; faqat fonsiz kesma (masalan admin yuklagan) — contain.
+    return { src, fit: isReadySection(section) && !isPhotoImage(src) && !isStudioImage(src) ? 'contain' : 'cover' };
   }
   const cut = inSection.find((m) => m.images.molds.A || m.images.tiles.A);
   if (cut) return { src: (cut.images.molds.A || cut.images.tiles.A) as string, fit: 'contain' };
