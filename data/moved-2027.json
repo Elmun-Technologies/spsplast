@@ -561,6 +561,17 @@
     "yevrozabor-gisht-meandr"
    ],
    "name": "Yevrozabor «G‘isht»"
+  },
+  {
+   "from": [
+    "trotuar",
+    "19-eksklyuziv"
+   ],
+   "to": [
+    "trotuar",
+    "29-eksklyuziv-30-30-4-sakkiz-qirra"
+   ],
+   "name": "Eksklyuziv"
   }
  ]
 }

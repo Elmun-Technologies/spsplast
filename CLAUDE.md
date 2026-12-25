@@ -868,6 +868,21 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Agent ID ochiq (maxfiy emas), himoya: ElevenLabs'dagi domen ro'yxati va kunlik chegara. API kalitni saytga QO'YMANG.
   - Zayafkani agent o'zi yubormaydi — to'ldirilgan formani mijoz tekshirib yuboradi (ovozdan telefon xato eshitilishi mumkin).
   - CSP: `connect-src` da `api.elevenlabs.io`; worklet'lar `public/vendor/elevenlabs/<versiya>` da (CDN emas); `Permissions-Policy: microphone=(self)`.
+- **Bruschatka va skameyka kataloglari — bosmaga tayyor nashr + hamma trotuar modeli 3D/lego (2026-12-25, egasi)** — keep them:
+  - **Trotuar PDF** (`scripts/pdf/fix22-2026-12-25.py`, 128 bet, 94,7 MiB): 76-bet Эксклюзив — haqiqiy qolip (egasining IMG_3939 suratidan relyef,
+    `scripts/3d/sahna/eksklyuziv-2026-12-25/`), 40/42/77/119-betlardagi suv belgisi va telefon izi olindi, 9 betda eskiz o'lchamlari, 18 betda umumiy QR o'rniga
+    modelning o'z 3D sahifasi (`/3d/t113`…`/3d/t130`). **Bu manzillar bosmada — o'chirmang va raqamini almashtirmang.**
+  - **3D paketlar t93–t135** — `scripts/3d/trotuar/` (`models.py` — kontur/o'lcham/terilish/qolip suratidagi burchaklar, `gen.py` — GLB): relyef haqiqiy qolip suratidan,
+    terilish katalog natijasidagidek (ustma-ust tushish 0 — gen.py har modelda chop etadi). Yangi trotuar modeli = `models.py` ga yozuv + `EXTRA_3D` (build_models_2027.py).
+    Tartib: `gen.py` → `models:build` → `node scripts/3d/trotuar/pages.mjs` → `3d:tering` → `3d:fit` → `node scripts/gen-3d-photos.mjs` → `catalog3d:build`.
+    Lego yo'q: Дубай окружность (o'lchamlari noma'lum), bordyurlar (terilmaydi), gidroponika lotogi.
+  - `pages.mjs` barcha trotuar QR sahifalarining nomi, o'lchami, 1 m² sonini `data/models-2027.json` dan oladi va «Оставить заявку» / WhatsApp tugmalarini qo'yadi —
+    katalog o'lchami o'zgarsa qayta ishga tushiring (qo'lda tahrirlamang). Lotok kartochkasi plitkaning o'z rangi va shaklida (`outline()` — `tering/builder.js`).
+  - **Sayt = bosma katalog**: 74 trotuar modeli `catalog-add-2026-12-25-z-trotuar-katalog.json` (`patch`) bilan tenglashtirildi. `tiles[].cap` — qolipdagi katak soni,
+    kalkulyator har o'lchamni `per / cap` bilan hisoblab qo'shadi. Афсона va Юлдуз (звезда) da `per` — QOLIPLAR soni (bitta yulduz = 6 romb), shuning uchun `cap: null`.
+  - **Skameyka** (`scripts/3d/skameyka-2026-12-25/`): 6 qolip va 5 natija egasining 6000×4000 asl suratlaridan qayta ishlangan (rang tabiiy, chet to'liq, AI yo'q); qora qolip — och fonda,
+    krem qolip — to'q fonda. Komfort natijasi — 116-kadr. 22–25-betlardagi rasm foni toza oq.
+  - Ochiq (egasidan): `docs/data-questions-katalog-2026-12-25.md`.
 - **Fasad dekori katalogi — yangi nashr (2026-12-25, egasi)**: `sps-fasad-dekori-qoliplari.pdf` (81 bet, `?c=sutrang`; eski `sps-sutrang-qoliplar-2027.pdf` dan 301):
   bo'limlarga ajratilgan, Q-kodlarsiz, yilsiz («2027» yozilmaydi), har qolip betida QR. Veb nusxa: `compress_catalog.py --max 2400 --q 88 --ss 0 --recompress --flate`
   (65 MB); bosma asl nusxa (134 MB, 3 mm vylet) repoda yo'q — egasida.

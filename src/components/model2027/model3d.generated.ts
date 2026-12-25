@@ -776,6 +776,42 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
     ],
     "poster": false
   },
+  "afsona": {
+    "id": "t104",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "altay": {
+    "id": "t131",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "antara-1": {
+    "id": "t114",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "bodom-15-15": {
+    "id": "t99",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
   "bp-001-120x40-beeline-1": {
     "id": "bp-001",
     "have": [
@@ -814,6 +850,33 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
   },
   "bp-005-30x120-beeline": {
     "id": "bp-005",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "bumerang": {
+    "id": "t96",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "charogon-1": {
+    "id": "t106",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "charogon-2": {
+    "id": "t107",
     "have": [
       "qolip",
       "mahsulot",
@@ -1010,6 +1073,15 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
     ],
     "poster": false
   },
+  "daraxt-kesimi": {
+    "id": "t124",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
   "f23-4-tali-travertin": {
     "id": "f23",
     "have": [
@@ -1039,6 +1111,24 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
   },
   "f26-korka-15-30": {
     "id": "f26",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "faiz-20-20-x4": {
+    "id": "t129",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "flajok": {
+    "id": "t108",
     "have": [
       "qolip",
       "mahsulot",
@@ -1190,6 +1280,33 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
     ],
     "poster": false
   },
+  "gidroponika-eko-gazon": {
+    "id": "t135",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "girih": {
+    "id": "t116",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "glyanets-15-15": {
+    "id": "t97",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
   "kaliforniya": {
     "id": "t19",
     "have": [
@@ -1273,6 +1390,15 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
   },
   "kpl-008-30-kapitel-baza": {
     "id": "kpl-008",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "kristall": {
+    "id": "t115",
     "have": [
       "qolip",
       "mahsulot",
@@ -1397,6 +1523,41 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
     ],
     "poster": false
   },
+  "kubiki-25-50": {
+    "id": "t110",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "meandr-30-30": {
+    "id": "t119",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "naqshli-bordyur": {
+    "id": "t126",
+    "have": [
+      "qolip",
+      "mahsulot"
+    ],
+    "poster": false
+  },
+  "natsional-3": {
+    "id": "t117",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
   "nl-001-15x120-tyaga": {
     "id": "nl-001",
     "have": [
@@ -1417,6 +1578,42 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
   },
   "nl-003-15x120-tyaga": {
     "id": "nl-003",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "okean-25-50": {
+    "id": "t109",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "oltiburchak-galka": {
+    "id": "t113",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "ornament-18-36": {
+    "id": "t94",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "oyoq-izi": {
+    "id": "t125",
     "have": [
       "qolip",
       "mahsulot",
@@ -1559,8 +1756,26 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
     ],
     "poster": false
   },
+  "pletyonka": {
+    "id": "t122",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
   "polosa": {
     "id": "t18",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "qrim-valday-sayani": {
+    "id": "t118",
     "have": [
       "qolip",
       "mahsulot",
@@ -1694,8 +1909,26 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
     ],
     "poster": false
   },
+  "sahara-aleya": {
+    "id": "t130",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
   "shashka": {
     "id": "t21",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "shershaviy-25-50": {
+    "id": "t111",
     "have": [
       "qolip",
       "mahsulot",
@@ -1732,6 +1965,87 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
   },
   "sl-004-80x60-sokol": {
     "id": "sl-004",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "taktil-chiziq-30-30": {
+    "id": "t121",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "taktil-konus-30-30": {
+    "id": "t120",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "taxta-parket": {
+    "id": "t123",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "terratsso-1": {
+    "id": "t132",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "terratsso-2": {
+    "id": "t133",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "terratsso-3": {
+    "id": "t134",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "tomir-15-15": {
+    "id": "t98",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "tomir-20-20-kvadrat": {
+    "id": "t100",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "tomir-20-20-x1": {
+    "id": "t128",
     "have": [
       "qolip",
       "mahsulot",
@@ -1847,8 +2161,52 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
     ],
     "poster": false
   },
+  "travertino-30-40": {
+    "id": "t112",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
   "uzor-4-gul-40-40": {
     "id": "t23",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "vegas-2-shershaviy": {
+    "id": "t93",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "versache-setka-bordyur": {
+    "id": "t127",
+    "have": [
+      "qolip",
+      "mahsulot"
+    ],
+    "poster": false
+  },
+  "versal": {
+    "id": "t105",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "yulduz-yulduzsimon": {
+    "id": "t103",
     "have": [
       "qolip",
       "mahsulot",
@@ -1966,6 +2324,24 @@ export const MODEL3D: Record<string, { id: string; have: string[]; poster: boole
   },
   "z10-sharqona-aylana-zabor": {
     "id": "z10",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "zina-1": {
+    "id": "t101",
+    "have": [
+      "qolip",
+      "mahsulot",
+      "terilgan"
+    ],
+    "poster": false
+  },
+  "zina-2": {
+    "id": "t102",
     "have": [
       "qolip",
       "mahsulot",
