@@ -1,13 +1,16 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import dynamic from 'next/dynamic';
 import type { Locale } from '@/lib/i18n';
 import { MODEL3D } from './model3d.generated';
 import { MODEL3D_PHOTOS } from './model3d-photos.generated';
 import { TERING_HOLES } from './tering-holes.generated';
-import { TeringPanel } from './TeringPanel';
 import { DETAL3D } from './detal3d.generated';
-import { Detal3D } from './Detal3D';
+
+// Ikkalasi ham faqat kerak bo'lganda yuklanadi (blok ekranga yaqinlashganda / tab bosilganda): sahifa JS byudjeti 200 KB.
+const Detal3D = dynamic(() => import('./Detal3D').then((m) => m.Detal3D), { ssr: false, loading: () => <div className="d3" /> });
+const TeringPanel = dynamic(() => import('./TeringPanel').then((m) => m.TeringPanel), { ssr: false, loading: () => <div className="d3" /> });
 
 type Entry = { id: string; have: string[]; poster: boolean };
 const MAP: Record<string, Entry> = MODEL3D;

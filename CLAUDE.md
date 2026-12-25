@@ -558,7 +558,7 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Lupa: `data-lens="<asl rasm>"` (`src/lib/hoverLens.ts`, `ZoomLayer` ulaydi) — sichqoncha borganda 2×, kursor ortidan suriladi, asl fayl
     faqat shunda yuklanadi. Sensorli ekranda ishlamaydi (u yerda bosib ochiladigan to'liq ekran lupasi). Bosish avvalgidek.
   - O'lcham chizig'i (`.dimline`) faqat bitta KVADRAT qolipda chiqadi (`ModelClient`): to'rtburchakda qaysi tomon yotiqligi noma'lum edi.
-  - CSP'da `mc.yandex.com` ham bor (Metrika) — olib tashlamang, aks holda tashriflarning bir qismi sanalmaydi.
+  - CSP'da `mc.yandex.com` ham bor (Metrika; `connect-src` da `wss://`, `frame-src` da `https://` bilan) — olib tashlamang, aks holda tashriflarning bir qismi sanalmaydi.
 - **Studiya kartochkalari (2026-11-24, PR "ui-studio")** — keep them:
   - Fonsiz buyum (qolip) hamma joyda bir xil o'rta-to'q `--studio` fonida: oq ABS ham, qora PP ham aniq ko'rinadi (och bej
     fonda oq qoliplar yo'qolardi). Tayyor mahsulot — `--studio-deep`. Qiya (tilt) olib tashlangan.

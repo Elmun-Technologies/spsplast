@@ -73,10 +73,11 @@ const nextConfig = {
                 "font-src 'self'",
                 // api.elevenlabs.io — AI yordamchi (matn va ovoz, WebSocket). Boshqa hech narsa u yerdan yuklanmaydi:
                 // ovoz worklet'lari public/vendor/elevenlabs da turadi.
-                `connect-src 'self' blob: https://api.elevenlabs.io wss://api.elevenlabs.io ${ANALYTICS_HOSTS.join(' ')}`,
+                `connect-src 'self' blob: https://api.elevenlabs.io wss://api.elevenlabs.io wss://mc.yandex.ru wss://mc.yandex.com ${ANALYTICS_HOSTS.join(' ')}`,
                 // YouTube/Vimeo (audit 2026-11-02, 3-bosqich: zavod videosi) — faqat embed
                 // iframe uchun, admin'dagi havoladan ID ajratib olingach (src/lib/video2027.ts).
-                "frame-src 'self' https://www.googletagmanager.com https://www.youtube.com https://player.vimeo.com",
+                // mc.yandex — Metrikaning xizmat iframe'i (WebSocket'i yuqorida, connect-src da).
+                "frame-src 'self' https://mc.yandex.ru https://mc.yandex.com https://www.googletagmanager.com https://www.youtube.com https://player.vimeo.com",
                 "object-src 'none'",
                 "base-uri 'self'",
                 "form-action 'self'",
