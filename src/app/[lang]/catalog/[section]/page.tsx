@@ -6,7 +6,6 @@ import {
   SECTIONS,
   SECTION_SLUGS,
   sectionFromSlug,
-  getTotalCount,
   sectionLabel,
 } from "@/lib/catalog2027";
 import { isValidLocale, locales, type Locale } from "@/lib/i18n";
@@ -103,7 +102,7 @@ export default async function SectionPage({
           <div className="lg-promo-gap"><FacadePromo lang={lang} /></div>
         ) : null}
         <TagChips lang={lang} section={sec} />
-        <CatalogClient lang={lang} models={models} variant="catalog" total={getTotalCount()} />
+        <CatalogClient lang={lang} models={models} variant="catalog" />
       </div>
       {/* SEO: tanlash qo'llanmasi (asosiy so'rov — trotuar plitkasi) va eksport sahifalariga havolalar */}
       {sec === "trotuar" ? <PavingGuide lang={lang} /> : null}

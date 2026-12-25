@@ -7,7 +7,6 @@ import {
   READY_SECTIONS,
   SECTION_SLUGS,
   getReadyBySection,
-  getReadyModels,
   modelImage,
   readySectionFromSlug,
   sectionLabel,
@@ -91,7 +90,7 @@ export default async function ReadySectionPage({ params }: { params: Promise<{ l
       />
       <div className="wrap sec">
         {models.length ? (
-          <CatalogClient lang={lang} models={models} variant="catalog" searchPlaceholder={r.searchPlaceholder} foundLabel={r.foundLabel} total={getReadyModels().length} />
+          <CatalogClient lang={lang} models={models} variant="catalog" searchPlaceholder={r.searchPlaceholder} foundLabel={r.foundLabel} />
         ) : (
           <div className="ct-note">
             <b>{r.emptyTitle}</b>

@@ -121,7 +121,6 @@ export const en: UiDictionary = {
   },
   catalog: {
     found: 'models found',
-    inCatalog: 'in catalog',
     searchPlaceholder: 'Code or name: 70, Monako',
     sort: 'Sort',
     sortPopular: 'Most requested',

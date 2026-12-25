@@ -16,7 +16,6 @@ import {
   type Filters,
 } from '@/lib/catalogFilters';
 import { type Locale } from '@/lib/i18n';
-import { pluralCategory } from '@/lib/i18n';
 import { useUi, type ClientUi } from '@/components/site/UiProvider';
 import dynamic from 'next/dynamic';
 import { ProductCard } from '@/components/catalog2027/ProductCard';
@@ -138,7 +137,6 @@ export function CatalogClient({
   models,
   initialQuery,
   variant,
-  total,
   searchPlaceholder,
   foundLabel,
 }: {
@@ -150,8 +148,6 @@ export function CatalogClient({
   searchPlaceholder?: string;
   /** "ta model topildi" o'rniga (tayyor mahsulotlarda — "ta mahsulot topildi"). */
   foundLabel?: string;
-  /** Katalogdagi barcha modellar soni (server beradi — katalog ma'lumoti mijoz bundle'iga kirmasin). */
-  total: number;
 }) {
   const ui = useUi();
   const t = ui.catalog;
@@ -284,7 +280,7 @@ export function CatalogClient({
               </label>
             </div>
             <span className="cat-count">
-              <b>{filtered.length}</b> {foundLabel || t.found} · {t.inCatalog} {total}
+              <b>{filtered.length}</b> {foundLabel || t.found}
             </span>
             {tags.length > 0 ? (
               <div className="cat-tags">
@@ -351,7 +347,7 @@ export function CatalogClient({
             ) : null}
             {variant === 'home' ? (
               <a className="sps-btn sps-btn--link" href={`/${lang}/catalog`}>
-                {t.allCatalog} · {total} {pluralCategory(lang, total, ui.models)} →
+                {t.allCatalog} →
               </a>
             ) : null}
           </div>
