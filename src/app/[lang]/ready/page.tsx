@@ -10,7 +10,6 @@ import {
   getActiveReadySections,
   getReadyCounts,
   getReadyModels,
-  getTotalCount,
   modelImage,
   sectionCoverImage,
   sectionLabel,
@@ -153,7 +152,7 @@ export default async function ReadyPage({ params }: { params: Promise<{ lang: st
         <h2 className="h2" style={{ marginBottom: 'var(--space-5)' }}>
           {r.allTitle}
         </h2>
-        <CatalogClient lang={lang} models={models} variant="catalog" searchPlaceholder={r.searchPlaceholder} foundLabel={r.foundLabel} total={models.length} />
+        <CatalogClient lang={lang} models={models} variant="catalog" searchPlaceholder={r.searchPlaceholder} foundLabel={r.foundLabel} />
       </div>
       <section className="sec sec-alt">
         <div className="wrap ct-note">
@@ -161,7 +160,7 @@ export default async function ReadyPage({ params }: { params: Promise<{ lang: st
           <span>
             {r.moldsCross}{' '}
             <a href={`/${lang}/catalog`}>
-              {r.moldsLink} · {getTotalCount()} {t.models.many}
+              {r.moldsLink}
             </a>
           </span>
           {contacts}

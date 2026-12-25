@@ -121,7 +121,6 @@ export const ru: UiDictionary = {
   },
   catalog: {
     found: 'моделей найдено',
-    inCatalog: 'в каталоге',
     searchPlaceholder: 'Код или название: 70, Монако',
     sort: 'Сортировка',
     sortPopular: 'Часто запрашивают',

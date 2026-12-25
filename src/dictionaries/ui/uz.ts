@@ -125,7 +125,6 @@ export const uz = {
   },
   catalog: {
     found: 'ta model topildi',
-    inCatalog: 'katalogda',
     searchPlaceholder: 'Kod yoki nom: 70, Monako',
     sort: 'Saralash',
     sortPopular: "Ko‘p so‘raladigan",
