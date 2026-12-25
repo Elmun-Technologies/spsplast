@@ -118,6 +118,11 @@ test('5. Umumiy CSP: butun saytga qo\'yiladi, productionda, haqiqiy xavf (object
   // chiqadi (brauzerda tasdiqlangan, 2026-11-12).
   const directive = (name) => csp.value.split(';').map((d) => d.trim()).find((d) => d.startsWith(`${name} `)) || '';
   assert.match(directive('img-src'), /\bblob:/, "img-src'da blob: yo'q — 3D teksturalar yuklanmaydi");
+  // Metrika https'dan tashqari WebSocket va iframe ham ochadi (jonli saytda bloklangan edi, 2026-12-25).
+  for (const host of ['mc.yandex.ru', 'mc.yandex.com']) {
+    assert.ok(directive('connect-src').includes(`wss://${host}`), `connect-src'da wss://${host} yo'q`);
+    assert.ok(directive('frame-src').includes(`https://${host}`), `frame-src'da https://${host} yo'q`);
+  }
   assert.match(directive('connect-src'), /\bblob:/, "connect-src'da blob: yo'q — 3D teksturalar yuklanmaydi");
 });
 
