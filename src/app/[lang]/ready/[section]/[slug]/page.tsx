@@ -74,8 +74,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return pageMetadata({
     lang: locale,
     path: modelPath(m),
-    title: readySeoTitle(name, localizedText(m.subtitle, locale) ?? '', size),
-    description: `${name}${size ? ` ${size}` : ''} — ${sub}. ${r.priceNote}`,
+    title: readySeoTitle(name, localizedText(m.subtitle, locale) ?? '', size, m.code),
+    description: `${name}${m.code ? ` (${m.code})` : ''}${size ? ` ${size}` : ''} — ${sub}. ${r.priceNote}`,
     image: modelImage(m) ?? undefined,
     // Rasmsiz mahsulot indekslanmaydi (qoliplardagi kabi `autoNoindex`) — rasm qo'shilgach o'zi ochiladi.
     noindex: !hasAnyImage(m),

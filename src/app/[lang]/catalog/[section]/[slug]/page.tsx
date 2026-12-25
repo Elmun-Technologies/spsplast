@@ -41,9 +41,10 @@ export function generateStaticParams() {
  * Bir xil bo'lim + o'lcham modellari bir xil tavsif olardi (~560 sahifa, SERP'da takror). Model nomi bosh qismga qo'shiladi;
  * tavsif nomni allaqachon o'z ichiga olsa yoki 160 belgidan oshsa — o'zgarmaydi.
  */
-function modelDescription(name: string, base: string): string {
+function modelDescription(name: string, base: string, code?: string | null): string {
   if (base.toLowerCase().includes(name.toLowerCase())) return base;
-  const full = `${name} — ${base}`;
+  // Kod bir xil nom/o'lchamli qoliplarni (KPL-001/007, PL-002/012/014) ajratadi.
+  const full = `${name}${code ? ` (${code})` : ''} — ${base}`;
   return full.length <= 160 ? full : base;
 }
 
@@ -66,6 +67,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
       subtitle && subtitle.length >= 50
         ? subtitle
         : `${subtitle || sectionLabel(model.section, locale)}${size ? ` · ${size} mm` : ''}. ${getUi(locale).seo.leadCta}`,
+      model.code,
     ),
     image: modelImage(model) ?? undefined,
     imageAlt: name,
