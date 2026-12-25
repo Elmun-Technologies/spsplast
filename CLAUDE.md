@@ -890,7 +890,8 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     Bosma nusxalar (3 mm vylet) Drive'da alohida «Bosma uchun (tipografiya)» papkasida. Ikkalasi ham repoda yo'q; sayt PDF'i o'zgarsa Drive'dagini ham yangilang.
 - **Devor g'ishti qoliplari — haqiqiy surat (2026-12-26, egasi: «qolipini tabiiysini qo'ymagan»; `scripts/3d/sahna/devor-gishti-2026-12-26/README.md`)** — keep them:
   - `qoya-relyefli-gisht`, `qatlamli-relyefli-gisht`, `pogonali-gisht-paneli`: qolip = egasining surati (perspektiva to'g'rilangan, fon va qo'l olingan), quyma va devor
-    relyefi shu suratdan olingan, terilishi qolipdagidek. Arxivdagi 3D model/renderlar taxminiy edi — qaytarmang. Fayl nomlari o'zgarmagan → baza sync kerak emas.
+    relyefi shu suratdan olingan, terilishi qolipdagidek. Natija sahnasi — egasining asl fasad
+    renderi (SPS karnizi, nalichnigi, pilyastri bilan), faqat devor yuzasi g'ishtga almashtirilgan (`comp.py`); o'ylab topilgan deraza/uy qo'ymang. Arxivdagi 3D model/renderlar taxminiy edi — qaytarmang. Fayl nomlari o'zgarmagan → baza sync kerak emas.
   - Fasad qoliplari katalogiga «Devor gʻishti» bo'limi qo'shildi (81–84-betlar, jami 85 bet). Betdagi QR'lar `/uz/catalog/facade/<slug>` ga olib boradi —
     bu uch slug'ni o'zgartirmang. O'lchamlar noma'lum («Soʻrov boʻyicha»); `chuqur-silliq-gisht` ning surati yo'q — egasidan kutilmoqda.
   - «4 ТАЛИ» → «4 ШТ» (F23–F25, tayyor fasad 5, 95–97-betlar; sayt nomi `catalog-add-2026-12-26-z-tali.json`, slug o'zgarmagan).

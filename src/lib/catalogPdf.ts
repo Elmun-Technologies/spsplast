@@ -10,7 +10,7 @@ export const CATALOG_PDFS = [
   { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261225a' },
   // «Fasad dekori uchun qoliplar» (o'zbekcha, 85 bet — 82–84: devor g'ishti; har qolip betida QR → `/q/<kod>` → fasad konstruktori). 2026-12-26, egasi:
   // jami 4 ta katalog — eski ruscha 89 betlik `sps-katalog-fasad.pdf` olib tashlandi (301 → shu fayl), hamma tilda shu ochiladi.
-  { key: 'fasad', file: '/catalog/pdf/sps-fasad-dekori-qoliplari.pdf?v=20261226a' },
+  { key: 'fasad', file: '/catalog/pdf/sps-fasad-dekori-qoliplari.pdf?v=20261226b' },
   // Tayyor fasad mahsulotlari (bosma "FASAD MAHSULOT" 2027, 104 bet) — faqat /ready sahifalarida
   { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261226a' },
   // 2026-12-01: yevrozabor qoliplari (A4 yotiq, zavoddagi asl qolip suratlari + qolip relyefidan qurilgan seksiya).
