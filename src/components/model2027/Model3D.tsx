@@ -6,6 +6,8 @@ import { MODEL3D } from './model3d.generated';
 import { MODEL3D_PHOTOS } from './model3d-photos.generated';
 import { TERING_HOLES } from './tering-holes.generated';
 import { TeringPanel } from './TeringPanel';
+import { DETAL3D } from './detal3d.generated';
+import { Detal3D } from './Detal3D';
 
 type Entry = { id: string; have: string[]; poster: boolean };
 const MAP: Record<string, Entry> = MODEL3D;
@@ -86,8 +88,10 @@ export function Model3D({ slug, lang }: { slug: string; lang: Locale }) {
               <img key={f} src={`${base}/${f}`} alt={t.sahna} loading="lazy" style={{ width: '100%', borderRadius: 10, display: 'block' }} />
             ))}
           </div>
+        ) : DETAL3D.includes(e.id) ? (
+          on ? <Detal3D key={tab} id={e.id} tab={tab} lang={lang} /> : <div className="d3" />
         ) : (
-        <div style={{ height: 'min(66vh, 520px)', borderRadius: 12, overflow: 'hidden', background: 'radial-gradient(#3d3b38, #121314)' }}>
+        <div className="d3">
             {on && (
               <MV
                 key={tab}
@@ -103,7 +107,7 @@ export function Model3D({ slug, lang }: { slug: string; lang: Locale }) {
                 camera-orbit="25deg 62deg 72%"
                 environment-image="neutral"
                 interaction-prompt="auto"
-                style={{ width: '100%', height: '100%' }}
+                style={{ width: '100%', height: '100%', background: 'transparent' }}
               />
             )}
           </div>

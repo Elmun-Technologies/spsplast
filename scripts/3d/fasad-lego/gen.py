@@ -29,7 +29,7 @@ MAT = [{'name': 'M', 'pbrMetallicRoughness': {'baseColorFactor': [1, 1, 1, 1], '
 def raster(id, gw, gh):
     """GLB ustki yuzasi -> balandlik xaritasi (mm, 1 mm/px): qatorlar = z (yuqoridan pastga), ustunlar = x."""
     j, bn = glb_read(f'{PUB}/{id}/mahsulot.glb'); V = []; F = []; n = 0
-    for m in j['meshes']:
+    for m in j['meshes'][:1]:  # 0 — quymaning o'zi; asos va plankalar kerak emas
         for p in m['primitives']:
             v = acc(j, bn, p['attributes']['POSITION']).astype(float); f = acc(j, bn, p['indices']).reshape(-1, 3).astype(int)
             V.append(v); F.append(f + n); n += len(v)

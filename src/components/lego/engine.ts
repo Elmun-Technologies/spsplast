@@ -24,7 +24,7 @@ type S = Slot & { on: boolean; t0: number; dir: 1 | -1 | 0; g0: number; gd: 1 | 
 type Batch = { cat: Cat; top: boolean; mesh: InstancedMesh; mat: MeshStandardMaterial; idx: number[] };
 
 const MM = 0.001;
-const V = '?v=1';
+const V = '?v=2';
 const BASE = '/3d/fasad-lego';
 const Z: Record<Cat, number> = { wall: 0, decor: 0, pilaster: 0, capital: 2, cornice: 0, trim: 0, wincap: 4, lintel: 0, plinth: 60 };
 const GAP = 1.5; // mm — detallar orasidagi ingichka chok

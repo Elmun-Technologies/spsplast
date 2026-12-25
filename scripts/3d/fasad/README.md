@@ -21,7 +21,7 @@ npm run 3d:fasad -- TP-008 KRN-005   # faqat shu kodlar
 node scripts/gen-3d-photos.mjs   # "Obyektda" tabi: faqat katalog sahnasi (r_04), QR sahifa galereyasi/posteri
 ```
 
-Kerak: `pip install numpy scipy fast-simplification` (boshqa hech narsa; Blender kerak emas).
+Kerak: `pip install numpy scipy pillow fast-simplification mapbox_earcut` (Blender kerak emas). Fakturalar: `python3 scripts/3d/fasad/asos.py`.
 
 ## Nima qiladi
 
@@ -31,7 +31,9 @@ Kerak: `pip install numpy scipy fast-simplification` (boshqa hech narsa; Blender
 - **qolip** — shu relyefning ko‘zgudagi teskarisi: 3 mm devorli lotok, 15 mm bort, yumaloq burchak, chetida lab.
 - **terilgan** — eski sahnadagi joylashuv (devor + tugunlar) saqlanadi, faqat mahsulot to‘ri almashadi.
 - Qirralar 40° dan o‘tkir bo‘lsa keskin qoladi, aks holda silliq (burchak normalari).
-- Uchlar rangi (`COLOR_0`) — yengil soxta soya: botiq joylar biroz to‘qroq, oq-oq modelda relyef aniq ko‘rinadi.
+- Yengil soxta soya (AO) — GLB ichidagi kichik JPEG tekstura (2026-12-25 gacha uchlar rangi edi: katta uchburchaklarda yelpig‘ichsimon dog‘ berardi).
+- `items.json` maydonlari: `inv` (xarita qolipdan olingan — relyef teskari), `rot`, `flip`, `choklar`, `kes`, `juft`, `L`/`W` — `togri()` va `build()` ga qarang.
+- `qolip.glb` da `quyish` animatsiyasi, `mahsulot.glb` da asos va osma plankalar, `terilgan.glb` da g‘isht devor.
 - STL xaritalarida chetdagi qolip devori / etak qoldig‘i olib tashlanadi, asos qalinligi `dep` ga keltiriladi
   (relyefning o‘zi o‘zgarmaydi) — `clean_relief()`.
 - Fayl nomlari, o‘lcham va o‘qlar o‘zgarmaydi → sayt kodi, `model3d.generated.ts` va QR sahifalar tegilmaydi.
