@@ -120,8 +120,8 @@ export const uz = {
     loading: 'Katalog yuklanmoqda…',
     error: 'Varaqlagich ochilmadi. PDF’ni yuklab oling:',
     hint: 'Burchakdan torting yoki o‘q tugmalarini bosing',
-    note: 'Fasad dekori qoliplari katalogi o‘zbek tilida, qolganlari rus tilida.',
-    tabs: { trotuar: 'Trotuar plitkasi', fasad: 'Fasad qoliplari', sutrang: 'Fasad dekori qoliplari', 'fasad-mahsulot': 'Tayyor fasad mahsulotlari', yevrozabor: 'Yevrozabor va skameykalar' },
+    note: 'Fasad qoliplari katalogi o‘zbek tilida, qolganlari rus tilida.',
+    tabs: { trotuar: 'Bruschatka qoliplari', fasad: 'Fasad qoliplari', 'fasad-mahsulot': 'Tayyor fasad', yevrozabor: 'Skameyka va zabor qoliplari' },
   },
   catalog: {
     found: 'ta model topildi',

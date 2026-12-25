@@ -20,56 +20,56 @@
  "fasad-pogonali-gisht-paneli-mold-a": {
   "src": "media-src/live/pogonali-gisht-paneli-qolip.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.4792,
+  "method": "kompozitsiya alfa",
+  "cover": 0.8306,
   "edge": 0.0,
-  "note": "ichki teshiklar to'ldirildi (3.0%)",
-  "sha": "f98ae0572fef3c73"
+  "note": "2026-12-26: egasining haqiqiy surati (Devor_gishti_3_qolip), perspektiva to‘g‘rilangan, kontur chizilgan; images:bg qayta yasamasin",
+  "sha": "4352073941c79b32"
  },
  "fasad-pogonali-gisht-paneli-tile-a": {
   "src": "media-src/live/pogonali-gisht-paneli-plitka.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.4864,
+  "method": "kompozitsiya alfa",
+  "cover": 0.6683,
   "edge": 0.0,
-  "note": "",
-  "sha": "05015419f4dce9a4"
+  "note": "2026-12-26: relyefi qolip suratidan olingan quyma (scripts/3d/sahna/devor-gishti-2026-12-26); alfa = render; images:bg qayta yasamasin",
+  "sha": "779dfc94daf42230"
  },
  "fasad-qatlamli-relyefli-gisht-mold-a": {
   "src": "media-src/live/qatlamli-relyefli-gisht-qolip.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.347,
+  "method": "kompozitsiya alfa",
+  "cover": 0.7783,
   "edge": 0.0,
-  "note": "",
-  "sha": "9867e5805e54b8a3"
+  "note": "2026-12-26: egasining haqiqiy surati (Devor_gishti_3_qolip), perspektiva to‘g‘rilangan, kontur chizilgan; images:bg qayta yasamasin",
+  "sha": "3bbaccaab87842fa"
  },
  "fasad-qatlamli-relyefli-gisht-tile-a": {
   "src": "media-src/live/qatlamli-relyefli-gisht-plitka.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.2835,
+  "method": "kompozitsiya alfa",
+  "cover": 0.6419,
   "edge": 0.0,
-  "note": "",
-  "sha": "c5fea855f3fe09e0"
+  "note": "2026-12-26: relyefi qolip suratidan olingan quyma (scripts/3d/sahna/devor-gishti-2026-12-26); alfa = render; images:bg qayta yasamasin",
+  "sha": "626a475d30b2bd7d"
  },
  "fasad-qoya-relyefli-gisht-mold-a": {
   "src": "media-src/live/qoya-relyefli-gisht-qolip.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.4967,
+  "method": "kompozitsiya alfa",
+  "cover": 0.7767,
   "edge": 0.0,
-  "note": "",
-  "sha": "342f61f3475487e9"
+  "note": "2026-12-26: egasining haqiqiy surati (Devor_gishti_3_qolip), perspektiva to‘g‘rilangan, kontur chizilgan; images:bg qayta yasamasin",
+  "sha": "78b5b7100a07270c"
  },
  "fasad-qoya-relyefli-gisht-tile-a": {
   "src": "media-src/live/qoya-relyefli-gisht-plitka.jpg",
   "status": "ok",
-  "method": "rembg isnet-general-use",
-  "cover": 0.2825,
+  "method": "kompozitsiya alfa",
+  "cover": 0.6411,
   "edge": 0.0,
-  "note": "",
-  "sha": "04dbff3edbeb8a53"
+  "note": "2026-12-26: relyefi qolip suratidan olingan quyma (scripts/3d/sahna/devor-gishti-2026-12-26); alfa = render; images:bg qayta yasamasin",
+  "sha": "54c574ec1b394a3a"
  },
  "fasad-rus-2-2-mold-a": {
   "src": "media-src/factory/DSC03167.JPG_20260927203018.jpg",

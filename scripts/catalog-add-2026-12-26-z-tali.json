@@ -1,0 +1,26 @@
+{
+  "comment": "2026-12-26: «tali» — o'zbekcha so'z, ruscha nomda tushunarsiz edi. Tayyor fasad katalogi 5, 95–97-betlar bilan bir xil. Slug o'zgarmagan.",
+  "patch": {
+    "f23-4-tali-travertin-tayyor": {
+      "name": {
+        "uz": "Travertin, 4 talik",
+        "ru": "Травертин, 4 шт",
+        "en": "Travertine, 4 pieces"
+      }
+    },
+    "f24-4-tali-tosh-tayyor": {
+      "name": {
+        "uz": "Tosh, 4 talik",
+        "ru": "Камень, 4 шт",
+        "en": "Stone, 4 pieces"
+      }
+    },
+    "f25-6-tali-tosh-tayyor": {
+      "name": {
+        "uz": "Tosh, 6 talik",
+        "ru": "Камень, 6 шт",
+        "en": "Stone, 6 pieces"
+      }
+    }
+  }
+}

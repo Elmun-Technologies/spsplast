@@ -16,8 +16,8 @@ test('PDF kataloglar siqilmasdan beriladi (Content-Encoding: identity) — aks h
 
 test('saytdagi PDF kataloglar linearizatsiyalanmagan (obyekt oqimlari) va 100 MiB dan kichik', () => {
   const ts = fs.readFileSync(path.join(ROOT, 'src/lib/catalogPdf.ts'), 'utf8');
-  const files = [...new Set([...ts.matchAll(/\/catalog\/pdf\/([a-z0-9-]+\.pdf)/g)].map((x) => x[1]))];
-  assert.ok(files.length >= 5, `kutilgandan kam katalog: ${files.length}`);
+  const files = [...new Set([...ts.matchAll(/file: '\/catalog\/pdf\/([a-z0-9-]+\.pdf)/g)].map((x) => x[1]))];
+  assert.equal(files.length, 4, `saytda jami 4 ta katalog bo'lishi kerak (egasi, 2026-12-26): ${files.length}`);
   for (const f of files) {
     const p = path.join(ROOT, 'public/catalog/pdf', f);
     const size = fs.statSync(p).size;
@@ -28,4 +28,13 @@ test('saytdagi PDF kataloglar linearizatsiyalanmagan (obyekt oqimlari) va 100 Mi
     fs.closeSync(fd);
     assert.ok(!head.toString('latin1').includes('/Linearized'), `${f}: linearizatsiyalangan — scripts/pdf/compress_catalog.py bilan qayta saqlang (qpdf --object-streams=generate)`);
   }
+});
+
+test("eski katalog havolalari ochilaveradi: ?c=sutrang va sps-katalog-fasad.pdf", () => {
+  const ts = fs.readFileSync(path.join(ROOT, 'src/lib/catalogPdf.ts'), 'utf8');
+  assert.match(ts, /sutrang: 'fasad'/);
+  const r = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/redirects-2027.json'), 'utf8'));
+  const list = Array.isArray(r) ? r : r.redirects;
+  const hit = list.find((x) => x.source === '/catalog/pdf/sps-katalog-fasad.pdf');
+  assert.equal(hit?.destination, '/catalog/pdf/sps-fasad-dekori-qoliplari.pdf');
 });

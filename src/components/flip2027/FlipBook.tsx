@@ -7,7 +7,7 @@ type Cat = { key: string; label: string; file: string };
 type Txt = { pdf: string; prev: string; next: string; page: string; of: string; loading: string; error: string; hint: string };
 
 /** pdf.js sahifa renderi: faqat ko'rinadigan atrofdagi sahifalar chiziladi (PDF Range bilan bo'laklab yuklanadi). */
-export function FlipBook({ cats, initial, t }: { cats: Cat[]; initial: string; t: Txt }) {
+export function FlipBook({ cats, initial, aliases, t }: { cats: Cat[]; initial: string; aliases: Record<string, string>; t: Txt }) {
   const [key, setKey] = useState<string | null>(null);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
   const [cur, setCur] = useState(0);
@@ -20,9 +20,10 @@ export function FlipBook({ cats, initial, t }: { cats: Cat[]; initial: string; t
 
   // Statik sahifa: ?c=fasad ni brauzerda o'qiymiz (server searchParams o'qimaydi).
   useEffect(() => {
-    const q = new URLSearchParams(window.location.search).get('c');
+    const c = new URLSearchParams(window.location.search).get('c');
+    const q = c ? (aliases[c] ?? c) : null;
     setKey(cats.some((c) => c.key === q) ? q : initial);
-  }, [cats, initial]);
+  }, [cats, initial, aliases]);
 
   useEffect(() => {
     let dead = false;

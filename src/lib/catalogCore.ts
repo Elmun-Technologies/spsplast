@@ -48,8 +48,10 @@ export type Model = {
  * belgilaydi; tirik surat yoki admin'dan yuklangan rasm bu nomda bo'lmaydi — belgi o'zi yo'qoladi.
  */
 export function isRenderImage(src: string | null | undefined): boolean {
-  return !!src && /-3d\.webp(?:\?|$)/.test(src);
+  return !!src && (/-3d\.webp(?:\?|$)/.test(src) || NAMED_RENDER.test(src));
 }
+/** Fayl nomida `-3d` bo'lmagan renderlar: devor g'ishti natijalari va surati hali yo'q «Chuqur silliq» qolipi (2026-12-26). */
+const NAMED_RENDER = /(?:gisht|gisht-paneli)-scene(?:-sm)?\.webp|chuqur-silliq-gisht-mold-a\.webp/;
 
 /**
  * Tayyor mahsulotning asosiy rasmi fonli haqiqiy surat (`…-foto.webp` / `-foto-sm.webp`, masalan skameykalar) —
