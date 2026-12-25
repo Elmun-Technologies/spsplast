@@ -19,7 +19,7 @@ export type Section = string;
 export type Localized = { uz: string | null; ru: string | null; en: string | null };
 
 export type Mold = { l: string; size: string | null; depth: string | null; g: number | null };
-export type Tile = { l: string; size: string | null; per: string | null };
+export type Tile = { l: string; size: string | null; per: string | null; cap?: number | null };
 
 export type Model = {
   key: string;
@@ -287,11 +287,18 @@ export function modelSetSize(m: Model): 1 | 2 | 3 {
   return n >= 3 ? 3 : n === 2 ? 2 : 1;
 }
 
-/** Kalkulyator: qolip soni = ceil(m² × dona_1m²); vazn = m² × kg. */
+/**
+ * Kalkulyator: qolip soni. `per` — 1 m² ga ketadigan plitka (dona), `cap` — bitta qolipdagi katak soni
+ * (kub 53×53: 1 qolipda 6 ta). To'plam bo'lsa har bir qolip alohida yaxlitlanib qo'shiladi; bitta qolip bir nechta
+ * o'lchamni birga quysa (Dubay 3 × 1) `cap` shu o'lchamlar soniga teng.
+ */
 export function calcMolds(m: Model, m2: number): number | null {
-  const per = Number(String(m.tiles[0]?.per ?? '').replace(',', '.'));
-  if (!Number.isFinite(per) || per <= 0) return null;
-  return Math.ceil(m2 * per);
+  const num = (v: unknown) => Number(String(v ?? '').replace(',', '.'));
+  const rows = m.tiles.map((t) => ({ per: num(t.per), cap: num(t.cap) || 1 }));
+  if (!rows.length || rows.some((r) => !Number.isFinite(r.per) || r.per <= 0)) return null;
+  // Bitta qolip — hamma o'lcham birga: avval qo'shib, keyin yaxlitlanadi
+  if (m.molds.length <= 1) return Math.ceil(m2 * rows.reduce((s, r) => s + r.per / r.cap, 0) - 1e-9);
+  return rows.reduce((s, r) => s + Math.ceil((m2 * r.per) / r.cap - 1e-9), 0);
 }
 
 export function calcWeight(m: Model, m2: number): number | null {
@@ -322,6 +329,12 @@ export function modelMoldSize(m: Model): string | null {
 
 export function modelPerM2(m: Model): string | null {
   return m.tiles[0]?.per || null;
+}
+
+/** "1 m² uchun" qatori: to'plamda har o'lcham alohida — `A 11 · B 11`. */
+export function modelPerM2List(m: Model): string | null {
+  if (m.tiles.length < 2 || m.tiles.some((t) => !t.per)) return null;
+  return m.tiles.map((t) => `${t.l} ${t.per}`).join(' · ');
 }
 
 /** Qolip harfi (A/B/C) — to'plam izohida: "2 (A + B)". */

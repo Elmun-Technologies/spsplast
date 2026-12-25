@@ -1485,8 +1485,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "01",
    "nameRu": "МОНАКО",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1507,8 +1507,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "02",
    "nameRu": "ОРНАМЕНТ",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1528,8 +1528,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "03",
    "nameRu": "ЯЛТА",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1550,8 +1550,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "04",
    "nameRu": "ЦВЕТОК",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1571,8 +1571,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "05",
    "nameRu": "МАГНА",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1593,8 +1593,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "06",
    "nameRu": "АЗАРА",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1614,8 +1614,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "07",
    "nameRu": "ПАРУС",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1636,8 +1636,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "08",
    "nameRu": "ТРАВЕРТИНО",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1657,8 +1657,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "09",
    "nameRu": "ВЕРСАЧЕ 1",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1679,8 +1679,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "10",
    "nameRu": "ЗАНЖИР",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1699,14 +1699,18 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "100",
-   "nameRu": "ТОМИР 20×20 КВАДРАТ",
-   "size": "200×200×25",
+   "nameRu": "ТОМИР 1",
+   "size": "200×200",
    "depth": "25",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t101",
@@ -1714,13 +1718,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "101",
    "nameRu": "ЗИНА 1",
-   "size": "300×300×30",
+   "size": "300×300",
    "depth": "30",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t102",
@@ -1728,27 +1736,35 @@
    "familyRu": "Тротуарная плитка",
    "label": "102",
    "nameRu": "ЗИНА 2",
-   "size": "300×300×30",
+   "size": "300×300",
    "depth": "30",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t103",
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "103",
-   "nameRu": "ЮЛДУЗ ЗВЕЗДА",
-   "size": "320×320×40",
+   "nameRu": "ЮЛДУЗ (ЗВЕЗДА)",
+   "size": "90×160",
    "depth": "40",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t104",
@@ -1756,13 +1772,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "104",
    "nameRu": "АФСОНА",
-   "size": "320×320×40",
+   "size": "330×195",
    "depth": "35",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t105",
@@ -1770,13 +1790,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "105",
    "nameRu": "ВЕРСАЛ",
-   "size": "300×300×30",
+   "size": "100×100",
    "depth": "25",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t106",
@@ -1784,13 +1808,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "106",
    "nameRu": "ЧАРОГОН 1",
-   "size": "360×250×40",
+   "size": "110×110",
    "depth": "25",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t107",
@@ -1798,13 +1826,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "107",
    "nameRu": "ЧАРОГОН 2",
-   "size": "300×300×30",
+   "size": "175×175",
    "depth": "25",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t108",
@@ -1812,13 +1844,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "108",
    "nameRu": "ФЛАЖОК",
-   "size": "295×295×45",
+   "size": "100×100",
    "depth": "30",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t109",
@@ -1826,13 +1862,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "109",
    "nameRu": "ОКЕАН 25×50",
-   "size": "250×500×50",
+   "size": "500×250",
    "depth": "50",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t11",
@@ -1840,8 +1880,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "11",
    "nameRu": "СЕТКА",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1861,13 +1901,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "110",
    "nameRu": "КУБИКИ 25×50",
-   "size": "250×500×50",
+   "size": "500×250",
    "depth": "50",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t111",
@@ -1875,13 +1919,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "111",
    "nameRu": "ШЕРШАВЫЙ 25×50",
-   "size": "250×500×50",
+   "size": "500×250",
    "depth": "50",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t112",
@@ -1889,13 +1937,136 @@
    "familyRu": "Тротуарная плитка",
    "label": "112",
    "nameRu": "ТРАВЕРТИНО 30×40",
-   "size": "300×400×48",
+   "size": "300×400",
    "depth": "48",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t113",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "113",
+   "nameRu": "АНТАРА",
+   "size": "290×190",
+   "depth": "45",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t114",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "114",
+   "nameRu": "АНТАРА 2",
+   "size": "290×190",
+   "depth": "45",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t115",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "115",
+   "nameRu": "НАЦИОНАЛ 1",
+   "size": "100×100",
+   "depth": "30",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t116",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "116",
+   "nameRu": "НАЦИОНАЛ 2",
+   "size": "100×100",
+   "depth": "30",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t117",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "117",
+   "nameRu": "МИЛЛИОН",
+   "size": "200×170",
+   "depth": null,
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t118",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "118",
+   "nameRu": "КРЫМ · ВАЛДАЙ · САЯНЫ",
+   "size": "200×200",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t119",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "119",
+   "nameRu": "ЛАБИРИНТ",
+   "size": "400×400",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t12",
@@ -1903,8 +2074,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "12",
    "nameRu": "РИО",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1920,13 +2091,181 @@
    ]
   },
   {
+   "id": "t120",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "120",
+   "nameRu": "ДОРОЖКА КРУГЛАЯ",
+   "size": "400×400",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t121",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "121",
+   "nameRu": "ДОРОЖКА ПОЛОСА",
+   "size": "400×400",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t122",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "122",
+   "nameRu": "ПЛЕТЁНКА",
+   "size": "400×400",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t123",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "123",
+   "nameRu": "ПАРКЕТ",
+   "size": "300×600",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t124",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "124",
+   "nameRu": "СПИЛ ДЕРЕВА",
+   "size": "360×360",
+   "depth": "30",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t125",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "125",
+   "nameRu": "КАДАМ (ЛЕВЫЙ + ПРАВЫЙ)",
+   "size": "300×550",
+   "depth": "30",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t126",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "126",
+   "nameRu": "БОРДЮР ВЕРСАЧЕ",
+   "size": "600×160",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip"
+   ]
+  },
+  {
+   "id": "t127",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "127",
+   "nameRu": "БОРДЮР ВЕРСАЧЕ СЕТКА",
+   "size": "600×160",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip"
+   ]
+  },
+  {
+   "id": "t128",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "128",
+   "nameRu": "ТОМИР 2",
+   "size": "53×53",
+   "depth": "25",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t129",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "129",
+   "nameRu": "ФАЙЗ 20×20 Х4",
+   "size": "53×53",
+   "depth": "25",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
    "id": "t13",
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "13",
    "nameRu": "ВИКИНГ",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1941,13 +2280,115 @@
    ]
   },
   {
+   "id": "t130",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "130",
+   "nameRu": "САХАРА (АЛЕЯ)",
+   "size": "100×100",
+   "depth": "30",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t131",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "131",
+   "nameRu": "АЛТАЙ",
+   "size": "200×100",
+   "depth": "40",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t132",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "132",
+   "nameRu": "ТЕРРАЦЦО 40×40",
+   "size": "400×400",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t133",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "133",
+   "nameRu": "ТЕРРАЦЦО 40×20",
+   "size": "400×200",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t134",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "134",
+   "nameRu": "ТЕРРАЦЦО 20×20",
+   "size": "200×200",
+   "depth": "50",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
+   "id": "t135",
+   "family": "trotuar",
+   "familyRu": "Тротуарная плитка",
+   "label": "135",
+   "nameRu": "ГИДРОПОНИКА (ЭКО-ГАЗОН)",
+   "size": "600×400",
+   "depth": "80",
+   "renders": [
+    "r_04"
+   ],
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
+  },
+  {
    "id": "t14",
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "14",
-   "nameRu": "ШЕРША",
-   "size": "300×300×30",
-   "depth": null,
+   "nameRu": "ШЕРША 1",
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1968,8 +2409,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "15",
    "nameRu": "ФЛОРИЯ",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -1989,8 +2430,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "16",
    "nameRu": "СТРЕЛКА",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2010,8 +2451,8 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "17",
-   "nameRu": "ВЕРСАЧИ",
-   "size": "300×300×30",
+   "nameRu": "ВЕРСАЧЕ 2",
+   "size": "300×300",
    "depth": "30",
    "renders": [
     "qolip_tik",
@@ -2032,8 +2473,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "18",
    "nameRu": "ПОЛОСА",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2075,8 +2516,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "20",
    "nameRu": "КАЛИФОРНИЯ Г",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2097,8 +2538,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "21",
    "nameRu": "ШАШКА",
-   "size": "300×300×30",
-   "depth": null,
+   "size": "300×300",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2118,8 +2559,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "22",
    "nameRu": "ДУБАЙ 40×40",
-   "size": "400×400×45",
-   "depth": null,
+   "size": "400×400",
+   "depth": "45",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2139,9 +2580,9 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "23",
-   "nameRu": "ЭКСКЛЮЗИВ 40×40",
-   "size": "400×400×45",
-   "depth": null,
+   "nameRu": "УЗОР 4 ГУЛ 40×40",
+   "size": "400×400",
+   "depth": "45",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2161,7 +2602,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "24",
    "nameRu": "ТРАВЕРТИНО 40×40",
-   "size": "400×400×45",
+   "size": "400×400",
    "depth": "45",
    "renders": [
     "qolip_tik",
@@ -2182,8 +2623,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "25",
    "nameRu": "ТАРОК",
-   "size": "300×400×50",
-   "depth": "50",
+   "size": "300×400",
+   "depth": "48",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2204,7 +2645,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "26",
    "nameRu": "УЗОР 50×25",
-   "size": "250×500×55",
+   "size": "500×250",
    "depth": "55",
    "renders": [
     "qolip_tik",
@@ -2225,7 +2666,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "27",
    "nameRu": "ПАРКЕТ 12×36",
-   "size": "120×360×40",
+   "size": "120×360",
    "depth": "40",
    "renders": [
     "qolip_tik",
@@ -2246,8 +2687,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "28",
    "nameRu": "ГУРУЧ",
-   "size": "200×200×20",
-   "depth": "20",
+   "size": "53×53",
+   "depth": "25",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2266,8 +2707,8 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "29",
-   "nameRu": "БОДОМ",
-   "size": "200×200×25",
+   "nameRu": "БОДОМ 2",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -2288,8 +2729,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "30",
    "nameRu": "АСТАНА",
-   "size": "200×200×25",
-   "depth": "25",
+   "size": "72×72",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2310,8 +2751,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "31",
    "nameRu": "ЮЛДУЗ",
-   "size": "200×200×25",
-   "depth": "25",
+   "size": "72×72",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2331,7 +2772,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "32",
    "nameRu": "ТУРКМАН ГУЛИ",
-   "size": "298×298×38",
+   "size": "72×72",
    "depth": "30",
    "renders": [
     "qolip_tik",
@@ -2351,9 +2792,9 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "33",
-   "nameRu": "ЭКСКЛЮЗИВ 20×20",
-   "size": "200×200×25",
-   "depth": "25",
+   "nameRu": "ЭКСКЛЮЗИВ 30×30 ×4",
+   "size": "72×72",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2373,7 +2814,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "34",
    "nameRu": "АЛЕЯ 1",
-   "size": "240×240×45",
+   "size": "100×100",
    "depth": "45",
    "renders": [
     "qolip_tik",
@@ -2393,9 +2834,9 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "35",
-   "nameRu": "АЛЕЯ ШЕРШАВОЕ",
-   "size": "240×240×45",
-   "depth": "45",
+   "nameRu": "АЛЕЯ ШЕРШАВАЯ",
+   "size": "240×240",
+   "depth": null,
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2414,8 +2855,8 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "36",
-   "nameRu": "ТОМИР",
-   "size": "200×200×25",
+   "nameRu": "ТОМИР 3",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -2436,7 +2877,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "37",
    "nameRu": "НОВВОТ",
-   "size": "200×200×25",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -2457,7 +2898,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "38",
    "nameRu": "ПАРКЕТ 20×20",
-   "size": "200×200×25",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -2478,7 +2919,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "39",
    "nameRu": "УЗОР 20×20",
-   "size": "200×200×25",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -2498,8 +2939,8 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "40",
-   "nameRu": "БОДОМ 20×20",
-   "size": "200×200×25",
+   "nameRu": "БОДОМ 1",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -2520,8 +2961,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "41",
    "nameRu": "РОМБИК СТАРЫЙ",
-   "size": "195×330×35",
-   "depth": null,
+   "size": "330×195",
+   "depth": "35",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2542,8 +2983,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "42",
    "nameRu": "РОМБИК НОВЫЙ",
-   "size": "195×330×35",
-   "depth": null,
+   "size": "330×195",
+   "depth": "35",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2563,8 +3004,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "43",
    "nameRu": "ДУБАЙ КАМЕННЫЙ",
-   "size": null,
-   "depth": null,
+   "size": "90×120",
+   "depth": "35",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2584,8 +3025,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "44",
    "nameRu": "ДУБАЙ ШЕРШАВЫЙ",
-   "size": null,
-   "depth": null,
+   "size": "90×120",
+   "depth": "35",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2605,8 +3046,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "45",
    "nameRu": "ДУБАЙ ГЛЯНЕЦ",
-   "size": null,
-   "depth": null,
+   "size": "90×120",
+   "depth": "35",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -2626,7 +3067,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "46",
    "nameRu": "КИРПИЧ 10×20×5",
-   "size": "100×200×50",
+   "size": "200×100",
    "depth": "50",
    "renders": [
     "qolip_tik",
@@ -2669,7 +3110,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "48",
    "nameRu": "ПАРУС 18×36",
-   "size": "180×360×38",
+   "size": "180×90",
    "depth": "38",
    "renders": [
     "qolip_tik",
@@ -2690,7 +3131,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "49",
    "nameRu": "ГЛАДКИЙ 18×36",
-   "size": "180×360×38",
+   "size": "83×83",
    "depth": "30",
    "renders": [
     "qolip_tik",
@@ -2711,7 +3152,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "50",
    "nameRu": "ДОЖДИК 18×36",
-   "size": "180×360×38",
+   "size": "83×83",
    "depth": "30",
    "renders": [
     "qolip_tik",
@@ -2732,7 +3173,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "51",
    "nameRu": "КАБАНЧИК 17×17",
-   "size": "170×170×25",
+   "size": "60×60",
    "depth": "20",
    "renders": [
     "qolip_tik",
@@ -2753,7 +3194,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "52",
    "nameRu": "МОЗАЙКА",
-   "size": "200×200×25",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -2774,7 +3215,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "53",
    "nameRu": "АЗАЛИЯ 1",
-   "size": "290×290×45",
+   "size": "190×190",
    "depth": "45",
    "renders": [
     "qolip_tik",
@@ -2795,7 +3236,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "54",
    "nameRu": "АЗАЛИЯ 2",
-   "size": "290×290×45",
+   "size": "190×190",
    "depth": "45",
    "renders": [
     "qolip_tik",
@@ -2816,7 +3257,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "55",
    "nameRu": "ОНА-БОЛА 1",
-   "size": "200×200×30",
+   "size": "135×135",
    "depth": "30",
    "renders": [
     "qolip_tik",
@@ -2837,7 +3278,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "56",
    "nameRu": "ОНА-БОЛА 2",
-   "size": "200×200×30",
+   "size": "135×135",
    "depth": "30",
    "renders": [
     "qolip_tik",
@@ -2858,7 +3299,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "57",
    "nameRu": "АЗИЯ",
-   "size": "150×300×40",
+   "size": "190×190",
    "depth": "40",
    "renders": [
     "qolip_tik",
@@ -2879,7 +3320,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "58",
    "nameRu": "АЗИЯ 1",
-   "size": "290×290×45",
+   "size": "290×290",
    "depth": "45",
    "renders": [
     "qolip_tik",
@@ -2901,7 +3342,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "59",
    "nameRu": "АЗИЯ 2",
-   "size": null,
+   "size": "290×290",
    "depth": "45",
    "renders": [
     "qolip_tik",
@@ -2923,7 +3364,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "60",
    "nameRu": "АЗИЯ 3",
-   "size": "300×420×42",
+   "size": "170×170",
    "depth": "42",
    "renders": [
     "qolip_tik",
@@ -2944,7 +3385,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "61",
    "nameRu": "БУХОРО",
-   "size": "210×210×40",
+   "size": "320×175",
    "depth": "40",
    "renders": [
     "qolip_tik",
@@ -2965,7 +3406,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "62",
    "nameRu": "АФИНА",
-   "size": "215×215×40",
+   "size": "125×410",
    "depth": "40",
    "renders": [
     "qolip_tik",
@@ -2987,8 +3428,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "63",
    "nameRu": "РОККИ",
-   "size": "200×295×45",
-   "depth": null,
+   "size": "295×200",
+   "depth": "45",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3008,7 +3449,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "64",
    "nameRu": "КОСТОЧКА",
-   "size": "160×225×50",
+   "size": null,
    "depth": "50",
    "renders": [
     "qolip_tik",
@@ -3030,8 +3471,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "65",
    "nameRu": "3D",
-   "size": "300×300×30",
-   "depth": "30",
+   "size": "100×395",
+   "depth": "35",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3052,8 +3493,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "66",
    "nameRu": "4D",
-   "size": "175×175×25",
-   "depth": "25",
+   "size": "90×345",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3072,8 +3513,8 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "67",
-   "nameRu": "ВЕГАС",
-   "size": null,
+   "nameRu": "ВЕГАС 1",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -3094,7 +3535,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "68",
    "nameRu": "РОЯЛЬ 1",
-   "size": "135×280×30",
+   "size": "100×295",
    "depth": "30",
    "renders": [
     "qolip_tik",
@@ -3116,7 +3557,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "69",
    "nameRu": "РОЯЛЬ 2",
-   "size": null,
+   "size": "100×100",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -3138,7 +3579,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "70",
    "nameRu": "ФАРОВОН",
-   "size": "150×150×25",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -3159,8 +3600,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "71",
    "nameRu": "АЛЕЯ 2",
-   "size": "240×240×35",
-   "depth": "35",
+   "size": "220×220",
+   "depth": "45",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3180,9 +3621,9 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "72",
-   "nameRu": "САФИР",
-   "size": "140×140×25",
-   "depth": "25",
+   "nameRu": "САПФИР",
+   "size": "60×60",
+   "depth": "20",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3202,8 +3643,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "73",
    "nameRu": "АЛЕЯ УЗОР",
-   "size": "270×270×45",
-   "depth": "45",
+   "size": "135×135",
+   "depth": "35",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3222,8 +3663,8 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "74",
-   "nameRu": "КАБАНЧИК 15×15",
-   "size": "150×150×25",
+   "nameRu": "ШЕРША 2",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -3244,7 +3685,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "75",
    "nameRu": "КАБАНЧИК 17,5 С РИСУНКОМ",
-   "size": "175×175×30",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -3265,7 +3706,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "76",
    "nameRu": "МУМТОЗ",
-   "size": "265×345×40",
+   "size": "110×110",
    "depth": "40",
    "renders": [
     "qolip_tik",
@@ -3285,8 +3726,8 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "77",
-   "nameRu": "МАРОККО",
-   "size": "265×345×40",
+   "nameRu": "МАРОКАШ",
+   "size": "110×110",
    "depth": "40",
    "renders": [
     "qolip_tik",
@@ -3306,8 +3747,8 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "78",
-   "nameRu": "МАРОККО 2",
-   "size": "265×345×40",
+   "nameRu": "МАРОКАШ 2",
+   "size": null,
    "depth": "40",
    "renders": [
     "qolip_tik",
@@ -3327,9 +3768,9 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "79",
-   "nameRu": "НИКОЛАЙ ГЛАДКИЙ",
-   "size": "125×250×30",
-   "depth": "30",
+   "nameRu": "НИКОЛАЙ 3 ГЛАДКИЙ",
+   "size": "53×53",
+   "depth": "25",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3349,7 +3790,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "80",
    "nameRu": "НИКОЛАЙ ШЕРШАВЫЙ",
-   "size": "125×250×30",
+   "size": "175×55",
    "depth": "30",
    "renders": [
     "qolip_tik",
@@ -3370,8 +3811,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "81",
    "nameRu": "ХОККЕЙ",
-   "size": "160×275×45",
-   "depth": "45",
+   "size": "290×170",
+   "depth": "40",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3392,7 +3833,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "82",
    "nameRu": "ПАЛЬМА",
-   "size": "240×300×38",
+   "size": "175×115",
    "depth": "38",
    "renders": [
     "qolip_tik",
@@ -3414,7 +3855,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "83",
    "nameRu": "ВЕНТИЛЯТОР",
-   "size": "240×260×38",
+   "size": "290×300",
    "depth": "38",
    "renders": [
     "qolip_tik",
@@ -3436,7 +3877,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "84",
    "nameRu": "ВИНДОВС",
-   "size": null,
+   "size": "100×100",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -3458,7 +3899,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "85",
    "nameRu": "ОРХИДЕЯ",
-   "size": null,
+   "size": "160×360",
    "depth": "40",
    "renders": [
     "qolip_tik",
@@ -3479,8 +3920,8 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "86",
-   "nameRu": "НИКОЛАЙ 2",
-   "size": "125×250×30",
+   "nameRu": "НИКОЛАЙ 3 БОДОМ",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -3501,7 +3942,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "87",
    "nameRu": "ВЬЕТНАМ",
-   "size": "175×175×25",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -3522,8 +3963,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "88",
    "nameRu": "КАБАНЧИК 10×10",
-   "size": "100×100×10",
-   "depth": null,
+   "size": "100×100",
+   "depth": "10",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3542,8 +3983,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "89",
    "nameRu": "АЛЕЯ 3",
-   "size": null,
-   "depth": "45",
+   "size": "96×168",
+   "depth": "30",
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3563,7 +4004,7 @@
    "familyRu": "Тротуарная плитка",
    "label": "90",
    "nameRu": "МАГНА С КУБИКОМ",
-   "size": "300×300×30",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip_tik",
@@ -3583,9 +4024,9 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "91",
-   "nameRu": "ПАРКЕТ ПОД ДЕРЕВО",
-   "size": "120×360×40",
-   "depth": "40",
+   "nameRu": "ПАРКЕТ ПОД ДЕРЕВО С УЗОРОМ",
+   "size": "120×360",
+   "depth": null,
    "renders": [
     "qolip_tik",
     "r_03",
@@ -3618,14 +4059,18 @@
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "93",
-   "nameRu": "ВЕГАС 2 ШЕРШАВЫЙ",
-   "size": "350×350×38",
+   "nameRu": "ВЕГАС 2 (ШЕРШАВЫЙ)",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t94",
@@ -3633,13 +4078,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "94",
    "nameRu": "ОРНАМЕНТ 18×36",
-   "size": "180×360×38",
+   "size": "83×83",
    "depth": "30",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t95",
@@ -3647,8 +4096,8 @@
    "familyRu": "Тротуарная плитка",
    "label": "95",
    "nameRu": "ДУБАЙ ОКРУЖНОСТЬ",
-   "size": null,
-   "depth": null,
+   "size": "275×275",
+   "depth": "40",
    "renders": [
     "qolip",
     "sahna"
@@ -3661,13 +4110,17 @@
    "familyRu": "Тротуарная плитка",
    "label": "96",
    "nameRu": "БУМЕРАНГ",
-   "size": "150×150×25",
+   "size": "150×150",
    "depth": "25",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t97",
@@ -3675,41 +4128,53 @@
    "familyRu": "Тротуарная плитка",
    "label": "97",
    "nameRu": "ГЛЯНЕЦ 15×15",
-   "size": "150×150×25",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t98",
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "98",
-   "nameRu": "ТОМИР 15×15",
-   "size": "150×150×25",
+   "nameRu": "ТОМИР 4",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "t99",
    "family": "trotuar",
    "familyRu": "Тротуарная плитка",
    "label": "99",
-   "nameRu": "БОДОМ 15×15",
-   "size": "150×150×25",
+   "nameRu": "БОДОМ 3",
+   "size": "53×53",
    "depth": "25",
    "renders": [
     "qolip",
-    "sahna"
+    "r_04"
    ],
-   "glb": []
+   "glb": [
+    "mahsulot",
+    "qolip",
+    "terilgan"
+   ]
   },
   {
    "id": "tp-001",

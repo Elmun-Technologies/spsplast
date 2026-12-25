@@ -7,7 +7,7 @@ import type { Locale } from '@/lib/i18n';
  * Trotuar fayli eski nom bilan qoldi — tashqi havolalar uzilmasin.
  */
 export const CATALOG_PDFS = [
-  { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261223a' },
+  { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261225a' },
   { key: 'fasad', file: '/catalog/pdf/sps-katalog-fasad.pdf?v=20261223a' },
   // «Fasad dekori uchun qoliplar» (o'zbekcha, 81 bet; 2026-12-25 nashri: bo'limlarga ajratilgan, kodlarsiz, har qolip betida QR →
   // `/q/<kod>` → fasad konstruktori). Fasad bo'limlarida o'zbek tilida shu ochiladi, ru/en da — ruscha `fasad` (ikkalasi ham tablarda).
@@ -17,7 +17,7 @@ export const CATALOG_PDFS = [
   // 2026-12-01: yevrozabor qoliplari (A4 yotiq, zavoddagi asl qolip suratlari + qolip relyefidan qurilgan seksiya).
   // 2026-12-02, egasi: alohida skameyka katalogi yo'q — skameyka qoliplari ham shu katalogda (eski
   // sps-katalog-skameyka.pdf o'chirildi, 301 -> shu fayl: scripts/extract/build_redirects_2027.py).
-  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261223a' },
+  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261225a' },
 ] as const;
 
 export type CatalogKey = (typeof CATALOG_PDFS)[number]['key'];

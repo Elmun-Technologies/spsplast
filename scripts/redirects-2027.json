@@ -767,6 +767,21 @@
    "statusCode": 301
   },
   {
+   "source": "/uz/catalog/paving/19-eksklyuziv",
+   "destination": "/uz/catalog/paving/29-eksklyuziv-30-30-4-sakkiz-qirra",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/catalog/paving/19-eksklyuziv",
+   "destination": "/ru/catalog/paving/29-eksklyuziv-30-30-4-sakkiz-qirra",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/catalog/paving/19-eksklyuziv",
+   "destination": "/en/catalog/paving/29-eksklyuziv-30-30-4-sakkiz-qirra",
+   "statusCode": 301
+  },
+  {
    "source": "/uz/product/g001-floriya",
    "destination": "/uz/catalog/paving/15-floriya",
    "statusCode": 301
@@ -898,12 +913,12 @@
   },
   {
    "source": "/uz/product/g014-eksklyuziv",
-   "destination": "/uz/catalog/paving/19-eksklyuziv",
+   "destination": "/uz/catalog/paving/29-eksklyuziv-30-30-4-sakkiz-qirra",
    "statusCode": 301
   },
   {
    "source": "/ru/product/g014-eksklyuziv",
-   "destination": "/ru/catalog/paving/19-eksklyuziv",
+   "destination": "/ru/catalog/paving/29-eksklyuziv-30-30-4-sakkiz-qirra",
    "statusCode": 301
   },
   {
@@ -978,12 +993,12 @@
   },
   {
    "source": "/uz/product/g022-dubay-shersha",
-   "destination": "/uz/catalog/paving/14-shersha",
+   "destination": "/uz/catalog/paving/40-dubay-shershaviy",
    "statusCode": 301
   },
   {
    "source": "/ru/product/g022-dubay-shersha",
-   "destination": "/ru/catalog/paving/14-shersha",
+   "destination": "/ru/catalog/paving/40-dubay-shershaviy",
    "statusCode": 301
   },
   {
@@ -1048,12 +1063,12 @@
   },
   {
    "source": "/uz/product/g029-4d-shersha",
-   "destination": "/uz/catalog/paving/14-shersha",
+   "destination": "/uz/catalog/paving/61-4d",
    "statusCode": 301
   },
   {
    "source": "/ru/product/g029-4d-shersha",
-   "destination": "/ru/catalog/paving/14-shersha",
+   "destination": "/ru/catalog/paving/61-4d",
    "statusCode": 301
   },
   {

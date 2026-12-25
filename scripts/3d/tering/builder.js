@@ -69,6 +69,28 @@ const fmtArea = (v) => v.toLocaleString(TXT.locale, { minimumFractionDigits: 2, 
 const easeInOut = (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
 
 /** Plitkaning yuqoriga qaragan yuzalari proyeksiyasi (m²) — relyef va faskalar bilan. */
+/** To'g'ri to'rtburchak bo'lmagan plitka (yulduz, romb, bumerang …) lotokda o'z shaklida: tepadan proyeksiya. */
+function outline(t, wpx, hpx) {
+  if (t.area > 0.955 * t.w * t.d) return '';
+  let d = '';
+  let n = 0;
+  for (const { geometry } of t.parts) {
+    const pos = geometry.getAttribute('position');
+    const idx = geometry.getIndex();
+    const total = idx ? idx.count : pos.count;
+    const at = (i) => (idx ? idx.getX(i) : i);
+    for (let i = 0; i < total; i += 3) {
+      const v = [at(i), at(i + 1), at(i + 2)];
+      if (v.some((k) => pos.getY(k) < t.ymin * 0.5)) continue;
+      const q = v.map((k) => [((pos.getX(k) - t.xmin) / t.w) * wpx, ((pos.getZ(k) - t.zmin) / t.d) * hpx]);
+      if ((q[1][0] - q[0][0]) * (q[2][1] - q[0][1]) - (q[1][1] - q[0][1]) * (q[2][0] - q[0][0]) > 0) q.reverse();
+      d += 'M' + q.map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L') + 'Z';
+      n += 1;
+    }
+  }
+  return n && n < 1500 ? `path('${d}')` : '';
+}
+
 function topArea(geometry) {
   const pos = geometry.getAttribute('position');
   const idx = geometry.getIndex();
@@ -339,8 +361,10 @@ export function mount(root, opts) {
   let dragging = null;
   let tint = { type: null, slot: null };
 
-  const tileCss = () => {
-    const m = tileMats[0];
+  const tileCss = (t) => {
+    // har plitka turi o'z rangida (Афсона: yulduz terrakota, romb krem …)
+    const own = t && t.tiles[0] && t.tiles[t.tiles.length - 1].material;
+    const m = own ? { mat: own } : tileMats[0];
     return m ? '#' + m.mat.color.getHexString(SRGBColorSpace) : '#bbb';
   };
 
@@ -385,6 +409,11 @@ export function mount(root, opts) {
       const brick = document.createElement('i');
       brick.style.width = Math.max(14, Math.round(t.w * k)) + 'px';
       brick.style.height = Math.max(14, Math.round(t.d * k)) + 'px';
+      const clip = outline(t, parseInt(brick.style.width, 10), parseInt(brick.style.height, 10));
+      if (clip) {
+        brick.style.clipPath = clip;
+        brick.style.boxShadow = 'none';
+      }
       const label = document.createElement('span');
       card.append(brick, label);
       card.dataset.size = `${mm(t.w)}×${mm(t.d)}`;
@@ -397,7 +426,7 @@ export function mount(root, opts) {
         e.preventDefault();
         const float = brick.cloneNode(false);
         float.className = 'dg';
-        float.style.background = tileCss();
+        float.style.background = tileCss(t);
         float.style.left = e.clientX + 'px';
         float.style.top = e.clientY + 'px';
         document.body.appendChild(float);
@@ -442,10 +471,9 @@ export function mount(root, opts) {
   }
 
   function updateTray() {
-    const col = tileCss();
     for (const c of cards) {
       const left = c.t.slots.reduce((n, s) => n + (s.placed ? 0 : 1), 0);
-      c.brick.style.background = col;
+      c.brick.style.background = tileCss(c.t);
       if (c.left !== left) {
         c.left = left;
         c.label.textContent = left ? `${c.card.dataset.size} · ${left}` : `${c.card.dataset.size} · ${TXT.done}`;
@@ -553,6 +581,8 @@ export function mount(root, opts) {
         t = {
           parts: meshes.map((m) => ({ geometry: m.geometry, material: m.material, local: node === m ? null : m.matrix.clone() })),
           ymin: bb.min.y,
+          xmin: bb.min.x,
+          zmin: bb.min.z,
           w,
           d,
           // relyefli ustki yuza proyeksiyasi; to'g'ri to'rtburchakda gabaritdan oshmasin
