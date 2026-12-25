@@ -1,10 +1,13 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import dynamic from 'next/dynamic';
 import type { Locale } from '@/lib/i18n';
-import { TeringPanel } from './TeringPanel';
 import type { Model3DEntry } from './model3dEntry';
-import { Detal3D } from './Detal3D';
+
+// Ikkalasi ham faqat kerak bo'lganda yuklanadi (blok ekranga yaqinlashganda / tab bosilganda): sahifa JS byudjeti 200 KB.
+const Detal3D = dynamic(() => import('./Detal3D').then((m) => m.Detal3D), { ssr: false, loading: () => <div className="d3" /> });
+const TeringPanel = dynamic(() => import('./TeringPanel').then((m) => m.TeringPanel), { ssr: false, loading: () => <div className="d3" /> });
 
 const L: Record<Locale, { h: string; qolip: string; mahsulot: string; terilgan: string; sahna: string; tering: string; hint: string }> = {
   uz: { h: '3D ko‘rinish', qolip: 'Qolip', mahsulot: 'Mahsulot', terilgan: 'Terilgan', sahna: 'Obyektda', tering: 'Terib ko‘ring', hint: 'Aylantirish — barmoq bilan, yaqinlashtirish — ikki barmoq bilan' },
