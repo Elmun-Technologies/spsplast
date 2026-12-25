@@ -11,11 +11,13 @@ import type { Locale } from '@/lib/i18n';
  * Modellar: `scripts/3d/fasad/gen3d_fasad.py`. Fayl mazmuni o‘zgarsa — `V` ni oshiring (/3d/* 7 kun keshlanadi).
  */
 const V = '20261225a';
+/** `quyish` oxiri (generatordagi `quyish()` — 6,6 s), sekund. */
+const END = 6.55;
 
 type Vec = { x: number; y: number; z: number };
 type MV = HTMLElement & {
   loaded: boolean; paused: boolean; currentTime: number; duration: number; variantName: string | null;
-  cameraOrbit: string; cameraTarget: string; autoRotate: boolean; animationName: string;
+  cameraOrbit: string; cameraTarget: string; autoRotate: boolean;
   getDimensions(): Vec; getBoundingBoxCenter(): Vec; getFieldOfView(): number;
   jumpCameraToGoal(): void; resetTurntableRotation(t?: number): void; play(o?: { repetitions: number }): void; pause(): void;
 };
@@ -75,7 +77,7 @@ export function Detal3D({ id, tab, lang, poster }: { id: string; tab: string; la
   const pour = () => {
     const mv = ref.current;
     if (!mv?.loaded) return;
-    mv.animationName = 'quyish';
+    // `animation-name` atributda turadi: bu yerda berilsa, model-viewer uni keyinroq cheksiz takror bilan qayta ishga tushiradi.
     mv.currentTime = 0;
     mv.play({ repetitions: 1 });
     setRun('pour');
@@ -108,7 +110,14 @@ export function Detal3D({ id, tab, lang, poster }: { id: string; tab: string; la
       if (tab === 'mahsulot' && !still) mv.autoRotate = true;
       if (tab === 'qolip' && !still) timer = window.setTimeout(pour, 1400);
     };
-    const onDone = () => setRun('done');
+    // Quyma qolip orqasida tik turgan holatda qoladi (6,4 s dan keyin harakat yo‘q).
+    const hold = () => {
+      mv.pause();
+      mv.currentTime = END;
+      setRun('done');
+    };
+    const onDone = hold;
+    const watch = window.setInterval(() => !mv.paused && mv.currentTime >= END - 0.1 && hold(), 60);
     // Ro‘yxat o‘lchami o‘zgarsa (telefonni aylantirish) kadr qayta hisoblanadi.
     const ro = new ResizeObserver(() => mv.loaded && view(true));
     mv.addEventListener('load', onLoad);
@@ -117,6 +126,7 @@ export function Detal3D({ id, tab, lang, poster }: { id: string; tab: string; la
     if (mv.loaded) onLoad();
     return () => {
       window.clearTimeout(timer);
+      window.clearInterval(watch);
       ro.disconnect();
       mv.removeEventListener('load', onLoad);
       mv.removeEventListener('finished', onDone);
@@ -146,6 +156,7 @@ export function Detal3D({ id, tab, lang, poster }: { id: string; tab: string; la
         interpolation-decay="140"
         max-camera-orbit="auto 100deg 12m"
         min-camera-orbit="auto 5deg 0.05m"
+        animation-name={tab === 'qolip' ? 'quyish' : undefined}
         variant-name={termo && tab === 'mahsulot' ? core : undefined}
         style={{ width: '100%', height: '100%', background: 'transparent' }}
       />
