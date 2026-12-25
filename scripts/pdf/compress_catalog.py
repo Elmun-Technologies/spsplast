@@ -22,9 +22,9 @@ from PIL import Image
 from pikepdf import Name, PdfImage
 
 
-def shrink(pdf, obj, maxpx, q, recompress=False, ss=None):
+def shrink(pdf, obj, maxpx, q, recompress=False, ss=None, flate=False):
     w, h = int(obj.Width), int(obj.Height)
-    if max(w, h) <= maxpx and not (recompress and max(w, h) >= 600 and obj.get('/Filter') == Name.DCTDecode):
+    if max(w, h) <= maxpx and not (recompress and max(w, h) >= 600 and obj.get('/Filter') == Name.DCTDecode) and not (flate and max(w, h) >= 600 and obj.get('/Filter') == Name.FlateDecode and obj.get('/ColorSpace') != Name.DeviceGray):
         return False
     old_len = len(obj.read_raw_bytes())
     try:
@@ -87,6 +87,7 @@ def main():
     ap.add_argument('--q', type=int, default=72)
     ap.add_argument('--recompress', action='store_true', help="o'lchami --max dan kichik JPEG'larni ham shu sifatda qayta kodlash (kichraytirmasdan)")
     ap.add_argument('--ss', type=int, default=None, help='JPEG subsampling: 0 = 4:4:4 (eng tiniq), 2 = 4:2:0')
+    ap.add_argument('--flate', action='store_true', help="yo'qotishsiz (Flate) rangli kesmalarni ham JPEG qiladi (shaffoflik niqobi saqlanadi)")
     a = ap.parse_args()
     pdf = pikepdf.open(a.src)
     seen, n = set(), 0
@@ -99,7 +100,7 @@ def main():
         # SMask'ning o'zi ham Image — uni ota rasm bilan birga kichraytiramiz
         if obj.get('/ImageMask') or obj.get('/BitsPerComponent') == 1:
             continue
-        n += shrink(pdf, obj, a.max, a.q, a.recompress, a.ss)
+        n += shrink(pdf, obj, a.max, a.q, a.recompress, a.ss, a.flate)
     tmp = a.dst + '.tmp.pdf'
     pdf.remove_unreferenced_resources()
     pdf.save(tmp, compress_streams=True, object_stream_mode=pikepdf.ObjectStreamMode.generate)

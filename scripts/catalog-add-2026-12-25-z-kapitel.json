@@ -1,0 +1,11 @@
+{
+  "comment": "2026-12-25: KPL-007 va KPL-008 o'lchami eski bukletdan ko'chgan xato edi (400×1200, 500×1200 — kapitel bunday bo'lmaydi). KPL-007 = 125×200 (balandlik xaritasida 400 mm ichida ikkita kapitel yonma-yon), KPL-008 = 125×350 (egasining ruscha katalogi). O'zbekcha fasad dekori katalogi 71 va 73-betlar bilan bir xil.",
+  "patch": {
+    "kpl-007-15-kapitel-baza": {
+      "molds": [{ "l": "A", "size": "125×200", "depth": "65", "g": null }],
+      "tiles": [{ "l": "A", "size": "125×200", "per": null, "cap": null }]
+    },
+    "kpl-007-15-kapitel-baza-tayyor": { "tiles": [{ "l": "A", "size": "125×200", "per": null, "cap": null }] },
+    "kpl-008-30-kapitel-baza-tayyor": { "tiles": [{ "l": "A", "size": "125×350", "per": null, "cap": null }] }
+  }
+}

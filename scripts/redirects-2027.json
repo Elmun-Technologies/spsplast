@@ -2727,6 +2727,11 @@
    "statusCode": 301
   },
   {
+   "source": "/catalog/pdf/sps-sutrang-qoliplar-2027.pdf",
+   "destination": "/catalog/pdf/sps-fasad-dekori-qoliplari.pdf",
+   "statusCode": 301
+  },
+  {
    "source": "/uz/about",
    "destination": "/uz/production",
    "statusCode": 301

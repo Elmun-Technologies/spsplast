@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import type { CSSProperties, ReactNode } from 'react';
 import { isValidLocale, locales, type Locale } from '@/lib/i18n';
+import { FacadePromo } from '@/components/lego/FacadePromo';
 import { getUi } from '@/lib/ui';
 import { getPages } from '@/lib/pages';
 import { CONTACTS_2027 } from '@/lib/contacts2027';
@@ -297,6 +298,11 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
           </span>
         </a>
       </section>
+
+      {/* 6b. Fasad konstruktori (2026-12-24) */}
+      <div className="wrap hm2-sec hm2-sec--tight">
+        <FacadePromo lang={lang} />
+      </div>
 
       {/* 7. Fasad va termopanel qoliplari */}
       <div className="wrap hm2-sec hm2-sec--tight">

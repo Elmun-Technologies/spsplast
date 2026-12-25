@@ -39,6 +39,9 @@ export const ru: UiDictionary = {
     contact: 'Контакты',
   },
   menu: {
+    /** Suzuvchi AI yordamchi tugmasi. */
+    assistant: 'Задать вопрос',
+    builder: 'Соберите фасад сами',
     sales: 'Отдел продаж',
     telegram: 'Telegram',
     whatsapp: 'WhatsApp',
@@ -48,6 +51,7 @@ export const ru: UiDictionary = {
     productionExport: 'Производство и экспорт',
   },
   footer: {
+    builder: 'Соберите фасад сами',
     ctaTitle: 'Количество и цену рассчитает менеджер',
     about: 'Пластиковые формы для тротуарной плитки, фасада, забора и декора. Ташкент, Узбекистан.',
     catalog: 'Каталог',
@@ -113,7 +117,7 @@ export const ru: UiDictionary = {
     error: 'Не удалось открыть каталог. Скачайте PDF:',
     hint: 'Потяните за угол или используйте стрелки',
     note: '',
-    tabs: { trotuar: 'Тротуарная плитка', fasad: 'Формы для фасада', sutrang: 'Молочные формы 2027 (узб.)', 'fasad-mahsulot': 'Готовый фасад', yevrozabor: 'Еврозаборы и скамейки' },
+    tabs: { trotuar: 'Тротуарная плитка', fasad: 'Формы для фасада', sutrang: 'Формы для фасадного декора (узб.)', 'fasad-mahsulot': 'Готовый фасад', yevrozabor: 'Еврозаборы и скамейки' },
   },
   catalog: {
     found: 'моделей найдено',

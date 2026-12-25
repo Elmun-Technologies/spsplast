@@ -51,7 +51,7 @@ export const pagesServerUz = {
           "Zayafka himoyalangan serverdagi ma’lumotlar bazasida saqlanadi va savdo bo‘limining yopiq Telegram chatiga yuboriladi. Unga faqat SPS menejerlari kiradi. Ma’lumotlar hamkorlik davomida va qonunda belgilangan muddatlarda saqlanadi; so‘rovingiz bo‘yicha o‘chiriladi.",
         ],
         ul: [],
-        p2: [],
+        p2: ["AI yordamchi bilan yozishgan yoki gaplashgan bo‘lsangiz, suhbat ElevenLabs xizmatida qayta ishlanadi va uning matni ko‘pi bilan 90 kun saqlanadi. Ovoz yozuvi saqlanmaydi. Mikrofon faqat siz ovoz tugmasini bosganingizda yoqiladi. Suhbatda aytilgan ism va telefon bizga zayafkani o‘zingiz yuborganingizdan keyingina zayafka sifatida keladi."],
       },
       {
         id: 'p4',

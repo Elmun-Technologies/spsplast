@@ -631,7 +631,7 @@
    "familyRu": "Фасад",
    "label": "KPL-007",
    "nameRu": "15 КАПИТЕЛЬ БАЗА",
-   "size": "400×1200",
+   "size": "125×200",
    "depth": "65",
    "renders": [
     "qolip_tik",
@@ -649,7 +649,7 @@
    "familyRu": "Фасад",
    "label": "KPL-008",
    "nameRu": "30 КАПИТЕЛЬ БАЗА",
-   "size": "500×1200",
+   "size": "125×350",
    "depth": "85",
    "renders": [
     "qolip_tik",

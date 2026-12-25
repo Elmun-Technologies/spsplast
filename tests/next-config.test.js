@@ -100,7 +100,8 @@ test('5. Xavfsizlik sarlavhalari saqlanadi', async () => {
 
   assert.strictEqual(globalHeaders['X-Content-Type-Options'], 'nosniff');
   assert.strictEqual(globalHeaders['Referrer-Policy'], 'strict-origin-when-cross-origin');
-  assert.strictEqual(globalHeaders['Permissions-Policy'], 'camera=(), microphone=(), geolocation=(), payment=()');
+  // Mikrofon faqat o'zimizning sahifada: AI yordamchi bilan ovozli suhbat (2026-12-25).
+  assert.strictEqual(globalHeaders['Permissions-Policy'], 'camera=(), microphone=(self), geolocation=(), payment=()');
   assert.ok(globalHeaders['Strict-Transport-Security'].includes('max-age='));
 
   // Statik media uzoq muddat keshlanadi (suratlar deploy’siz o‘zgarmaydi).

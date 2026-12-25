@@ -160,6 +160,12 @@ def main() -> None:
         "destination": "/catalog/pdf/sps-yevrozabor-qoliplari.pdf",
         "statusCode": 301,
     })
+    # 2026-12-25, egasi: katalog nomida yil yozilmaydi
+    redirects.append({
+        "source": "/catalog/pdf/sps-sutrang-qoliplar-2027.pdf",
+        "destination": "/catalog/pdf/sps-fasad-dekori-qoliplari.pdf",
+        "statusCode": 301,
+    })
     for lang in LOCALES:
         for src, dst in static_map.items():
             stats["static"] += 1

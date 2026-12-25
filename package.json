@@ -23,6 +23,8 @@
     "catalog3d:build": "python3 scripts/extract/build_3d_catalog_2027.py",
     "3d:dark": "node scripts/3d/dark-viewer.mjs",
     "3d:fit": "node scripts/3d/fit-viewer.mjs",
+    "3d:lego": "node --experimental-strip-types scripts/3d/fasad-lego/pieces.mjs && python3 scripts/3d/fasad-lego/gen.py && node --experimental-strip-types scripts/3d/fasad-lego/thumbs.mjs",
+    "3d:lego-link": "node scripts/3d/fasad-lego/link.mjs",
     "3d:tering": "node scripts/3d/build-tering.mjs",
     "3d:fasad": "python3 scripts/3d/fasad/gen3d_fasad.py scripts/3d/fasad/items.json scripts/3d/fasad/hm public/3d public/3d",
     "audit:a11y": "node scripts/audit-a11y.mjs",
@@ -41,6 +43,7 @@
     "catalog:sync-2026-11-16": "node --experimental-strip-types scripts/catalog-sync.ts scripts/catalog-add-2026-11-16.json"
   },
   "dependencies": {
+    "@elevenlabs/client": "1.45.0",
     "drizzle-orm": "^0.45.4",
     "lucide-react": "^1.94.0",
     "next": "^16.5.3",
@@ -58,6 +61,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "@types/three": "0.186.0",
     "axe-core": "^4.14.1",
     "drizzle-kit": "^0.31.11",
     "esbuild": "0.25.12",

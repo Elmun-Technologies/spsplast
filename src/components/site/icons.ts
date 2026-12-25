@@ -1,4 +1,4 @@
-import { LayoutGrid, Search, ChartNoAxesColumn, ClipboardList, Phone, Menu, X, TriangleAlert, RotateCw, Download, Send, ArrowRight, MessageCircle } from 'lucide-react';
+import { LayoutGrid, Search, ChartNoAxesColumn, ClipboardList, Phone, Menu, X, TriangleAlert, RotateCw, Download, Send, ArrowRight, MessageCircle, Mic, MicOff, Square, ArrowUp, Plus } from 'lucide-react';
 
 /**
  * Lucide ikonlari (ds/README: 1.5px chiziq, currentColor).
@@ -18,6 +18,11 @@ export const Icon = {
   close: X,
   alert: TriangleAlert,
   refresh: RotateCw,
+  mic: Mic,
+  micOff: MicOff,
+  stop: Square,
+  up: ArrowUp,
+  plus: Plus,
 };
 
 export type IconName = keyof typeof Icon;

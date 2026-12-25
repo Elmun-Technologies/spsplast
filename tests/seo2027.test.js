@@ -138,7 +138,7 @@ test('3. sitemap: har URL 3 tilda, duplikat yo\'q (qoliplar + tayyor mahsulotlar
   const urls = entries.map((e) => e.url);
 
   assert.strictEqual(new Set(urls).size, urls.length, 'sitemap da duplikat URL bor');
-  // Statik sahifalar: 6 doimiy + modeli bor bo'limlar (bo'sh bo'lim sitemap'ga
+  // Statik sahifalar: 7 doimiy (2026-12-25: + /facade-builder) + modeli bor bo'limlar (bo'sh bo'lim sitemap'ga
   // kirmaydi — yupqa kontent).
   const counts = {};
   for (const m of models.models) counts[m.section] = (counts[m.section] || 0) + 1;
@@ -149,7 +149,7 @@ test('3. sitemap: har URL 3 tilda, duplikat yo\'q (qoliplar + tayyor mahsulotlar
   // SEO landing: teg sahifalari (≥ MIN_TAG_MODELS model) + 8 eksport davlati.
   const { getSeoTags, EXPORT_COUNTRIES } = await loadAliased('src/lib/seoPages.ts');
   const seoCount = getSeoTags().length + EXPORT_COUNTRIES.length;
-  const staticCount = 6 + nonEmptySections + seoCount + (readyModels.length ? 1 : 0) + readySections;
+  const staticCount = 7 + nonEmptySections + seoCount + (readyModels.length ? 1 : 0) + readySections;
   // Rasmi yo'q modellar sitemap'da yo'q (autoNoindex, audit 2026-11-02).
   const withImage = models.models.filter(hasImage).length;
   assert.strictEqual(entries.length, (staticCount + withImage) * 3,

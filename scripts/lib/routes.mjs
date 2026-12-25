@@ -56,6 +56,11 @@ export const AUDIT_ROUTES = [
   { path: '/uz/export/russia', lang: 'uz', expect: { jsonLd: ['BreadcrumbList', 'ItemList', 'FAQPage'] } },
   { path: '/en/export/georgia', lang: 'en', expect: { jsonLd: ['BreadcrumbList', 'ItemList', 'FAQPage'] } },
 
+  // Fasad konstruktori (2026-12-24)
+  { path: '/uz/facade-builder', lang: 'uz', expect: { jsonLd: ['BreadcrumbList'] } },
+  { path: '/ru/facade-builder', lang: 'ru', expect: { jsonLd: ['BreadcrumbList'] } },
+  { path: '/en/facade-builder', lang: 'en', expect: { jsonLd: ['BreadcrumbList'] } },
+
   { path: '/uz/partners', lang: 'uz', expect: { jsonLd: ['BreadcrumbList', 'FAQPage'] } },
   { path: '/ru/partners', lang: 'ru', expect: { jsonLd: ['BreadcrumbList', 'FAQPage'] } },
   { path: '/en/partners', lang: 'en', expect: { jsonLd: ['BreadcrumbList', 'FAQPage'] } },

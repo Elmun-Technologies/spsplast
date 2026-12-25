@@ -22,6 +22,9 @@ import {
   type Model,
 } from '@/lib/catalog2027';
 import { JsonLd } from '@/components/site/JsonLd';
+import { builderHref } from '@/components/lego/FacadePromo';
+import { builderPiece } from '@/components/lego/links';
+import { TEXT } from '@/components/lego/text';
 import { ReadyGallery } from '@/components/ready2027/ReadyGallery';
 import { ReadyActions } from '@/components/ready2027/ReadyActions';
 import { jsonLdBreadcrumb, jsonLdProduct, pageMetadata } from '@/lib/seo';
@@ -175,6 +178,12 @@ export default async function ReadyProductPage({ params }: { params: Promise<{ l
             <ReadyActions model={m} lang={lang} waHref={waHref} />
           </div>
         </div>
+
+        {builderPiece(m.slug) ? (
+          <a className="sps-btn sps-btn--outline" style={{ alignSelf: 'flex-start' }} href={builderHref(lang, builderPiece(m.slug))}>
+            {TEXT[lang].open}
+          </a>
+        ) : null}
 
         {related.length ? (
           <section className="hm-stack" aria-labelledby="rd-rel">

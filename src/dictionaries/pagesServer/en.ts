@@ -45,7 +45,7 @@ export const pagesServerEn: PagesServerDictionary = {
         h2: '3. Where it is stored',
         p: ['Your request is stored in a protected database on our server and sent to the sales team\'s private Telegram chat. Only SPS managers have access. Data is kept for the duration of our cooperation and the periods required by law, and deleted on request.'],
         ul: [],
-        p2: [],
+        p2: ["If you wrote or spoke to the AI assistant, the conversation is processed by the ElevenLabs service and its text is kept for up to 90 days. No voice recording is stored. The microphone turns on only when you press the voice button yourself. A name and phone number from the conversation become a request only when you send it yourself."],
       },
       {
         id: 'p4',

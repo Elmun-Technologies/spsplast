@@ -9,9 +9,9 @@ import type { Locale } from '@/lib/i18n';
 export const CATALOG_PDFS = [
   { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261223a' },
   { key: 'fasad', file: '/catalog/pdf/sps-katalog-fasad.pdf?v=20261223a' },
-  // «Fasad dekori uchun qoliplar 2027» (sutrang, o'zbekcha; 2026-12-23 dan 78 bet, 87 qolip — avval 60 bet; maket va manba — sayt
-  // repozitoriysidan tashqarida). Fasad bo'limlarida o'zbek tilida shu ochiladi, ru/en da — ruscha `fasad` (ikkalasi ham tablarda).
-  { key: 'sutrang', file: '/catalog/pdf/sps-sutrang-qoliplar-2027.pdf?v=20261223c' },
+  // «Fasad dekori uchun qoliplar» (o'zbekcha, 81 bet; 2026-12-25 nashri: bo'limlarga ajratilgan, kodlarsiz, har qolip betida QR →
+  // `/q/<kod>` → fasad konstruktori). Fasad bo'limlarida o'zbek tilida shu ochiladi, ru/en da — ruscha `fasad` (ikkalasi ham tablarda).
+  { key: 'sutrang', file: '/catalog/pdf/sps-fasad-dekori-qoliplari.pdf?v=20261225a' },
   // Tayyor fasad mahsulotlari (bosma "FASAD MAHSULOT" 2027, 104 bet) — faqat /ready sahifalarida
   { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261223a' },
   // 2026-12-01: yevrozabor qoliplari (A4 yotiq, zavoddagi asl qolip suratlari + qolip relyefidan qurilgan seksiya).

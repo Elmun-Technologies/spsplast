@@ -238,6 +238,7 @@ export function HeaderClient({
                   </b>
                 </a>
                 {readyView ? <a href={catalogHref}>{t.nav.molds}</a> : <a href={`/${lang}/ready`}>{t.nav.ready}</a>}
+                <a href={`/${lang}/facade-builder`}>{t.menu.builder}</a>
                 <a href={`/${lang}/partners`}>{t.nav.partners}</a>
                 <a href={`/${lang}/production`}>{t.menu.productionExport}</a>
                 <a href={`/${lang}/contact`}>{t.nav.contact}</a>

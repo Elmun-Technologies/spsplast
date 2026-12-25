@@ -70,7 +70,9 @@ const nextConfig = {
                 // teksturalarni blob URL orqali o'qiydi; bo'lmasa relyef teksturasiz chiqadi.
                 `img-src 'self' data: blob: ${ANALYTICS_HOSTS.join(' ')}`,
                 "font-src 'self'",
-                `connect-src 'self' blob: ${ANALYTICS_HOSTS.join(' ')}`,
+                // api.elevenlabs.io — AI yordamchi (matn va ovoz, WebSocket). Boshqa hech narsa u yerdan yuklanmaydi:
+                // ovoz worklet'lari public/vendor/elevenlabs da turadi.
+                `connect-src 'self' blob: https://api.elevenlabs.io wss://api.elevenlabs.io ${ANALYTICS_HOSTS.join(' ')}`,
                 // YouTube/Vimeo (audit 2026-11-02, 3-bosqich: zavod videosi) — faqat embed
                 // iframe uchun, admin'dagi havoladan ID ajratib olingach (src/lib/video2027.ts).
                 "frame-src 'self' https://www.googletagmanager.com https://www.youtube.com https://player.vimeo.com",
@@ -91,7 +93,7 @@ const nextConfig = {
           ...cspHeaders,
           { key: 'X-XSS-Protection', value: '1; mode=block' },
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=()' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(self), geolocation=(), payment=()' },
           { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
           { key: 'X-DNS-Prefetch-Control', value: 'on' },
         ],

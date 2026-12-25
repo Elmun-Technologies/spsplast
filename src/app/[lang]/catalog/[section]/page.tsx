@@ -14,6 +14,7 @@ import { getUi, pluralModels } from "@/lib/ui";
 import { CatalogClient } from "@/components/catalog2027/CatalogClient";
 import { CatalogHead } from "@/components/catalog2027/CatalogHead";
 import { catalogKeyForSection } from "@/lib/catalogPdf";
+import { FacadePromo } from "@/components/lego/FacadePromo";
 import { JsonLd } from "@/components/site/JsonLd";
 import { jsonLdBreadcrumb, pageMetadata } from "@/lib/seo";
 import { seoOverride } from "@/lib/seoOverrides";
@@ -98,6 +99,9 @@ export default async function SectionPage({
         lead={t.seo.leadCta}
       />
       <div className="wrap sec">
+        {sec === "termopanel" || sec === "fasad_dekor" ? (
+          <div className="lg-promo-gap"><FacadePromo lang={lang} /></div>
+        ) : null}
         <TagChips lang={lang} section={sec} />
         <CatalogClient lang={lang} models={models} variant="catalog" total={getTotalCount()} />
       </div>
