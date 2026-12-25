@@ -52,6 +52,7 @@ const nextConfig = {
       'https://analytics.google.com',
       'https://region1.google-analytics.com',
       'https://mc.yandex.ru',
+      'https://mc.yandex.com', // Metrika tashrif ma'lumotini O'zbekistondan shu manzilga ham yuboradi (2026-12-25 da bloklanayotgan edi)
       'https://connect.facebook.net',
       'https://www.facebook.com',
       'https://analytics.tiktok.com',

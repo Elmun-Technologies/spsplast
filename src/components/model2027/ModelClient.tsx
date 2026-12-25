@@ -112,7 +112,10 @@ export function ModelClient({
 
   const volume = Math.max(0, Number(String(m2).replace(',', '.')) || 0);
   /** Qolip/plitka surati (fonsiz) ko'rinishida o'lcham chizig'i: plitka/qolip eni, mm. */
-  const dimWidth = (model.tiles[0]?.size || model.molds[0]?.size || '').split('×')[0]?.trim() || null;
+  // O'lcham chizig'i faqat bitta kvadrat qolipda: «300×600» ning qaysi tomoni suratda yotiqligi ma'lum emas
+  // (TP-001 da uzun tomon ostida «300 mm» chiqardi), to'plamda esa chiziq uch qolip ostidan o'tardi. O'lcham yonidagi jadvalda bor.
+  const dims = (model.tiles[0]?.size || model.molds[0]?.size || '').split('×').map((x) => x.trim());
+  const dimWidth = model.molds.length === 1 && dims[0] && dims[0] === dims[1] ? dims[0] : null;
   const stepM2 = (delta: number) => setM2(String(Math.max(0, (Number(String(m2).replace(',', '.')) || 0) + delta)));
   const molds = calcMolds(model, volume);
   const weight = calcWeight(model, volume);
