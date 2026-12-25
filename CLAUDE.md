@@ -883,6 +883,14 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - **Skameyka** (`scripts/3d/skameyka-2026-12-25/`): 6 qolip va 5 natija egasining 6000×4000 asl suratlaridan qayta ishlangan (rang tabiiy, chet to'liq, AI yo'q); qora qolip — och fonda,
     krem qolip — to'q fonda. Komfort natijasi — 116-kadr. 22–25-betlardagi rasm foni toza oq.
   - Ochiq (egasidan): `docs/data-questions-katalog-2026-12-25.md`.
+- **«FASAD MAHSULOT» (tayyor fasad) katalogi — bosmaga tayyor nashr (2026-12-25, egasi; `scripts/pdf/fasad-mahsulot-2026-12-25.py`)** — keep them:
+  - Har model betida mahsulot BIR XIL och studiya oynasida (manba — saytdagi `tayyor-<slug>-scene.webp`, ya'ni katalog = sayt). Oldin yarmi oynasiz, sariq/pushti
+    kesma edi; ularning rangi egasining krem renderiga moslandi (`scripts/extract/studiya_krem_2026_12_25.py`, AI yo'q).
+  - 9–11-bet devorlaridagi suv belgi va telefon teskari hisob bilan olindi (g'isht/beton fakturasi asl), fon — bet rangi. 29/38-bet sahnasi (FSD-009) AI bilan
+    buzilgan suv belgili nusxa edi — asl renderga almashtirildi. KPL-007 = 125×200. BP-005 sahnasi saytda ham suv belgisiz.
+  - Ochiq: KRN-004 kodi ikki mahsulotda (18×120 va 35×120); «4 ТАЛИ / 6 ТАЛИ» — ruscha nomi egasidan.
+- **3D ro'yxatlari mijozga tushmasin (2026-12-25)**: `Model3D` yozuvni prop bilan oladi (`model3dEntry()` — serverda); `*.generated` xaritalarni mijoz
+  komponentiga import qilsangiz har model sahifasi 200 KB chegaradan oshadi (`tests/tering3d.test.js`).
 - **Fasad dekori katalogi — yangi nashr (2026-12-25, egasi)**: `sps-fasad-dekori-qoliplari.pdf` (81 bet, `?c=sutrang`; eski `sps-sutrang-qoliplar-2027.pdf` dan 301):
   bo'limlarga ajratilgan, Q-kodlarsiz, yilsiz («2027» yozilmaydi), har qolip betida QR. Veb nusxa: `compress_catalog.py --max 2400 --q 88 --ss 0 --recompress --flate`
   (65 MB); bosma asl nusxa (134 MB, 3 mm vylet) repoda yo'q — egasida.

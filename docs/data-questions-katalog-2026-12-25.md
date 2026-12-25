@@ -18,3 +18,8 @@
 
 ## Saytda takror ko'rinadigan skameyka qoliplari
 S01 va S03 naqshi — Классик, S05 — Усимлик, S06 — Панжара bilan bir xil. Alohida qolipmi (chap/o'ng) yoki takrormi?
+
+## Tayyor fasad katalogi («FASAD MAHSULOT»)
+
+- **KRN-004** kodi ikki xil karnizda turibdi: 18×120 (47-bet) va 35×120 (51-bet). Ikkinchisining to'g'ri kodi qaysi?
+- **«4 ТАЛИ» / «6 ТАЛИ»** (95–97-betlar) — ruscha nomi qanday bo'lsin? Taklif: «4 штуки» / «6 штук».

@@ -21,6 +21,7 @@ import { getUi } from '@/lib/ui';
 import { getPages } from '@/lib/pages';
 import { FacadeTry } from '@/components/lego/FacadePromo';
 import { builderPiece } from '@/components/lego/links';
+import { model3dEntry } from '@/components/model2027/model3dEntry';
 import { ModelClient } from '@/components/model2027/ModelClient';
 import { JsonLd } from '@/components/site/JsonLd';
 import { jsonLdBreadcrumb, jsonLdFaq, jsonLdProduct, pageMetadata } from '@/lib/seo';
@@ -136,7 +137,7 @@ export default async function ModelPage({ params }: { params: Promise<Params> })
           jsonLdFaq(p.model.faq),
         ]}
       />
-      <ModelClient lang={lang} model={model} related={relatedModels(model, 4)} t={t} p={{ model: p.model, partners: p.partners }} />
+      <ModelClient lang={lang} model={model} related={relatedModels(model, 4)} model3d={model3dEntry(model.slug)} t={t} p={{ model: p.model, partners: p.partners }} />
       <FacadeTry lang={lang} piece={builderPiece(model.slug)} />
       {readyTwin ? (
         // Qolip ↔ tayyor mahsulot (2026-11-23): fasad qoliplarining katalogdagi tayyor varianti.
