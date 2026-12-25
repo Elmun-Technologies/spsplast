@@ -883,6 +883,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - **Skameyka** (`scripts/3d/skameyka-2026-12-25/`): 6 qolip va 5 natija egasining 6000×4000 asl suratlaridan qayta ishlangan (rang tabiiy, chet to'liq, AI yo'q); qora qolip — och fonda,
     krem qolip — to'q fonda. Komfort natijasi — 116-kadr. 22–25-betlardagi rasm foni toza oq.
   - Ochiq (egasidan): `docs/data-questions-katalog-2026-12-25.md`.
+- **Jami 4 ta katalog (2026-12-26, egasi)** — keep them: 1) Bruschatka qoliplari (`trotuar`), 2) Fasad qoliplari (`fasad` = `sps-fasad-dekori-qoliplari.pdf`,
+  81 bet, o'zbekcha, hamma tilda), 3) Tayyor fasad (`fasad-mahsulot`), 4) Skameyka va zabor qoliplari (`yevrozabor`). Beshinchi katalog qo'shmang (test sanaydi).
+  Ruscha 89 betlik `sps-katalog-fasad.pdf` olib tashlandi: fayl → 301, `?c=sutrang` → `fasad` (`CATALOG_ALIASES`).
+  - Mijozga (Instagram) har katalogning o'z Google Drive havolasi beriladi — yengil telefon nusxasi (13–44 MB, 1100 px), QR'lari bosiladigan havola.
+    Bosma nusxalar (3 mm vylet) Drive'da alohida «Bosma uchun (tipografiya)» papkasida. Ikkalasi ham repoda yo'q; sayt PDF'i o'zgarsa Drive'dagini ham yangilang.
+  - «4 ТАЛИ» → «4 ШТ» (F23–F25, tayyor fasad 5, 95–97-betlar; sayt nomi `catalog-add-2026-12-26-z-tali.json`, slug o'zgarmagan).
 - **«FASAD MAHSULOT» (tayyor fasad) katalogi — bosmaga tayyor nashr (2026-12-25, egasi; `scripts/pdf/fasad-mahsulot-2026-12-25.py`)** — keep them:
   - Har model betida mahsulot BIR XIL och studiya oynasida (manba — saytdagi `tayyor-<slug>-scene.webp`, ya'ni katalog = sayt). Oldin yarmi oynasiz, sariq/pushti
     kesma edi; ularning rangi egasining krem renderiga moslandi (`scripts/extract/studiya_krem_2026_12_25.py`, AI yo'q).

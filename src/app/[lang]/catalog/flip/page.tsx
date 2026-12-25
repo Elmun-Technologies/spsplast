@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { isValidLocale, locales, type Locale } from '@/lib/i18n';
 import { getUi } from '@/lib/ui';
 import { pageMetadata } from '@/lib/seo';
-import { CATALOG_PDFS } from '@/lib/catalogPdf';
+import { CATALOG_ALIASES, CATALOG_PDFS } from '@/lib/catalogPdf';
 import { FlipBook } from '@/components/flip2027/FlipBook';
 
 export function generateStaticParams() {
@@ -28,7 +28,7 @@ export default async function FlipPage({ params }: { params: Promise<{ lang: str
       <div className="wrap">
         <h1 className="h1">{t.flip.title}</h1>
         <p className="lead muted">{t.flip.lead}{t.flip.note ? ` ${t.flip.note}` : ''}</p>
-        <FlipBook cats={cats} initial="trotuar" t={t.flip} />
+        <FlipBook cats={cats} initial="trotuar" aliases={CATALOG_ALIASES} t={t.flip} />
       </div>
     </section>
   );

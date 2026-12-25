@@ -166,6 +166,12 @@ def main() -> None:
         "destination": "/catalog/pdf/sps-fasad-dekori-qoliplari.pdf",
         "statusCode": 301,
     })
+    # 2026-12-26, egasi: jami 4 ta katalog — ruscha 89 betlik fasad qoliplari katalogi o'rniga 81 betlik yangi nashr
+    redirects.append({
+        "source": "/catalog/pdf/sps-katalog-fasad.pdf",
+        "destination": "/catalog/pdf/sps-fasad-dekori-qoliplari.pdf",
+        "statusCode": 301,
+    })
     for lang in LOCALES:
         for src, dst in static_map.items():
             stats["static"] += 1
