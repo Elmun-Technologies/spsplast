@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import { type Model, modelName, modelSetSize, sectionLabel } from '@/lib/catalogCore';
+import { type Model, isStudioImage, modelName, modelSetSize, sectionLabel } from '@/lib/catalogCore';
 import { type Locale } from '@/lib/i18n';
 import { formatNumber } from '@/lib/i18n';
 import { useUi } from '@/components/site/UiProvider';
@@ -60,7 +60,7 @@ export function QuickViewModal({
                   'data-zoom': (model.images.molds.A || model.images.scene) as string,
                   'data-zoom-list': JSON.stringify(
                     [
-                      model.images.molds.A ? { src: model.images.molds.A, alt: `${modelName(model, lang)} — ${ui.alt.mold}`, bg: 'studio' } : null,
+                      model.images.molds.A ? { src: model.images.molds.A, alt: `${modelName(model, lang)} — ${ui.alt.mold}`, ...(isStudioImage(model.images.molds.A) ? {} : { bg: 'studio' }) } : null,
                       model.images.scene ? { src: model.images.scene, alt: `${modelName(model, lang)} — ${ui.alt.scene}` } : null,
                     ].filter(Boolean),
                   ),
@@ -69,8 +69,8 @@ export function QuickViewModal({
           >
             {model.images.molds.A || model.images.scene ? <ZoomButton label={ui.a11y.zoom} /> : null}
             {model.images.molds.A ? (
-              <span className="sps-card__cutout sps-card__cutout--tilt" style={{ position: 'absolute', inset: 0 }}>
-                <Image quality={90} src={model.images.molds.A} alt={`${modelName(model, lang)} — ${ui.alt.mold}`} fill sizes="(max-width: 760px) 100vw, 340px" style={{ objectFit: 'contain' }} />
+              <span className={isStudioImage(model.images.molds.A) ? 'sps-card__photo' : 'sps-card__cutout sps-card__cutout--tilt'} style={{ position: 'absolute', inset: 0 }}>
+                <Image quality={90} src={model.images.molds.A} alt={`${modelName(model, lang)} — ${ui.alt.mold}`} fill sizes="(max-width: 760px) 100vw, 340px" style={{ objectFit: isStudioImage(model.images.molds.A) ? 'cover' : 'contain' }} />
               </span>
             ) : model.images.scene ? (
               <Image src={model.images.scene} alt={`${modelName(model, lang)} — ${ui.alt.scene}`} fill sizes="(max-width: 760px) 100vw, 340px" quality={90} style={{ objectFit: 'cover' }} />

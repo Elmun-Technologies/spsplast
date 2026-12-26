@@ -64,10 +64,11 @@ export function isPhotoImage(src: string | null | undefined): boolean {
 /**
  * Studiya rasmi (2026-12-25): mahsulot bir xil och studiya fonida, kvadrat, fon rasmning o'zida
  * (`…-tayyor-scene[-sm][-3d].webp`, `…-mahsulot[-3d].webp`; `scripts/extract/studiya_2026_12_25.py`). Oynani to'liq
- * egallaydi (cover) — boshqa fon ustiga `contain` bilan qo'yilsa «ramka ichida ramka» bo'lib qoladi.
+ * egallaydi (cover). `…-studio[-3d].webp` (2026-12-26) — qolip bosma katalogdagi studiya kadrida: oq/krem qolip to'q, qora qolip
+ * och fonda (`scripts/pdf/qolip-studiya-2026-12-26/`) — boshqa fon ustiga `contain` bilan qo'yilsa «ramka ichida ramka» bo'lib qoladi.
  */
 export function isStudioImage(src: string | null | undefined): boolean {
-  return !!src && /-(?:tayyor-scene|mahsulot)(?:-sm)?(?:-3d)?\.webp(?:\?|$)/.test(src);
+  return !!src && /-(?:tayyor-scene|mahsulot|studio)(?:-sm)?(?:-3d)?\.webp(?:\?|$)/.test(src);
 }
 
 export type SectionKind = 'molds' | 'ready';

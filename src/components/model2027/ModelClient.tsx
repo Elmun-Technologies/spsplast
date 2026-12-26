@@ -82,7 +82,7 @@ export function ModelClient({
     const mold = model.images.molds.A;
     if (mold) {
       const render = isRenderImage(mold);
-      out.push({ src: mold, label: render ? p.model.gallery.moldRender : p.model.gallery.mold, cover: false, render });
+      out.push({ src: mold, label: render ? p.model.gallery.moldRender : p.model.gallery.mold, cover: isStudioImage(mold), render });
     }
     // 3D render (tirik surat hali yo'q) — yorlig'i "haqiqiy surat" demasligi kerak.
     if (model.images.scene) {
@@ -245,7 +245,7 @@ export function ModelClient({
                     'data-lens': hero.src,
                     'data-zoom-index': Math.max(0, gallery.indexOf(hero)),
                     'data-zoom-list': JSON.stringify(
-                      gallery.map((g) => ({ src: g.src, alt: `${modelName(model, lang)} — ${g.label}`, ...(isStudioImage(g.src) ? { bg: 'light' } : g.cover ? {} : { bg: 'studio' }) })),
+                      gallery.map((g) => ({ src: g.src, alt: `${modelName(model, lang)} — ${g.label}`, ...(isStudioImage(g.src) && g.src !== model.images.molds.A ? { bg: 'light' } : g.cover ? {} : { bg: 'studio' }) })),
                     ),
                   }
                 : {})}

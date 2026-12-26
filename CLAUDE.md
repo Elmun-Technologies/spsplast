@@ -559,7 +559,7 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     faqat shunda yuklanadi. Sensorli ekranda ishlamaydi (u yerda bosib ochiladigan to'liq ekran lupasi). Bosish avvalgidek.
   - O'lcham chizig'i (`.dimline`) faqat bitta KVADRAT qolipda chiqadi (`ModelClient`): to'rtburchakda qaysi tomon yotiqligi noma'lum edi.
   - CSP'da `mc.yandex.com` ham bor (Metrika; `connect-src` da `wss://`, `frame-src` da `https://` bilan) — olib tashlamang, aks holda tashriflarning bir qismi sanalmaydi.
-- **Studiya kartochkalari (2026-11-24, PR "ui-studio")** — keep them:
+- **ESKIRGAN (2026-12-26: qolip rasmi katalogdagidek, yuqorida) — Studiya kartochkalari (2026-11-24, PR "ui-studio")** — keep them:
   - Fonsiz buyum (qolip) hamma joyda bir xil o'rta-to'q `--studio` fonida: oq ABS ham, qora PP ham aniq ko'rinadi (och bej
     fonda oq qoliplar yo'qolardi). Tayyor mahsulot — `--studio-deep`. Qiya (tilt) olib tashlangan.
   - Kartochka sahnasi ikki oynali (`.sps-card__media--duo`): buyum + natija surati (`.sps-card__pane`, chip "Natija" /
@@ -894,6 +894,14 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Mijozga: `spsplast.uz/k/<slug>-<til>` (`bruschatka`, `fasad`, `tayyor-fasad`, `zabor-skameyka`) → `/{til}/catalog/flip/<slug>` (utm bilan, hisobotda
     ajralib turadi). Bu manzillar tarqatilgan — O'CHIRMANG / nomini almashtirmang. Drive — faqat zaxira. Havola rasmi: `public/images/site/katalog/`.
   - Tarjima nusxalaridagi QR'lar tilni biladi: `/q/<kod>?l=`, `/3d/<id>/?l=` (`public/3d/assets/i18n.js`, `npm run 3d:i18n` — sahifalar qayta eksport qilinsa ishga tushiring).
+- **Qolip rasmi = PDF katalogdagi qolip rasmi (2026-12-26, egasi: «PDF katalogimizda bunaqa emas-ku», «katalogda ichkaridan ko'rsatilgan»)** — keep them:
+  - Fasad, termopanel, fasad dekor, zabor, skameyka: `images.molds.A` = `…-studio[-3d].webp` (1600², fon rasmning o'zida, `isStudioImage()` → cover):
+    2- va 4-katalog betidagi o'sha surat, o'sha rakurs, o'sha fon (oq/krem qolip — to'q, qora qolip — och). Skriptlar `scripts/pdf/qolip-studiya-2026-12-26/`
+    (`comp.py` — kod → bet jadvali), yo'llar `catalog-add-2026-12-26-z-studiya.json` (`force: true` — tirik kesmadan ustun). Katalogda qolip rasmi almashsa
+    shu yerda ham almashtiring; tekis (tepadan) kesma yoki toretsidan (orqasi ochiq) ko'rinish QAYTARILMASIN.
+  - Katalogda yo'q qoliplar (Rus, Zina, S01/03/05/06, Z01/02/04–09, PL-014 — profilidan render) xuddi shu fonga qo'yilgan. Z01… rasmlarida suv belgisi bor —
+    egasidan toza surat kutilmoqda.
+  - Trotuar qoliplari (qora PP) fonsiz kesma bo'lib qoladi, foni — och `--studio`. 3D oyna va konstruktor lotogi — `--studio-mid`.
 - **Muqova: «Relyef» (2026-12-26, egasi tanladi; `scripts/pdf/muqova-2026-12-26/README.md`)** — keep them: to'rttala katalogda bitta tizim —
   chapda tekis panel (logo, nomi, spsplast.uz), o'ngda relyef: bruschatka qora, fasad qoliplari qizil, tayyor fasad krem, zabor/skameyka kulrang. Orqa muqova
   (1–3) shu relyefning davomi; 4-katalogning oxirgi beti — «Как заказать формы», almashtirilmaydi. Muqovaga yil, model soni, raqam yozilmaydi.

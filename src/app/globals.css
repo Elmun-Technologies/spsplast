@@ -1032,6 +1032,8 @@ body:has(.cmp-bar:not([hidden])) .wa-fab { bottom: calc(96px + env(safe-area-ins
 .hm2-cat:hover { background: var(--surface-2); }
 .hm2-cat__img { position: relative; width: 100%; aspect-ratio: 1 / 1; }
 .hm2-cat__img img { object-fit: contain; padding: 6%; transition: transform .3s ease; }
+.hm2-cat__img--studio { border-radius: 8px; overflow: hidden; }
+.hm2-cat__img--studio img { object-fit: cover; padding: 0; }
 .hm2-cat:hover .hm2-cat__img img { transform: scale(1.05); }
 .hm2-cat__name { font: 600 12px/15px var(--font-sans); text-wrap: balance; }
 .hm2-cat--ready { background: var(--surface-ink); color: var(--on-ink); }
@@ -1804,7 +1806,10 @@ html { scroll-padding-top: 164px; }
    natija surati kartochkaning yarmiga yaqin joyni oladi. Tayyor mahsulot fonini rasmning o'zi beradi (`isStudioImage`).
    ========================================================================================== */
 :root {
-  --studio: linear-gradient(180deg, #bcc2ca 0%, #c8cdd4 50%, #d9dce2 100%);
+  /* 2026-12-26 (egasi: «PDF katalogimizda bunaqa emas-ku»): qora qolip — katalogdagi och studiya. Oq / krem qolip rasmi to'q
+     studiya fonini O'ZI bilan olib keladi (`…-studio.webp`), CSS fonga tayanmaydi. 3D oyna va konstruktor lotogi — --studio-mid. */
+  --studio: radial-gradient(95% 85% at 50% 42%, #f0f2f4 0%, #e6e9ec 55%, #d5d9de 100%);
+  --studio-mid: linear-gradient(180deg, #bcc2ca 0%, #c8cdd4 50%, #d9dce2 100%);
   --studio-light: linear-gradient(180deg, #ccd0d8 0%, #d3d7dd 50%, #e3e6ea 100%);
 }
 .sps-card { border-color: #d6d2c9; box-shadow: 0 1px 2px rgba(21, 23, 26, .06); }
@@ -1854,8 +1859,8 @@ html { scroll-padding-top: 164px; }
 
 /* Model sahifasi: fonsiz qolip — studiya foni (chizma to'ri och chiziqlar bilan), o'lcham chizig'i oq */
 .stage--drawing {
-  background-color: #c8cdd4;
-  background-image: linear-gradient(rgba(255, 255, 255, .26) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .26) 1px, transparent 1px), var(--studio);
+  background-color: #e6e9ec;
+  background-image: linear-gradient(rgba(255, 255, 255, .5) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .5) 1px, transparent 1px), var(--studio);
   background-size: 24px 24px, 24px 24px, auto;
 }
 .stage img.stage-tilt { transform: none; filter: drop-shadow(0 24px 24px rgba(40, 46, 58, .34)) drop-shadow(0 2px 4px rgba(40, 46, 58, .4)); }
@@ -1872,7 +1877,7 @@ html { scroll-padding-top: 164px; }
 .cat-grid--list .sps-card__media--duo .sps-card__cmp { right: 6px; }
 
 /* === 3D OYNA (2026-12-25): och studiya foni, boshqaruv tugmalari — Model3D.tsx / Detal3D.tsx === */
-.d3 { position: relative; height: min(68vh, 560px); border-radius: var(--radius-card); overflow: hidden; background: var(--studio); }
+.d3 { position: relative; height: min(68vh, 560px); border-radius: var(--radius-card); overflow: hidden; background: var(--studio-mid); }
 .d3-bar { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; pointer-events: none; }
 .d3-btn { pointer-events: auto; min-height: 44px; padding: 0 16px; border: 1px solid rgba(21, 23, 26, .14); border-radius: var(--radius-btn); background: rgba(255, 255, 255, .94); color: var(--ink); font: 600 14px/20px var(--font-sans); cursor: pointer; }
 .d3-btn:hover { background: #fff; border-color: var(--ink); }
@@ -1993,7 +1998,7 @@ html { scroll-padding-top: 164px; }
 .lg-ok { position: absolute; right: -2px; top: -4px; width: 18px; height: 18px; display: grid; place-items: center; border-radius: 50%; background: var(--success); color: var(--on-ink); font-size: 11px; line-height: 1; }
 .lg-panel { display: flex; flex-direction: column; gap: var(--space-3); }
 .lg-tray { position: relative; display: flex; gap: 8px; overflow-x: auto; margin-inline: calc(var(--space-3) * -1); padding: 2px var(--space-3) 6px; }
-.lg-tray button { flex: none; width: 96px; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 4px 8px; border: 2px solid transparent; border-radius: 10px; background: var(--studio); color: var(--ink); font: 600 12px/1.25 var(--font-sans); text-align: center; cursor: grab; touch-action: pan-x; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.lg-tray button { flex: none; width: 96px; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 4px 8px; border: 2px solid transparent; border-radius: 10px; background: var(--studio-mid); color: var(--ink); font: 600 12px/1.25 var(--font-sans); text-align: center; cursor: grab; touch-action: pan-x; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .lg-tray button img { width: 76px; height: 76px; object-fit: contain; pointer-events: none; }
 .lg-tray button[aria-checked='true'] { border-color: var(--ink); box-shadow: inset 0 0 0 2px var(--surface); }
 .lg-tray button.on { border-color: #d97a00; }
@@ -2014,7 +2019,7 @@ html { scroll-padding-top: 164px; }
 .lg-used h2, .lg-used p { margin: 0; }
 .lg-used ul { width: 100%; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0 var(--space-6); }
 .lg-used li { display: flex; align-items: center; gap: var(--space-3); padding-block: 10px; border-bottom: 1px solid var(--line); }
-.lg-used li img { flex: none; border-radius: var(--radius-btn); background: var(--studio); }
+.lg-used li img { flex: none; border-radius: var(--radius-btn); background: var(--studio-mid); }
 .lg-used li div { flex: 1; min-width: 0; display: flex; flex-direction: column; font-size: 15px; }
 .lg-used li a { color: var(--ink); font-weight: 600; }
 .lg-used li span { color: var(--ink-muted); font-size: 14px; }
