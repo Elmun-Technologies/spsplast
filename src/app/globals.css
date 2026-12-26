@@ -1030,6 +1030,7 @@ body:has(.cmp-bar:not([hidden])) .wa-fab { bottom: calc(96px + env(safe-area-ins
 .hx-dirs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 212px; gap: var(--space-2); }
 .hx-dir { position: relative; overflow: hidden; border-radius: var(--radius-card); background: var(--surface-ink); color: var(--on-ink); isolation: isolate; }
 .hx-dir::after { content: ''; position: absolute; inset: 0; z-index: 0; background: linear-gradient(180deg, rgba(12, 13, 15, 0) 34%, rgba(12, 13, 15, .82) 100%); pointer-events: none; }
+.hx-dir .hx-note { right: auto; left: 12px; }
 .hx-dir img { transition: transform .7s var(--ease-out); }
 .hx-dir:hover img { transform: scale(1.035); }
 .hx-dir--paving, .hx-dir--bench, .hx-dir--ready { grid-column: 1 / -1; }

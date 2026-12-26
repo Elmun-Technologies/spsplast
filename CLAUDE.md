@@ -931,6 +931,8 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     (`DIRS`, trotuarda teg havolalari) → bitta tabli polka (`HomeTabs`, `#yangi`; eski 4 ta polka o'rniga) → raqamli fasad (`FACADE_PARTS`,
     `/facade-decor?kind=…`) → ishlaydigan kalkulyator (`HomeCalc` → hajmi bilan `/request` ga) + uch qadam → natijalar (`GALLERY`) → 9 davlat → sharhlar → zavod + FAQ.
   - `MoldStage` ga faqat tirik sahnali va qolip kesmasi bor model qo'shing (test); faqat birinchi juftlik SSR'da (LCP), qolganlari navbati kelganda yuklanadi.
+  - Mozaika rasmlari (egasi, 2026-12-26): bruschatka = qizil terrasa (Labirint sahnasi, qora-oq Terratsso EMAS); fasad g'ishti = SPS karnizi, kapiteli va deraza bezagi
+    ko'ringan fasad (`fasad-qoya-relyefli-gisht-scene`); «3D» belgisi chapda — o'ngda karnizni yopardi.
   - Fasad raqamlari rasm foizida: rasm KESILMAYDI (`aspect-ratio: 2559 / 1568`) — balandligini o'zgartirsangiz raqamlar siljiydi. Render rasmda «3D vizualizatsiya» belgisi turadi.
   - Matnlar `pages.home.v3` (3 tilda); `HeroSlider` / `HomeShelf` va `home.v2` o'chirilgan. Model soni ko'rsatilmaydi (egasi qarori).
 - **SEO + GEO (AI qidiruv), 2026-12-26** — keep them:

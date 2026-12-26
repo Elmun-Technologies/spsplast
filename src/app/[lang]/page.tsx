@@ -70,10 +70,10 @@ const GALLERY = ['oyoq-izi', 'terratsso-2', 'sahara-aleya', 'naqshli-bordyur', '
 
 /** Yo'nalishlar mozaikasi: rasm (SPS materiali), bo'lim va `v3.dirs` kaliti. */
 const DIRS = [
-  { key: 'paving', section: 'trotuar', img: '/catalog/2027/trotuar-terratsso-1-scene.webp', pos: '50% 100%' },
+  { key: 'paving', section: 'trotuar', img: '/catalog/2027/trotuar-meandr-30-30-scene.webp', pos: '50% 100%' },
   { key: 'thermal', section: 'termopanel', img: '/catalog/2027/termopanel-tp-009-25x50-brilliant-scene-3d.webp', pos: '40% 40%' },
   { key: 'decor', section: 'fasad_dekor', img: '/catalog/2027/fasad_dekor-fsd-004-120x40-dekor-4-scene-3d.webp', pos: '50% 40%' },
-  { key: 'brick', section: 'fasad', img: '/catalog/2027/fasad-qatlamli-relyefli-gisht-scene.webp', pos: '50% 50%' },
+  { key: 'brick', section: 'fasad', img: '/catalog/2027/fasad-qoya-relyefli-gisht-scene.webp', pos: '88% 50%' },
   { key: 'fence', section: 'zabor', img: '/catalog/2027/zabor-yevrozabor-milli-arka-scene.webp', pos: '50% 55%' },
   { key: 'bench', section: 'skameyka', img: '/catalog/2027/skameyka-s02-skameyka-oyogi-2-scene.webp', pos: '40% 45%' },
   { key: 'ready', section: null, img: '/catalog/2027/tayyor-skameyka-komfort-tayyor-foto.webp', pos: '50% 40%' },
