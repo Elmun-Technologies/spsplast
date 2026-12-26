@@ -26,6 +26,7 @@ const LENGTHS: Record<string, number> = {
   '374': 11, // Armaniston
   '995': 12, // Gruziya
   '993': 11, // Turkmaniston
+  '93': 11, // Afg'oniston
 };
 
 function dialDigits(dial?: string): string {
@@ -88,7 +89,7 @@ export function isValidIntlPhone(input: string, dial?: string): boolean {
   const n = normalizePhone(input, dial);
   if (!/^\+[1-9]\d{8,14}$/.test(n)) return false;
   const digits = n.slice(1);
-  for (const len of [3, 1]) {
+  for (const len of [3, 2, 1]) {
     const want = LENGTHS[digits.slice(0, len)];
     if (want) return digits.length === want;
   }

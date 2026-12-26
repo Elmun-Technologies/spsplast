@@ -180,6 +180,7 @@ export const pagesServerUz = {
         azerbaijan: { name: 'Ozarbayjon', to: 'Ozarbayjonga', from: 'Ozarbayjondan', cities: 'Boku yoki Ganja' },
         armenia: { name: 'Armaniston', to: 'Armanistonga', from: 'Armanistondan', cities: 'Yerevan yoki Gyumri' },
         georgia: { name: 'Gruziya', to: 'Gruziyaga', from: 'Gruziyadan', cities: 'Tbilisi, Batumi yoki Kutaisi' },
+        afghanistan: { name: 'Afg‘oniston', to: 'Afg‘onistonga', from: 'Afg‘onistondan', cities: 'Mozori Sharif, Kobul yoki Hirot' },
       },
     },
   },

@@ -55,7 +55,7 @@ export const uz = {
   footer: {
     builder: 'Fasadni o‘zingiz tering',
     ctaTitle: 'Miqdor va narxni menejer hisoblab beradi',
-    about: "Trotuar plitkasi, fasad, zabor va dekor elementlari uchun plastik qoliplar. Toshkent, O‘zbekiston.",
+    about: "Bruschatka, trotuar plitkasi, fasad, termopanel, zabor va dekor uchun plastik qoliplar zavodi. Toshkent, O‘zbekiston.",
     catalog: 'Katalog',
     company: 'Kompaniya',
     contact: 'Aloqa',
@@ -83,10 +83,10 @@ export const uz = {
     sectionOrigin: 'O‘zbekistondagi zavoddan to‘g‘ridan-to‘g‘ri plastik qoliplar.',
     /** Sarlavhalardagi asosiy so‘rov (audit 2026-11-02): bo‘lim → "… qoliplari", model → "… qolipi". */
     sectionMolds: {
-      trotuar: 'Trotuar plitkasi qoliplari',
+      trotuar: 'Bruschatka va trotuar plitkasi qoliplari',
       fasad: 'Fasad plitkasi qoliplari',
       termopanel: 'Fasad termopanel qoliplari',
-      fasad_dekor: 'Fasad dekor elementlari qoliplari',
+      fasad_dekor: 'Termodekor va fasad dekori qoliplari',
       zabor: 'Zabor panellari qoliplari',
       dekor: 'Dekor panel qoliplari',
       skameyka: 'Skameyka oyog‘i qoliplari',

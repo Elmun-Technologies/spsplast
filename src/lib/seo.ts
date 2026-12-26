@@ -129,6 +129,17 @@ export type JsonLdValue = Record<string, unknown>;
 const CONTACT_PHONE = CONTACTS_2027.mainPhoneRaw;
 const SOCIAL_PROFILES = [CONTACTS_2027.telegramUrl, CONTACTS_2027.instagramUrl];
 
+const ORG_ID = `${SITE_URL}/#organization`;
+/** ISO kodlari: O'zbekiston + 9 eksport davlati. */
+export const AREA_SERVED = ['UZ', 'RU', 'KZ', 'BY', 'KG', 'TJ', 'AZ', 'AM', 'GE', 'AF'];
+const countryName = (lang: Locale, code: string) => new Intl.DisplayNames([lang], { type: 'region' }).of(code) ?? code;
+/** Mavzular qidiruvdagi so'zlar bilan (AI qidiruv tizimlari kompaniyani shu mavzularga bog'laydi). */
+const KNOWS_ABOUT: Record<Locale, string[]> = {
+  uz: ['Bruschatka qoliplari', 'Trotuar plitkasi qoliplari', 'Fasad qoliplari', 'Termopanel qoliplari', 'Termodekor va karniz qoliplari', 'Yevrozabor qoliplari', 'Beton skameyka qoliplari'],
+  ru: ['Формы для брусчатки', 'Формы для тротуарной плитки', 'Формы для фасада', 'Формы для термопанелей', 'Формы для термодекора и карнизов', 'Формы для еврозабора', 'Формы для бетонных скамеек'],
+  en: ['Paving stone molds', 'Paving slab molds', 'Facade molds', 'Thermal panel molds', 'Facade decor and cornice molds', 'Concrete fence molds', 'Concrete bench molds'],
+};
+
 /** Manzil — bitta manba (`CONTACTS_2027`, admin → Kontaktlar), sahifa tilida (audit 2026-11-02:
  *  Organization va LocalBusiness'da ikki xil o'zbekcha manzil turardi). */
 function postalAddress(lang: Locale): JsonLdValue {
@@ -153,12 +164,25 @@ export function jsonLdOrganization(
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': ORG_ID,
     name: SITE_NAME,
+    // Kataloglarda (yellowpages, goldenpages) kompaniya shu nomlar bilan ham uchraydi — bitta tashkilot ekani aniq bo'lsin.
+    alternateName: ['SPS', 'Stone Profy Servise', 'SPS.UZ'],
     url: SITE_URL,
     logo: `${SITE_URL}/images/brand/logo-ink.webp`,
     description: description || undefined,
     telephone: CONTACT_PHONE,
     address: postalAddress(lang),
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'sales',
+      telephone: CONTACT_PHONE,
+      availableLanguage: ['uz', 'ru', 'en'],
+      areaServed: AREA_SERVED,
+    },
+    // Zavod O'zbekistonda, eksport — EXPORT_COUNTRIES bilan bir xil davlatlar (tests/seo2027.test.js).
+    areaServed: AREA_SERVED.map((code) => ({ '@type': 'Country', name: countryName(lang, code) })),
+    knowsAbout: KNOWS_ABOUT[lang],
     sameAs: [...SOCIAL_PROFILES],
     aggregateRating: rating
       ? { '@type': 'AggregateRating', ratingValue: rating.ratingValue, reviewCount: rating.reviewCount, bestRating: '5', worstRating: '1' }
@@ -185,6 +209,7 @@ export function jsonLdWebSite(): JsonLdValue {
     '@type': 'WebSite',
     name: SITE_NAME,
     url: SITE_URL,
+    publisher: { '@id': ORG_ID },
     inLanguage: ['uz', 'ru', 'en'],
     potentialAction: {
       '@type': 'SearchAction',
@@ -256,7 +281,7 @@ export function jsonLdProduct(opts: {
     image: opts.image ? [`${SITE_URL}${opts.image}`] : undefined,
     url: `${SITE_URL}/${opts.lang}${opts.path}`,
     brand: { '@type': 'Brand', name: SITE_NAME },
-    manufacturer: { '@type': 'Organization', name: SITE_NAME },
+    manufacturer: { '@type': 'Organization', '@id': ORG_ID, name: SITE_NAME },
     offers: {
       '@type': 'Offer',
       availability: 'https://schema.org/InStock',

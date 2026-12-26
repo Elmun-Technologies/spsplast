@@ -70,7 +70,7 @@ export default async function SectionPage({
 
   const models = getModelsBySection(sec);
   const t = getUi(lang);
-  // Admin → SEO → Sahifalar: H1 va kirish matni (bo'sh bo'lsa — bo'lim nomi).
+  // Admin → SEO → Sahifalar: H1 va kirish matni (bo'sh bo'lsa — "… qoliplari": sahifa plitka emas, qolip haqida).
   const o = seoOverride(lang, `/catalog/${SECTION_SLUGS[sec]}`);
 
   return (
@@ -91,7 +91,7 @@ export default async function SectionPage({
           { href: `/${lang}/catalog`, label: t.header.catalog },
           { label: sectionLabel(sec, lang) },
         ]}
-        title={o?.h1 || sectionLabel(sec, lang)}
+        title={o?.h1 || t.seo.sectionMolds[sec] || sectionLabel(sec, lang)}
         intro={o?.intro}
         catalog={catalogKeyForSection(sec)}
         pattern={sectionPattern(sec)}

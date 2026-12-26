@@ -71,6 +71,16 @@ Qaror qilinmaguncha kod A variantda qoldi. `npm run shots` hisoboti aniq ro'yxat
   Komfort surati fonsiz qilinganda urna qolgan; O'simlik suratida reykalar cheti kesilgan — studiya surati kerak.
 - **Z10** ("Sharqona aylana zabor") bosma katalogda yo'q — qolip saytda qoladi, tayyor panel sifatida qo'shilmadi.
 
+### 1.20 SEO / AI qidiruv: saytdan tashqaridagi ishlar (2026-12-26) — egasi bajaradi
+
+Kod tomoni tayyor (H1/title/FAQ/JSON-LD/`llms.txt`/9 davlat sahifasi). Google va AI yordamchilar kompaniyani tashqi manbalardan ham taniydi, hozir ular eskirgan yoki noto'g'ri:
+
+1. **goldenpages.uz** «SPS PLAST» (Id=67093) — tavsifi plastik idish/qadoq haqida: yo boshqa kompaniya, yo noto'g'ri yozuv. Aniqlab, tuzattirish kerak.
+2. **yellowpages.uz** «SPS.UZ (Stone Profy Servise)» — eski `sps.uz` domeni; `https://spsplast.uz` ga almashtirish.
+3. **Google Business Profile** va **Yandex Бизнес**: manzil, telefon, sayt, 10+ haqiqiy surat, toifa — qolip/forma ishlab chiqaruvchi.
+4. Haqiqiy mijoz sharhlari (Google / Yandex, so'ng admin → Sharhlar).
+5. Havolalar: prom.uz, glotr.uz, Telegram/Instagram profil, hamkor sexlar saytlari — hammasida bir xil nom, telefon va `spsplast.uz`.
+
 ## B. Qabul qilingan qarorlar va og'ishlar (sababi bilan)
 
 | # | Qaror / og'ish | Sabab |

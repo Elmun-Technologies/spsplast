@@ -53,7 +53,7 @@ export const en: UiDictionary = {
   footer: {
     builder: 'Build your own facade',
     ctaTitle: 'A manager will calculate the quantity and price',
-    about: 'Plastic molds for paving slabs, facade, fence and decor elements. Tashkent, Uzbekistan.',
+    about: 'Factory of plastic molds for paving stones, slabs, facades, thermal panels, fences and decor. Tashkent, Uzbekistan.',
     catalog: 'Catalog',
     company: 'Company',
     contact: 'Contact',
@@ -79,10 +79,10 @@ export const en: UiDictionary = {
     leadCta: 'Submit a request — the manager will calculate the mold count and the price.',
     sectionOrigin: 'Plastic molds direct from the factory in Uzbekistan.',
     sectionMolds: {
-      trotuar: 'Paving tile molds',
+      trotuar: 'Paving stone and slab molds',
       fasad: 'Facade tile molds',
       termopanel: 'Facade thermal panel molds',
-      fasad_dekor: 'Facade decor element molds',
+      fasad_dekor: 'Facade decor and cornice molds',
       zabor: 'Fence panel molds',
       dekor: 'Decor panel molds',
       skameyka: 'Bench leg molds',

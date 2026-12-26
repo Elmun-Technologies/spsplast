@@ -15,7 +15,7 @@ import {
  *    to'plam (qalinlik/qo'llanish, o'lcham, to'plam). Har biri o'z URL, H1, matni va
  *    canonical'iga ega; filtr kombinatsiyalari (?use=…&size=…) esa indekslanmaydi.
  *  - Eksport (geo) sahifalari: `/{lang}/export/{country}` — SPS eksport xaritasidagi
- *    8 davlat (admin "export_countries" ro'yxati bilan bir xil).
+ *    9 davlat (admin "export_countries" ro'yxati bilan bir xil).
  */
 
 export type SeoTag = 'walk-25-30' | 'yard-35-40' | 'parking-45-50' | '300x300' | '200x200' | 'figured' | 'sets';
@@ -68,6 +68,7 @@ export const EXPORT_COUNTRIES = [
   { key: 'azerbaijan', phone: '+994' },
   { key: 'armenia', phone: '+374' },
   { key: 'georgia', phone: '+995' },
+  { key: 'afghanistan', phone: '+93' },
 ] as const;
 
 export type ExportCountry = (typeof EXPORT_COUNTRIES)[number]['key'];
