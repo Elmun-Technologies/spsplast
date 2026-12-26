@@ -98,7 +98,7 @@ const list = cards.map((id) => {
   const h = fs.readFileSync(path.join(PUB, id, 'index.html'), 'utf8');
   const name = h.match(/<h1>([^<]*)<\/h1>/)[1];
   const size = h.match(/Размер <b>([^<]*)<\/b>/)?.[1] ?? '';
-  return `<a href="/3d/${id}/" data-s="${name.toLowerCase()} ${id.slice(1)}"><img loading="lazy" src="/3d/${id}/thumb.jpg" alt=""><span>${name}<small>${size}</small></span></a>`;
+  return `<a href="/3d/${id}/" data-s="${name.toLowerCase()} ${id.slice(1)}"><img loading="lazy" src="/3d/${id}/k.webp" alt=""><span>${name}<small>${size}</small></span></a>`;
 }).join('');
 fs.writeFileSync(idx, s.slice(0, a0) + list + s.slice(a1));
 console.log(`trotuar sahifalari: ${byId.size} ta, yangi ${made}, yangilandi ${changed}, ro'yxat ${cards.length}`);

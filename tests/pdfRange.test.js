@@ -16,8 +16,10 @@ test('PDF kataloglar siqilmasdan beriladi (Content-Encoding: identity) — aks h
 
 test('saytdagi PDF kataloglar linearizatsiyalanmagan (obyekt oqimlari) va 100 MiB dan kichik', () => {
   const ts = fs.readFileSync(path.join(ROOT, 'src/lib/catalogPdf.ts'), 'utf8');
-  const files = [...new Set([...ts.matchAll(/file: '\/catalog\/pdf\/([a-z0-9-]+\.pdf)/g)].map((x) => x[1]))];
-  assert.equal(files.length, 4, `saytda jami 4 ta katalog bo'lishi kerak (egasi, 2026-12-26): ${files.length}`);
+  const blocks = [...ts.matchAll(/\{ key: '([a-z-]+)', slug: '([a-z-]+)'.*files: \{ uz: '([^']+)', ru: '([^']+)', en: '([^']+)' \}/g)];
+  assert.equal(blocks.length, 4, `saytda jami 4 ta katalog bo'lishi kerak (egasi, 2026-12-26): ${blocks.length}`);
+  const files = blocks.flatMap((b) => b.slice(3));
+  assert.equal(new Set(files).size, 12, 'har katalog 3 tilda alohida fayl');
   for (const f of files) {
     const p = path.join(ROOT, 'public/catalog/pdf', f);
     const size = fs.statSync(p).size;

@@ -888,6 +888,12 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   Ruscha 89 betlik `sps-katalog-fasad.pdf` olib tashlandi: fayl → 301, `?c=sutrang` → `fasad` (`CATALOG_ALIASES`).
   - Mijozga (Instagram) har katalogning o'z Google Drive havolasi beriladi — yengil telefon nusxasi (13–44 MB, 1100 px), QR'lari bosiladigan havola.
     Bosma nusxalar (3 mm vylet) Drive'da alohida «Bosma uchun (tipografiya)» papkasida. Ikkalasi ham repoda yo'q; sayt PDF'i o'zgarsa Drive'dagini ham yangilang.
+- **Kataloglar 3 tilda, mijozga sayt havolasi beriladi (2026-12-26, egasi; `tests/catalogLinks.test.js`)** — keep them:
+  - 4 katalog × uz/ru/en = 12 PDF. Manba til nusxasi (nomida til yo'q) — eng yuqori sifat; tarjimalar (`-uz` / `-ru` / `-en`) telefon nusxasidan:
+    `scripts/pdf/tarjima-2026-12-26/README.md`. Asl katalog o'zgarsa tarjimalarni ham qayta yasang va `catalogPdf.ts` dagi `V` ni oshiring.
+  - Mijozga: `spsplast.uz/k/<slug>-<til>` (`bruschatka`, `fasad`, `tayyor-fasad`, `zabor-skameyka`) → `/{til}/catalog/flip/<slug>` (utm bilan, hisobotda
+    ajralib turadi). Bu manzillar tarqatilgan — O'CHIRMANG / nomini almashtirmang. Drive — faqat zaxira. Havola rasmi: `public/images/site/katalog/`.
+  - Tarjima nusxalaridagi QR'lar tilni biladi: `/q/<kod>?l=`, `/3d/<id>/?l=` (`public/3d/assets/i18n.js`, `npm run 3d:i18n` — sahifalar qayta eksport qilinsa ishga tushiring).
 - **Muqova: «Relyef» (2026-12-26, egasi tanladi; `scripts/pdf/muqova-2026-12-26/README.md`)** — keep them: to'rttala katalogda bitta tizim —
   chapda tekis panel (logo, nomi, spsplast.uz), o'ngda relyef: bruschatka qora, fasad qoliplari qizil, tayyor fasad krem, zabor/skameyka kulrang. Orqa muqova
   (1–3) shu relyefning davomi; 4-katalogning oxirgi beti — «Как заказать формы», almashtirilmaydi. Muqovaga yil, model soni, raqam yozilmaydi.

@@ -27,4 +27,5 @@ function go(k){document.querySelectorAll('.tabs button').forEach(b=>b.setAttribu
  TB(k);if(k==='tering'){v.hidden=true;g.hidden=true}else if(k==='sahna'){v.hidden=true;g.hidden=false}else{g.hidden=true;v.hidden=false;mv.removeAttribute('poster');mv.src=H[k];if(k==='qolip'&&P)mv.setAttribute('poster',P)}
  document.getElementById('hint').textContent=T[k]||'';history.replaceState(null,'','#'+k)}
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>!b.disabled&&go(b.dataset.k));
-go((location.hash||'').slice(1)||"qolip");</script></body></html>
+go((location.hash||'').slice(1)||"qolip");</script>
+<script src="/3d/assets/i18n.js?v=1" defer></script></body></html>

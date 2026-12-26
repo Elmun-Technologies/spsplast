@@ -257,7 +257,7 @@ test('10. Eski (2026) kontent qatlami o‘chirilgan — manba bitta', () => {
 
 test('11. Ichki havolalar faqat haqiqiy bo‘lim slug‘laridan foydalanadi', () => {
   // redesign-2027: bo'lim slug'lari HANDOFF 4 bo'yicha (paving/facade/fence/decor/bench)
-  const validSlugs = new Set(['paving', 'facade', 'fence', 'decor', 'bench']);
+  const validSlugs = new Set(['paving', 'facade', 'facade-decor', 'thermal-panels', 'fence', 'decor', 'bench']);
 
   // src ichida `?category=<slug>` yoki `/catalog/<slug>` ko'rinishidagi
   // qattiq yozilgan slug'lar faqat haqiqiy bo'lishi kerak.

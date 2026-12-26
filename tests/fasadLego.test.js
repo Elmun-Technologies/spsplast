@@ -68,6 +68,8 @@ test('4. Bosma katalog QR’i: /q/<kod> vaqtinchalik yo‘naltiriladi va har kod
   const go = async (id) => { const r = await GET(new Request('https://spsplast.uz/q/x'), { params: Promise.resolve({ id }) }); return [r.status, r.headers.get('location')]; };
   assert.deepStrictEqual(await go('krn-005'), [307, '/uz/facade-builder?m=krn-005'], 'bosilgan kataloglar shu yo‘naltirishga bog‘liq');
   assert.deepStrictEqual(await go('KRN-004_35'), [307, '/uz/facade-builder?m=krn-004_35']);
+  const ru = await GET(new Request('https://spsplast.uz/q/x?l=ru'), { params: Promise.resolve({ id: 'krn-005' }) });
+  assert.strictEqual(ru.headers.get('location'), '/ru/facade-builder?m=krn-005', 'ruscha katalog QR’i');
   assert.deepStrictEqual(await go('//evil.com'), [307, '/uz/facade-builder']);
   // Bosma katalogda (81 bet) chop etilgan kodlar — O'CHIRMANG
   const printed = 'tp-003 tp-008 tp-004 tp-012 tp-001 tp-009 tp-002 tp-006 tp-011 tp-005 govak-ramkali donador-tokchali govak-tarqoq bp-002 bp-001 bp-003 bp-004 fsd-001 fsd-002 fsd-008 fsd-016 fsd-003 fsd-004 fsd-005 fsd-006 fsd-007 fsd-009 fsd-010 fsd-011 fsd-012 fsd-013 fsd-014 fsd-015 krn-004_18 krn-001 krn-008 krn-004_35 krn-006 tishli-karniz krn-002 krn-003 krn-012 krn-005 krn-007 krn-011 nl-001 nl-003 nl-002 pl-008 pl-007 pl-006 pl-012 pl-015 pl-003 pl-016 pl-002 kpl-005 kpl-007 kpl-004 kpl-008 sl-002 sokol-bir sokol-ikki sl-001 sl-003 sl-004'.split(' ');

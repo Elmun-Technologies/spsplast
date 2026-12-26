@@ -1625,6 +1625,10 @@ html { scroll-padding-top: 164px; }
 .flip__dl{margin-left:auto}
 .flip__zoom{display:inline-flex;align-items:center;gap:8px}
 .flip__hint{margin-top:10px;font-size:13px}
+@media (max-width:640px){.flip__dl{margin-left:0}}
+.flip__cta{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.flip__others{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin-top:20px;font-size:14px}
+.flip__others a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 /* Bosh sahifa: ikki yo'nalish paneli (qoliplar / tayyor mahsulotlar) — 2026-11-24 qayta ishlangan:
    ikkala panel bir xil kompozitsiya (studiya fonidagi haqiqiy buyumlar), rasm pastki rangi = panel foni, chegara yo'q. */
