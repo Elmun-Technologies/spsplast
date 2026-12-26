@@ -7,16 +7,16 @@ import type { Locale } from '@/lib/i18n';
  * Trotuar fayli eski nom bilan qoldi — tashqi havolalar uzilmasin.
  */
 export const CATALOG_PDFS = [
-  { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261225a' },
+  { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261226c' },
   // «Fasad dekori uchun qoliplar» (o'zbekcha, 85 bet — 82–84: devor g'ishti; har qolip betida QR → `/q/<kod>` → fasad konstruktori). 2026-12-26, egasi:
   // jami 4 ta katalog — eski ruscha 89 betlik `sps-katalog-fasad.pdf` olib tashlandi (301 → shu fayl), hamma tilda shu ochiladi.
-  { key: 'fasad', file: '/catalog/pdf/sps-fasad-dekori-qoliplari.pdf?v=20261226b' },
+  { key: 'fasad', file: '/catalog/pdf/sps-fasad-dekori-qoliplari.pdf?v=20261226c' },
   // Tayyor fasad mahsulotlari (bosma "FASAD MAHSULOT" 2027, 104 bet) — faqat /ready sahifalarida
-  { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261226a' },
+  { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261226c' },
   // 2026-12-01: yevrozabor qoliplari (A4 yotiq, zavoddagi asl qolip suratlari + qolip relyefidan qurilgan seksiya).
   // 2026-12-02, egasi: alohida skameyka katalogi yo'q — skameyka qoliplari ham shu katalogda (eski
   // sps-katalog-skameyka.pdf o'chirildi, 301 -> shu fayl: scripts/extract/build_redirects_2027.py).
-  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261225a' },
+  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261226c' },
 ] as const;
 
 export type CatalogKey = (typeof CATALOG_PDFS)[number]['key'];
