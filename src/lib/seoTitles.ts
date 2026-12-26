@@ -35,10 +35,11 @@ export function modelSeoTitle(model: Model, lang: Locale): string {
   const code = model.code ? `№ ${model.code}` : '';
   const base = lang === 'ru' ? `${mold} «${name}»` : `${name} ${mold}`;
   // Uzun nomlarda avval kod, keyin o'lcham tushib qoladi — asosiy so'rov va nom qoladi.
+  // Bir xil nom+o'lchamli qoliplar (KPL-001/007, PL-002/012/014) takroriy title olardi: kod o'lchamdan ustun (unikal).
   const candidates = [
     [base, size, code ? `· ${code}` : ''],
-    [base, size],
     [base, code ? `· ${code}` : ''],
+    [base, size],
     [base],
   ].map((parts) => parts.filter(Boolean).join(' '));
   return candidates.find((c) => c.length <= MAX) ?? candidates[candidates.length - 1];
@@ -50,7 +51,7 @@ export function modelSeoTitle(model: Model, lang: Locale): string {
  * so'zlari (4+ harf) — turi; nomda yo'qlari oldinga qo'shiladi ("Панель 120×40 Билайн 1"). Nom turi bilan
  * boshlansa ("Еврозабор «Оковка»", "Bench side «Classic»") yoki hammasi bor bo'lsa ("45×120 Карниз") — o'zgarmaydi.
  */
-export function readySeoTitle(name: string, subtitle: string, size?: string | null): string {
+export function readySeoTitle(name: string, subtitle: string, size?: string | null, code?: string | null): string {
   const lower = name.toLowerCase();
   const words = subtitle
     .replace(/«[^»]*»/g, ' ')
@@ -62,5 +63,8 @@ export function readySeoTitle(name: string, subtitle: string, size?: string | nu
   const prefix = missing.join(' ');
   const base = prefix ? `${prefix.charAt(0).toUpperCase()}${prefix.slice(1)} ${name}` : name;
   const withSize = size ? `${base} ${size}` : base;
+  // Kod bir xil nom+o'lchamli mahsulotlarni (KRN-001…004, PL-002/012/014) ajratadi — sig'sa oxiriga qo'shiladi.
+  const withCode = code ? `${withSize} · ${code}` : '';
+  if (withCode && withCode.length <= MAX) return withCode;
   return withSize.length <= MAX ? withSize : base;
 }

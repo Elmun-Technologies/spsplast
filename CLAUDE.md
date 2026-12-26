@@ -1064,6 +1064,7 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   - Karniz / tyaga / kapitel sahnalarida mahsulot joyi kichik qizil strelka bilan (`strelka.py`; PDF'da vektor, saytda rasmda).
     Yangi sahna qo'ysangiz — strelkani ham qo'ying (`TIP`), aks holda mahsulot qayerda ekani bilinmaydi.
   - Bilayn BP-001…004 `r_04.jpg` dagi suv belgisi egasining toza renderi bilan almashtirildi; BP-005 hali suv belgili.
+- **Takroriy title/description (2026-12-25, SEO monitoring)**: jonli sitemap'da 37 ta takroriy `<title>` (fasad dekor: KPL-001/007, PL-002/012/014, KRN-001…004 va `/ready` ikkilamchilari) — nom+o'lcham bir xil, kod yo'q edi. Endi `modelSeoTitle` kodni o'lchamdan USTUN qo'yadi (`· № KPL-001`), `readySeoTitle(…, code)` sig'sa kod qo'shadi, description'da `Nom (KOD)`. Kodsiz modellar o'zgarmaydi.
 - **Model meta description (2026-12-12)**: qolip sahifasi tavsifi `modelDescription()` bilan nom bilan boshlanadi — oldin ~560 model sahifasi (bo'lim+o'lcham bir xil) takroriy description olardi. Nom allaqachon tavsifda bo'lsa yoki >160 belgi bo'lsa o'zgarmaydi.
 - **Fasad qoliplari bosma katalog bilan tenglashtirildi (2026-11-29, `scripts/catalog-add-2026-11-29-fasad-jonli.json`)**:
   37 ta qolip (12 termopanel + karniz/tyaga/pilyastr/kapitel/sokol) rasmi 3D render o'rniga haqiqiy qolip suratidan
