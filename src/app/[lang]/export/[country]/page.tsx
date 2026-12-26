@@ -16,7 +16,7 @@ import { jsonLdBreadcrumb, jsonLdFaq, jsonLdItemList, pageMetadata } from '@/lib
 import { seoOverride } from '@/lib/seoOverrides';
 
 /**
- * Eksport (geo) sahifasi: `/{lang}/export/{country}` — SPS eksport xaritasidagi 8 davlat
+ * Eksport (geo) sahifasi: `/{lang}/export/{country}` — `EXPORT_COUNTRIES` dagi 9 davlat
  * (docs/SEO-2028-RU.md 2-bo'lim). Faqat tasdiqlangan faktlar: zavod Toshkentda, eksport
  * hujjatlari (invoys, qadoqlash ro'yxati) bizda; narx/muddat/valyuta — menejer bilan kelishiladi.
  */

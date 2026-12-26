@@ -76,7 +76,7 @@ test('5. RU/EN/UZ sarlavhalarda asosiy so\'rov: формы / molds / qoliplari',
   try {
     const t = await loadAliased('src/lib/seoTitles.ts');
     const c = await loadAliased('src/lib/catalog2027.ts');
-    assert.match(t.sectionSeoTitle('trotuar', 'ru', 95), /^Формы для тротуарной плитки — 95 моделей$/);
+    assert.match(t.sectionSeoTitle('trotuar', 'ru', 95), /^Формы для тротуарной плитки и брусчатки — 95 моделей$/);
     assert.match(t.sectionSeoTitle('trotuar', 'en', 95), /molds/);
     assert.match(t.sectionSeoTitle('trotuar', 'uz', 95), /qoliplari/);
     assert.match(t.catalogSeoTitle('ru', 119), /^Формы/);

@@ -7,6 +7,10 @@
 > - Admin: 2 ta admin akkaunt; parol unutilsa `npm run admin:reset -- --email E` (Coolify terminali).
 > - Ochiq: Coolify paneli HTTP'da (`COOLIFY_URL`) — DNS'da `coolify.spsplast.uz` tayyor bo'lgach HTTPS'ga ko'chirish;
 >   PR #81 (tayyor mahsulotlar) va #78 (Dockerfile/standalone, konflikt bor) egasi qarorini kutmoqda; `dekor` bo'limida 0 model.
+> - **2026-12-26**: bosh sahifa v3 («qolip → natija»: sahna, mozaika, raqamli fasad, ishlaydigan kalkulyator, FAQ) + SEO/GEO (H1/title kalit so'zlar, FAQPage, Organization `areaServed`,
+>   `/llms.txt`, `/export/afghanistan`). Tafsilot: `CLAUDE.md` → "Bosh sahifa v3", "SEO + GEO". Egasidan: saytdan tashqari ishlar — `docs/unresolved-questions.md` 1.20.
+> - **2026-12-26 (tezlik)**: rasm keshini isitish, keyingi sahifani prefetch, analitika kechiktirildi (`CLAUDE.md` → "Tezlik"). Egasidan: Coolify → Persistent Storage `/app/.next/cache/images`;
+>   ochiq: jonli saytda javob vaqti va siqish (br/zstd) o'lchanmagan, CDN qarori shundan keyin.
 > - **2026-12-25 (kechki)**: trotuar va skameyka kataloglari bosmaga tayyor; 42 ta trotuar modeliga 3D/lego (t93–t135), QR sahifalar katalog bilan sinxron. Egasidan kutilayotgan
 >   raqamlar: `docs/data-questions-katalog-2026-12-25.md` (kelsa — `patch` + PDF jadvali).
 > - **2026-12-25**: fasad konstruktori (`/facade-builder`, «Lego») + bosma katalogning 67 betida QR (`/q/<kod>`), o'zbekcha fasad dekori katalogining yangi nashri (81 bet).

@@ -6,6 +6,7 @@ import { CompareBar } from '@/components/catalog2027/CompareBar';
 import { SWCleanup } from '@/components/layout/SWCleanup';
 import { HtmlLangSync } from '@/components/layout/HtmlLangSync';
 import { VisitTracker } from '@/components/analytics/VisitTracker';
+import { SpeculationRules } from '@/components/site/SpeculationRules';
 import { MotionLayer } from '@/components/site/MotionLayer';
 import { UiProvider } from '@/components/site/UiProvider';
 import { ZoomLayer } from '@/components/site/ZoomLayer';
@@ -55,6 +56,7 @@ export default async function LangLayout({
       <CompareBar lang={lang} />
       <SiteFooter lang={lang} />
       <ZoomLayer />
+      <SpeculationRules />
     </UiProvider>
   );
 }

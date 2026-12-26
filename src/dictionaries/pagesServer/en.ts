@@ -166,6 +166,7 @@ export const pagesServerEn: PagesServerDictionary = {
         azerbaijan: { name: 'Azerbaijan', to: 'to Azerbaijan', from: 'from Azerbaijan', cities: 'Baku or Ganja' },
         armenia: { name: 'Armenia', to: 'to Armenia', from: 'from Armenia', cities: 'Yerevan or Gyumri' },
         georgia: { name: 'Georgia', to: 'to Georgia', from: 'from Georgia', cities: 'Tbilisi, Batumi or Kutaisi' },
+        afghanistan: { name: 'Afghanistan', to: 'to Afghanistan', from: 'from Afghanistan', cities: 'Mazar-i-Sharif, Kabul or Herat' },
       },
     },
   },

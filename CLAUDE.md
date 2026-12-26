@@ -79,9 +79,10 @@ src/lib/catalog2027.ts       # synchronous catalog access + derived filter field
 src/lib/contacts2027.ts      # contacts per HANDOFF §1 (single source for new layer)
 src/lib/store/spsLists.ts    # request list + compare list (localStorage)
 src/lib/ui.ts                # getUi(lang), pluralModels(), formatNumber()
+src/instrumentation.ts       # server start: rasm keshini isitish -> src/server/imageWarmup.ts (IMAGE_WARMUP=0 o'chiradi)
 src/lib/seo.ts               # metadata + hreflang + JSON-LD builders (uz/ru/en, no price)
 src/app/sitemap.ts           # 1110 URLs (2026-11-24): molds (6 fixed + sections + tags + 8 export + models WITH an image) + ready products (`/ready`), × 3 langs
-src/lib/seoPages.ts          # SEO landing logic: TAG_DEFS (MIN_TAG_MODELS=6), EXPORT_COUNTRIES (8)
+src/lib/seoPages.ts          # SEO landing logic: TAG_DEFS (MIN_TAG_MODELS=6), EXPORT_COUNTRIES (9)
 src/components/seo2028/SeoBlocks.tsx  # TagChips, CountriesStrip, PavingGuide (server components)
 src/app/robots.ts            # allow all; disallow /api/, /*/compare, /*/request
 src/components/site/JsonLd.tsx     # server-only <script type="application/ld+json"> renderer
@@ -138,7 +139,8 @@ Everything a visitor could still hit is answered by a 301 (`scripts/redirects-20
 | Contact | `/{lang}/contact` |
 | Privacy | `/{lang}/privacy` |
 | Tag landing (SEO) | `/{lang}/catalog/{section}/tag/{tag}` (only tags with ≥ 6 models) |
-| Export country (SEO) | `/{lang}/export/{country}` (8 countries, `EXPORT_COUNTRIES`) |
+| Export country (SEO) | `/{lang}/export/{country}` (9 countries, `EXPORT_COUNTRIES`) |
+| AI summary | `/llms.txt` (static, built from dictionaries) |
 | 404 | `not-found` (root + `[lang]`) |
 | Sitemap / robots | `/sitemap.xml` (rewrite → `/sitemap`), `/robots.txt` |
 
@@ -262,6 +264,7 @@ Admin accounts: `npm run admin:create -- --email E --name "Ism" --role admin` in
 Forgotten password: `npm run admin:reset -- --email E` in the same terminal.
 Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 `NEXT_PUBLIC_GA_MEASUREMENT_ID`, `NEXT_PUBLIC_YANDEX_METRICA_ID`, `NEXT_PUBLIC_YANDEX_VERIFICATION` (Webmaster meta-teg, build-time), `NEXT_PUBLIC_META_PIXEL_ID`.
+`IMAGE_WARMUP=0` turns off the start-up image cache warm-up.
 `DATABASE_URL` (Postgres) is required in production for lead storage and `/admin`; see `docs/ADMIN.md`.
 
 ## Known Pitfalls
@@ -931,12 +934,29 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   **3-tahrir (o'sha kuni)**: bordyurlar ikki betga ajratildi — 18-bet №015 Бордюр Версаче, 19-bet **№016 Бордюр Версаче сетка** (to'liq yangi bet);
   Terratsso **№017** (20-bet), undan keyingi 105 model yana +1 (Монако №018 … Вегас 2 №122), bet raqamlari +2. Jami **130 bet**, 42.6 MB.
   Bosilgan nusxalarda №016 dan boshlab raqamlar ikkitaga farq qiladi.
-- **Bosh sahifa v2 (2026-11-30, egasi: santehnika-online uslubi)**: `src/app/[lang]/page.tsx` + `src/components/home/{HeroSlider,HomeShelf}.tsx`,
-  CSS `.hm2-*`. Tartib: aylanuvchi banner (4 slayd, `HERO_IMAGES` — haqiqiy terilgan rasmlar) + 2 promo (Kolleksiya 2027 → `#yangi`, PDF); 1-slayd — Terratsso №1 sahnasi (Natsional 3 sahnasi bannerga kichik) →
-  H1 + bo'lim plitkalari (`TILE_MODEL` — naqshli qolip kesmasi) → polkalar (yangi / afzalliklar / ommabop / ulgurji+eksport bannerlari / fasad /
-  tayyor) → natijalar galereyasi (`GALLERY`, faqat 3D bo'lmagan sahnalar) → uch qadam + kalkulyator → sharhlar → kompaniya haqida.
-  Matnlar `pages.home.v2` (3 tilda). Header bosh sahifada ham qidiruv + bo'lim tablari bilan (`forkView` faqat tayyor bo'limlar yo'q bo'lsa).
-  Model soni ko'rsatilmaydi (egasi qarori). Eski `home.split` kalitlari lug'atda qoldi (admin matn tahrirlari buzilmasin), sahifada ishlatilmaydi.
+- **Bosh sahifa v3 — «qolip → natija» (2026-12-26, egasi: «juda xom», `tests/home2027.test.js`)** — keep them (v2 «santehnika-online» o'rniga):
+  - Tartib (`src/app/[lang]/page.tsx`, CSS `.hx-*`): `MoldStage` (qolip + undan terilgan hovli, 6 model, `STAGE`) va raqamlar → yo'nalishlar mozaikasi
+    (`DIRS`, trotuarda teg havolalari) → bitta tabli polka (`HomeTabs`, `#yangi`; eski 4 ta polka o'rniga) → raqamli fasad (`FACADE_PARTS`,
+    `/facade-decor?kind=…`) → ishlaydigan kalkulyator (`HomeCalc` → hajmi bilan `/request` ga) + uch qadam → natijalar (`GALLERY`) → 9 davlat → sharhlar → zavod + FAQ.
+  - `MoldStage` ga faqat tirik sahnali va qolip kesmasi bor model qo'shing (test); faqat birinchi juftlik SSR'da (LCP), qolganlari navbati kelganda yuklanadi.
+  - Mozaika rasmlari (egasi, 2026-12-26): bruschatka = qizil terrasa (Labirint sahnasi, qora-oq Terratsso EMAS); fasad g'ishti = SPS karnizi, kapiteli va deraza bezagi
+    ko'ringan fasad (`fasad-qoya-relyefli-gisht-scene`); «3D» belgisi chapda — o'ngda karnizni yopardi.
+  - Fasad raqamlari rasm foizida: rasm KESILMAYDI (`aspect-ratio: 2559 / 1568`) — balandligini o'zgartirsangiz raqamlar siljiydi. Render rasmda «3D vizualizatsiya» belgisi turadi.
+  - Matnlar `pages.home.v3` (3 tilda); `HeroSlider` / `HomeShelf` va `home.v2` o'chirilgan. Model soni ko'rsatilmaydi (egasi qarori).
+- **Tezlik (2026-12-26, egasi: «raketaday tez», `tests/tezlik.test.js`)** — keep them:
+  - **Sabab**: `next/image` har rasmni birinchi so'ralganda AVIF qiladi, kesh konteynerda — har deploy'dan keyin bo'sh (birinchi mehmonda bosh sahifa LCP 2,2 s, tayyor keshda 0,7 s;
+    lokal, 4G taqlidi). `src/instrumentation.ts` → `src/server/imageWarmup.ts`: server ishga tushgach bosh sahifa, katalog, bo'limlar to'liq, model sahifalarining birinchi ekrani
+    (~1700 fayl, bittadan, dam olib) tayyorlanadi; o'lchamlar HTML'dan (`src/lib/imageSizes.ts`). O'chirish: `IMAGE_WARMUP=0`; CI'da ishlamaydi. Lokal o'lchovda ham `IMAGE_WARMUP=0` qo'ying.
+  - Coolify'da `/app/.next/cache/images` ga doimiy disk (Persistent Storage) ulansa, kesh deploy'dan o'tadi: manbasi o'zgarmagan rasm qayta kodlanmaydi (Next upstream ETag bo'yicha solishtiradi).
+  - Havolalar — oddiy `<a>` (to'liq o'tish), shuning uchun `SpeculationRules` keyingi HTML'ni oldindan oladi. **Faqat `prefetch`** — `prerender` tashrif/analitikani ikki marta sanaydi.
+  - GA4 va Metrika kutubxonasi sahifa yuklangach keladi; navbat (`dataLayer`, `ym.a`) avvalgidek ochiq, voqealar yo'qolmaydi. `HomeTabs`: yashirin tab kartochkalari HTML'da yo'q (elementlar 2551 → 1071).
+- **SEO + GEO (AI qidiruv), 2026-12-26** — keep them:
+  - Asosiy so'zlar: bruschatka, trotuar plitkasi, qolip, fasad, termopanel, termodekor — H1/`<title>`/FAQ da. **Bo'lim H1 = `seo.sectionMolds`** («Формы для тротуарной
+    плитки и брусчатки»), faqat bo'lim nomi emas: sahifa plitka emas, qolip sotadi.
+  - FAQ (`home.v3.faq`) → sahifa, `FAQPage` JSON-LD va `/llms.txt` (`src/app/llms.txt/route.ts`, statik) — uchalasi bitta manbadan. Faqat tasdiqlangan faktlar.
+  - Organization JSON-LD: `@id`, `alternateName` (Stone Profy Servise), `areaServed` = O'zbekiston + `EXPORT_COUNTRIES` (test sanaydi), `knowsAbout`.
+  - **Afg‘oniston** 9-eksport sahifasi (`/export/afghanistan`); davlat qo'shilsa birga yangilang: `EXPORT_COUNTRIES`, `AREA_SERVED`, 3 ta `partners.countries` + `COUNTRY_DIALS`, `phone.ts` `LENGTHS`.
+  - Kodda hal bo'lmaydigan qismi (Google Business, Yandex Бизнес, kataloglardagi eski yozuvlar, sharhlar): `docs/unresolved-questions.md` 1.20.
 - **ESKIRGAN (2026-12-25 dan och fon, yuqorida) — tayyor mahsulot rasmi grafit fonda** (`.sps-card--ready`, `.hm-secs--ready`, `.rd-gal__*`, `.rc--ready`): mahsulotlar och
   (krem, oq beton) — och fonda ko'rinmay qolardi; rasm `contain` (kesilmaydi).
 - **"Natija" sahnalari tiniq (2026-11-29, egasi: sifat birinchi o'rinda)** — keep them:

@@ -56,7 +56,7 @@ export function ModelIndex({ lang, section }: { lang: Locale; section: Section }
   );
 }
 
-/** "Qoliplarni 8 davlatga yetkazamiz" — eksport sahifalariga ichki havolalar. */
+/** "Qoliplarni N davlatga yetkazamiz" — eksport sahifalariga ichki havolalar. */
 export function CountriesStrip({ lang, exclude, title }: { lang: Locale; exclude?: ExportCountry; title?: string }) {
   const g = getSitePages(lang).seo.geo;
   return (

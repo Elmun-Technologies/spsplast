@@ -20,9 +20,9 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://spsplast.u
 export const AUDIT_ROUTES = [
   { path: '/', lang: null, expect: { status: 307 } },
 
-  { path: '/uz', lang: 'uz', expect: { jsonLd: ['Organization', 'WebSite'] } },
-  { path: '/ru', lang: 'ru', expect: { jsonLd: ['Organization', 'WebSite'] } },
-  { path: '/en', lang: 'en', expect: { jsonLd: ['Organization', 'WebSite'] } },
+  { path: '/uz', lang: 'uz', expect: { jsonLd: ['Organization', 'WebSite', 'FAQPage'] } },
+  { path: '/ru', lang: 'ru', expect: { jsonLd: ['Organization', 'WebSite', 'FAQPage'] } },
+  { path: '/en', lang: 'en', expect: { jsonLd: ['Organization', 'WebSite', 'FAQPage'] } },
 
   { path: '/uz/catalog', lang: 'uz', expect: { jsonLd: ['BreadcrumbList'] } },
   { path: '/ru/catalog', lang: 'ru', expect: { jsonLd: ['BreadcrumbList'] } },
@@ -54,6 +54,7 @@ export const AUDIT_ROUTES = [
   { path: '/en/catalog/paving/tag/sets', lang: 'en', expect: { jsonLd: ['BreadcrumbList', 'ItemList'] } },
   { path: '/ru/export/kazakhstan', lang: 'ru', expect: { jsonLd: ['BreadcrumbList', 'ItemList', 'FAQPage'] } },
   { path: '/uz/export/russia', lang: 'uz', expect: { jsonLd: ['BreadcrumbList', 'ItemList', 'FAQPage'] } },
+  { path: '/ru/export/afghanistan', lang: 'ru', expect: { jsonLd: ['BreadcrumbList', 'ItemList', 'FAQPage'] } },
   { path: '/en/export/georgia', lang: 'en', expect: { jsonLd: ['BreadcrumbList', 'ItemList', 'FAQPage'] } },
 
   // Fasad konstruktori (2026-12-24)

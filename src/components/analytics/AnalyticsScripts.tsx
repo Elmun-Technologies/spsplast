@@ -8,8 +8,10 @@ import { usePathname } from 'next/navigation';
  *
  * Bu komponent faqat mos muhit o'zgaruvchisi o'rnatilgan bo'lsa yuklanadi —
  * ID bo'lmasa saytga birorta ham tashqi skript qo'shilmaydi (tezlik va
- * cookie siyosati uchun muhim). `afterInteractive` strategiyasi skriptlarni
- * sahifa interaktiv bo'lgandan keyin yuklaydi, ya'ni LCP'ga ta'sir qilmaydi.
+ * cookie siyosati uchun muhim).
+ *
+ * GA4 va Metrika (2026-12-26): navbat (`dataLayer` / `ym.a`) darhol ochiladi — hech bir voqea yo'qolmaydi,
+ * og'ir kutubxonaning o'zi esa sahifa to'liq yuklanib, brauzer bo'shagach keladi (rasmlar bilan talashmasin).
  *
  * `src/lib/analytics.ts` dagi `trackEvent()` shu skriptlar taqdim etadigan
  * `dataLayer` / `gtag` / `ym` / `fbq` global obyektlariga yozadi.
@@ -44,7 +46,7 @@ j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefo
         <>
           <Script
             src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-            strategy="afterInteractive"
+            strategy="lazyOnload"
           />
           <Script id="ga4-init" strategy="afterInteractive">
             {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -56,7 +58,9 @@ gtag('js',new Date());gtag('config','${GA_ID}',{send_page_view:true});`}
       {METRICA_ID && (
         <Script id="ym-init" strategy="afterInteractive">
           {`(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+m[i].l=1*new Date();function go(){k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)}
+function idle(){m.requestIdleCallback?m.requestIdleCallback(go,{timeout:2000}):setTimeout(go,200)}
+e.readyState==='complete'?idle():m.addEventListener('load',idle)})
 (window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
 ym(${Number(METRICA_ID)},'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});window.__spsYm=${Number(METRICA_ID)};`}
         </Script>
