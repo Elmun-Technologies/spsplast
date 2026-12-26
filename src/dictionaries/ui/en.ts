@@ -116,7 +116,11 @@ export const en: UiDictionary = {
     loading: 'Loading the catalogue…',
     error: 'Could not open the flipbook. Download the PDF instead:',
     hint: 'Drag a corner or use the arrow keys',
-    note: 'The facade mold catalogue is in Uzbek, the others are in Russian.',
+    names: { trotuar: 'Paving stone molds catalogue', fasad: 'Facade molds catalogue', 'fasad-mahsulot': 'Finished facade elements catalogue', yevrozabor: 'Fence and bench molds catalogue' },
+    leadOne: 'Flip through the pages. Send us the model you like: a manager will calculate the quantity and price.',
+    models: 'Models online',
+    others: 'Other catalogues',
+    waText: 'Hello! I am writing about: {name}.',
     tabs: { trotuar: 'Paving molds', fasad: 'Facade molds', 'fasad-mahsulot': 'Ready facade', yevrozabor: 'Bench and fence molds' },
   },
   catalog: {

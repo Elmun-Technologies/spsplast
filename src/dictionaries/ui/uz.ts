@@ -120,7 +120,11 @@ export const uz = {
     loading: 'Katalog yuklanmoqda…',
     error: 'Varaqlagich ochilmadi. PDF’ni yuklab oling:',
     hint: 'Burchakdan torting yoki o‘q tugmalarini bosing',
-    note: 'Fasad qoliplari katalogi o‘zbek tilida, qolganlari rus tilida.',
+    names: { trotuar: 'Bruschatka qoliplari katalogi', fasad: 'Fasad qoliplari katalogi', 'fasad-mahsulot': 'Tayyor fasad elementlari katalogi', yevrozabor: 'Zabor va skameyka qoliplari katalogi' },
+    leadOne: 'Sahifalarni varaqlang. Yoqqan modelni yozing: menejer sonini va narxini hisoblab beradi.',
+    models: 'Modellar saytda',
+    others: 'Boshqa kataloglar',
+    waText: 'Assalomu alaykum! {name} bo‘yicha yozyapman.',
     tabs: { trotuar: 'Bruschatka qoliplari', fasad: 'Fasad qoliplari', 'fasad-mahsulot': 'Tayyor fasad', yevrozabor: 'Skameyka va zabor qoliplari' },
   },
   catalog: {

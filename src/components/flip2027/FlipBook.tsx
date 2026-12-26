@@ -164,13 +164,15 @@ export function FlipBook({ cats, initial, aliases, t }: { cats: Cat[]; initial: 
 
   return (
     <div className="flip" onKeyDown={onKey}>
-      <div className="flip__tabs" role="tablist">
-        {cats.map((c) => (
-          <button key={c.key} role="tab" aria-selected={c.key === key} className={c.key === key ? 'is-on' : ''} onClick={() => setKey(c.key)}>
-            {c.label}
-          </button>
-        ))}
-      </div>
+      {cats.length > 1 ? (
+        <div className="flip__tabs" role="tablist">
+          {cats.map((c) => (
+            <button key={c.key} role="tab" aria-selected={c.key === key} className={c.key === key ? 'is-on' : ''} onClick={() => setKey(c.key)}>
+              {c.label}
+            </button>
+          ))}
+        </div>
+      ) : null}
       <div className="flip__stage" tabIndex={0} aria-label={cat.label}>
         {status === 'loading' ? <p className="flip__msg">{t.loading}</p> : null}
         {status === 'error' ? (

@@ -1,23 +1,25 @@
 import type { Locale } from '@/lib/i18n';
 
 /**
- * Saytdagi PDF kataloglar (2026-11-16): jami 4 ta (egasi, 2026-12-26). Trotuar — 2026-11-23
- * bosma katalog (A5, 129 bet — 2026-11-25: 15 ta "natija" rasmi qolipning 3D modelidan qayta render qilindi, takror Kaliforniya beti olib tashlandi, Томир/Бодом/Шерша raqamlandi; rasmlar 1100 px gacha siqilgan veb nusxa; asl nusxa repoga kirmaydi).
- * Fayllar `public/catalog/pdf/`, varaqlagich — `/{lang}/catalog/flip` (pdf.js + page-flip).
- * Trotuar fayli eski nom bilan qoldi — tashqi havolalar uzilmasin.
+ * Saytdagi PDF kataloglar: jami 4 ta (egasi, 2026-12-26), har biri o'zbek, rus va ingliz tilida.
+ * Fayllar `public/catalog/pdf/`, varaqlagich — `/{lang}/catalog/flip[/{slug}]` (pdf.js + page-flip).
+ */
+/** Fayl versiyasi: PDF almashtirilsa oshiring (`/catalog/*` 1 soat + SWR 7 kun keshlanadi). */
+const V = '20261226d';
+
+/**
+ * Har katalog 3 tilda (2026-12-26, egasi). Manba til — eng yuqori sifatli nusxa (nomida til yo'q), qolgan ikki til — shu katalogning
+ * tarjimasi (telefon nusxasi, 13–44 MB): `scripts/pdf/tarjima-2026-12-26/README.md`.
+ * - trotuar, fasad-mahsulot, yevrozabor — manba ruscha; fasad («Fasad dekori uchun qoliplar») — manba o'zbekcha.
+ * - `slug` — mijozga beriladigan havola: `/{lang}/catalog/flip/{slug}`, qisqasi `spsplast.uz/k/{slug}-{lang}`. O'ZGARTIRMANG.
  */
 export const CATALOG_PDFS = [
-  { key: 'trotuar', file: '/catalog/pdf/sps-qoliplar-katalogi.pdf?v=20261226c' },
-  // «Fasad dekori uchun qoliplar» (o'zbekcha, 85 bet — 82–84: devor g'ishti; har qolip betida QR → `/q/<kod>` → fasad konstruktori). 2026-12-26, egasi:
-  // jami 4 ta katalog — eski ruscha 89 betlik `sps-katalog-fasad.pdf` olib tashlandi (301 → shu fayl), hamma tilda shu ochiladi.
-  { key: 'fasad', file: '/catalog/pdf/sps-fasad-dekori-qoliplari.pdf?v=20261226c' },
-  // Tayyor fasad mahsulotlari (bosma "FASAD MAHSULOT" 2027, 104 bet) — faqat /ready sahifalarida
-  { key: 'fasad-mahsulot', file: '/catalog/pdf/sps-katalog-fasad-mahsulot.pdf?v=20261226c' },
-  // 2026-12-01: yevrozabor qoliplari (A4 yotiq, zavoddagi asl qolip suratlari + qolip relyefidan qurilgan seksiya).
-  // 2026-12-02, egasi: alohida skameyka katalogi yo'q — skameyka qoliplari ham shu katalogda (eski
-  // sps-katalog-skameyka.pdf o'chirildi, 301 -> shu fayl: scripts/extract/build_redirects_2027.py).
-  { key: 'yevrozabor', file: '/catalog/pdf/sps-yevrozabor-qoliplari.pdf?v=20261226c' },
-] as const;
+  { key: 'trotuar', slug: 'bruschatka', models: '/catalog/paving', files: { uz: 'sps-qoliplar-katalogi-uz.pdf', ru: 'sps-qoliplar-katalogi.pdf', en: 'sps-qoliplar-katalogi-en.pdf' } },
+  { key: 'fasad', slug: 'fasad', models: '/catalog/facade-decor', files: { uz: 'sps-fasad-dekori-qoliplari.pdf', ru: 'sps-fasad-dekori-qoliplari-ru.pdf', en: 'sps-fasad-dekori-qoliplari-en.pdf' } },
+  { key: 'fasad-mahsulot', slug: 'tayyor-fasad', models: '/ready', files: { uz: 'sps-katalog-fasad-mahsulot-uz.pdf', ru: 'sps-katalog-fasad-mahsulot.pdf', en: 'sps-katalog-fasad-mahsulot-en.pdf' } },
+  // Yevrozabor + skameyka: alohida skameyka katalogi yo'q (2026-12-02).
+  { key: 'yevrozabor', slug: 'zabor-skameyka', models: '/catalog/fence', files: { uz: 'sps-yevrozabor-qoliplari-uz.pdf', ru: 'sps-yevrozabor-qoliplari.pdf', en: 'sps-yevrozabor-qoliplari-en.pdf' } },
+] as const satisfies readonly { key: string; slug: string; models: string; files: Record<Locale, string> }[];
 
 export type CatalogKey = (typeof CATALOG_PDFS)[number]['key'];
 
@@ -39,4 +41,15 @@ export function readyCatalogKey(section?: string): CatalogKey {
   return section === 'tayyor_skameyka' || section === 'tayyor_zabor' ? 'yevrozabor' : 'fasad-mahsulot';
 }
 
-export const flipHref = (lang: Locale, key?: CatalogKey) => `/${lang}/catalog/flip${key ? `?c=${key}` : ''}`;
+type CatalogPdf = (typeof CATALOG_PDFS)[number];
+
+export const catalogFile = (c: CatalogPdf, lang: Locale) => `/catalog/pdf/${c.files[lang]}?v=${V}`;
+/** Havola yuborilganda (Telegram, Instagram, WhatsApp) chiqadigan muqova rasmi, 1200×630. */
+export const catalogCover = (c: CatalogPdf, lang: Locale) => `/images/site/katalog/${c.slug}-${lang}.jpg?v=${V}`;
+export const catalogBySlug = (slug: string) => CATALOG_PDFS.find((c) => c.slug === slug);
+
+/** Varaqlagich havolasi: katalog aniq bo'lsa — o'z sahifasi (mijozga shu beriladi), aks holda hammasi. */
+export const flipHref = (lang: Locale, key?: CatalogKey) => {
+  const c = CATALOG_PDFS.find((x) => x.key === key);
+  return `/${lang}/catalog/flip${c ? `/${c.slug}` : ''}`;
+};
