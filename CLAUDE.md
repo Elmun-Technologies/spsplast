@@ -888,6 +888,11 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
   Ruscha 89 betlik `sps-katalog-fasad.pdf` olib tashlandi: fayl → 301, `?c=sutrang` → `fasad` (`CATALOG_ALIASES`).
   - Mijozga (Instagram) har katalogning o'z Google Drive havolasi beriladi — yengil telefon nusxasi (13–44 MB, 1100 px), QR'lari bosiladigan havola.
     Bosma nusxalar (3 mm vylet) Drive'da alohida «Bosma uchun (tipografiya)» papkasida. Ikkalasi ham repoda yo'q; sayt PDF'i o'zgarsa Drive'dagini ham yangilang.
+- **Muqova: «Relyef» (2026-12-26, egasi tanladi; `scripts/pdf/muqova-2026-12-26/README.md`)** — keep them: to'rttala katalogda bitta tizim —
+  chapda tekis panel (logo, nomi, spsplast.uz), o'ngda relyef: bruschatka qora, fasad qoliplari qizil, tayyor fasad krem, zabor/skameyka kulrang. Orqa muqova
+  (1–3) shu relyefning davomi; 4-katalogning oxirgi beti — «Как заказать формы», almashtirilmaydi. Muqovaga yil, model soni, raqam yozilmaydi.
+  Muqova sayt, telefon va bosma nusxalarga birga qo'yiladi (`swap.py`). Bosma: `bosma_vylet.py` betning o'z vyletini (TrimBox) ishlatadi —
+  2026-12-26 gacha fasad qoliplari bosma nusxasi A4 o'rniga 303×216 mm chiqqan edi.
 - **Devor g'ishti qoliplari — haqiqiy surat (2026-12-26, egasi: «qolipini tabiiysini qo'ymagan»; `scripts/3d/sahna/devor-gishti-2026-12-26/README.md`)** — keep them:
   - `qoya-relyefli-gisht`, `qatlamli-relyefli-gisht`, `pogonali-gisht-paneli`: qolip = egasining surati (perspektiva to'g'rilangan, fon va qo'l olingan), quyma va devor
     relyefi shu suratdan olingan, terilishi qolipdagidek. Natija sahnasi — egasining asl fasad
