@@ -20,8 +20,9 @@ export type HomeTab = { key: string; label: string; href: string; models: Model[
 
 /**
  * Bosh sahifa "polkasi": bitta qator, yuqorisida yo'nalish tablari (oldin 4 ta alohida polka bor edi —
- * sahifa bir xil kartochkalar bilan cho'zilib ketardi). Hamma panel SSR HTML'da turadi (`hidden`),
- * rasmlari `lazy` — ochilmaguncha yuklanmaydi. Kartochka katalogdagi `ProductCard` ning o'zi.
+ * sahifa bir xil kartochkalar bilan cho'zilib ketardi). HTML'da faqat birinchi panel kartochkalari turadi,
+ * qolganlari tab ochilganda chiziladi (yengil HTML va gidratatsiya; bu modellar bo'lim sahifalarida bor).
+ * Kartochka katalogdagi `ProductCard` ning o'zi.
  */
 export function HomeTabs({
   id,
@@ -37,10 +38,16 @@ export function HomeTabs({
   labels: { prev: string; next: string; all: string };
 }) {
   const [on, setOn] = useState(0);
+  const [seen, setSeen] = useState<number[]>([0]);
   const [requestModel, setRequestModel] = useState<Model | null>(null);
   const [quickModel, setQuickModel] = useState<Model | null>(null);
   const panels = useRef<(HTMLDivElement | null)[]>([]);
   const btns = useRef<(HTMLButtonElement | null)[]>([]);
+
+  const open = (k: number) => {
+    setOn(k);
+    setSeen((s) => (s.includes(k) ? s : [...s, k]));
+  };
 
   const scroll = (dir: 1 | -1) => {
     const el = panels.current[on];
@@ -52,7 +59,7 @@ export function HomeTabs({
     if (!step) return;
     e.preventDefault();
     const k = (on + step + tabs.length) % tabs.length;
-    setOn(k);
+    open(k);
     btns.current[k]?.focus();
   };
 
@@ -73,7 +80,7 @@ export function HomeTabs({
               aria-controls={`hx-panel-${t.key}`}
               aria-selected={k === on}
               tabIndex={k === on ? 0 : -1}
-              onClick={() => setOn(k)}
+              onClick={() => open(k)}
             >
               {t.label}
             </button>
@@ -104,11 +111,13 @@ export function HomeTabs({
           aria-labelledby={`hx-tab-${t.key}`}
           hidden={k !== on}
         >
-          {t.models.map((m) => (
-            <div className="hx-shelf__item" key={m.slug}>
-              <ProductCard model={m} lang={lang} onRequest={setRequestModel} onQuick={setQuickModel} />
-            </div>
-          ))}
+          {seen.includes(k)
+            ? t.models.map((m) => (
+                <div className="hx-shelf__item" key={m.slug}>
+                  <ProductCard model={m} lang={lang} onRequest={setRequestModel} onQuick={setQuickModel} />
+                </div>
+              ))
+            : null}
         </div>
       ))}
 

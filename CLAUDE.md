@@ -79,6 +79,7 @@ src/lib/catalog2027.ts       # synchronous catalog access + derived filter field
 src/lib/contacts2027.ts      # contacts per HANDOFF §1 (single source for new layer)
 src/lib/store/spsLists.ts    # request list + compare list (localStorage)
 src/lib/ui.ts                # getUi(lang), pluralModels(), formatNumber()
+src/instrumentation.ts       # server start: rasm keshini isitish -> src/server/imageWarmup.ts (IMAGE_WARMUP=0 o'chiradi)
 src/lib/seo.ts               # metadata + hreflang + JSON-LD builders (uz/ru/en, no price)
 src/app/sitemap.ts           # 1110 URLs (2026-11-24): molds (6 fixed + sections + tags + 8 export + models WITH an image) + ready products (`/ready`), × 3 langs
 src/lib/seoPages.ts          # SEO landing logic: TAG_DEFS (MIN_TAG_MODELS=6), EXPORT_COUNTRIES (9)
@@ -263,6 +264,7 @@ Admin accounts: `npm run admin:create -- --email E --name "Ism" --role admin` in
 Forgotten password: `npm run admin:reset -- --email E` in the same terminal.
 Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
 `NEXT_PUBLIC_GA_MEASUREMENT_ID`, `NEXT_PUBLIC_YANDEX_METRICA_ID`, `NEXT_PUBLIC_YANDEX_VERIFICATION` (Webmaster meta-teg, build-time), `NEXT_PUBLIC_META_PIXEL_ID`.
+`IMAGE_WARMUP=0` turns off the start-up image cache warm-up.
 `DATABASE_URL` (Postgres) is required in production for lead storage and `/admin`; see `docs/ADMIN.md`.
 
 ## Known Pitfalls
@@ -935,6 +937,13 @@ Optional, env-gated: `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_GTM_ID`,
     ko'ringan fasad (`fasad-qoya-relyefli-gisht-scene`); «3D» belgisi chapda — o'ngda karnizni yopardi.
   - Fasad raqamlari rasm foizida: rasm KESILMAYDI (`aspect-ratio: 2559 / 1568`) — balandligini o'zgartirsangiz raqamlar siljiydi. Render rasmda «3D vizualizatsiya» belgisi turadi.
   - Matnlar `pages.home.v3` (3 tilda); `HeroSlider` / `HomeShelf` va `home.v2` o'chirilgan. Model soni ko'rsatilmaydi (egasi qarori).
+- **Tezlik (2026-12-26, egasi: «raketaday tez», `tests/tezlik.test.js`)** — keep them:
+  - **Sabab**: `next/image` har rasmni birinchi so'ralganda AVIF qiladi, kesh konteynerda — har deploy'dan keyin bo'sh (birinchi mehmonda bosh sahifa LCP 2,2 s, tayyor keshda 0,7 s;
+    lokal, 4G taqlidi). `src/instrumentation.ts` → `src/server/imageWarmup.ts`: server ishga tushgach bosh sahifa, katalog, bo'limlar to'liq, model sahifalarining birinchi ekrani
+    (~1700 fayl, bittadan, dam olib) tayyorlanadi; o'lchamlar HTML'dan (`src/lib/imageSizes.ts`). O'chirish: `IMAGE_WARMUP=0`; CI'da ishlamaydi. Lokal o'lchovda ham `IMAGE_WARMUP=0` qo'ying.
+  - Coolify'da `/app/.next/cache/images` ga doimiy disk (Persistent Storage) ulansa, kesh deploy'dan o'tadi: manbasi o'zgarmagan rasm qayta kodlanmaydi (Next upstream ETag bo'yicha solishtiradi).
+  - Havolalar — oddiy `<a>` (to'liq o'tish), shuning uchun `SpeculationRules` keyingi HTML'ni oldindan oladi. **Faqat `prefetch`** — `prerender` tashrif/analitikani ikki marta sanaydi.
+  - GA4 va Metrika kutubxonasi sahifa yuklangach keladi; navbat (`dataLayer`, `ym.a`) avvalgidek ochiq, voqealar yo'qolmaydi. `HomeTabs`: yashirin tab kartochkalari HTML'da yo'q (elementlar 2551 → 1071).
 - **SEO + GEO (AI qidiruv), 2026-12-26** — keep them:
   - Asosiy so'zlar: bruschatka, trotuar plitkasi, qolip, fasad, termopanel, termodekor — H1/`<title>`/FAQ da. **Bo'lim H1 = `seo.sectionMolds`** («Формы для тротуарной
     плитки и брусчатки»), faqat bo'lim nomi emas: sahifa plitka emas, qolip sotadi.
