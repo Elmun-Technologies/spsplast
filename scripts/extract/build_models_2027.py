@@ -783,6 +783,8 @@ def apply_refresh(models, jobs):
                 continue
             old = [im["scene"], im["sceneSm"], *im["molds"].values(), *im["tiles"].values()]
             paths = [new["scene"], new["sceneSm"], *new["molds"].values(), *new["tiles"].values()]
+            if force:
+                paths = [p for p in paths if p]  # sahnasi hali yo'q modelda faqat qolip rasmi almashadi
             if not all(p and os.path.exists(os.path.join(ROOT, "public", p.lstrip("/"))) for p in paths):
                 continue
             if not force:
