@@ -776,13 +776,17 @@ def apply_refresh(models, jobs):
             if not m:
                 continue
             im = m["images"]
-            if any(p and not p.endswith("-3d.webp") for p in [*im["molds"].values(), *im["tiles"].values()]):
+            # `"force": true` — egasi so'ragan almashtirish (studiya kadri): tirik kesmadan ham ustun, job'lar va eski fayllar qoladi
+            # (bazadagi eski yo'l va keyingi kesma uchun manba).
+            force = data.get("force") is True
+            if not force and any(p and not p.endswith("-3d.webp") for p in [*im["molds"].values(), *im["tiles"].values()]):
                 continue
             old = [im["scene"], im["sceneSm"], *im["molds"].values(), *im["tiles"].values()]
             paths = [new["scene"], new["sceneSm"], *new["molds"].values(), *new["tiles"].values()]
             if not all(p and os.path.exists(os.path.join(ROOT, "public", p.lstrip("/"))) for p in paths):
                 continue
-            dropped |= {"public" + p for p in old if p and p not in paths}
+            if not force:
+                dropped |= {"public" + p for p in old if p and p not in paths}
             im["scene"], im["sceneSm"] = new["scene"], new["sceneSm"]
             im["molds"], im["tiles"] = dict(new["molds"]), dict(new["tiles"])
             n += 1

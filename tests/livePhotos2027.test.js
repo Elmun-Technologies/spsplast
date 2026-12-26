@@ -28,7 +28,8 @@ test("tNN-*.jpg surati aynan 3D tNN modeliga tushadi (sayt №NN ga emas)", () =
   for (const j of live) {
     const code = path.basename(j.src).split('-')[0].toLowerCase();
     if (!/^t\d+$/.test(code)) continue;
-    const m = modelOfDst(j.dst);
+    // Zabor / skameykada qolip rasmi katalog studiyasidan (`-studio.webp`) — kesma faylini nomidagi slug bo'yicha topamiz.
+    const m = modelOfDst(j.dst) ?? models.find((x) => path.basename(j.dst).startsWith(`${x.section}-${x.slug}-mold-`));
     assert.ok(m, `${j.src}: model topilmadi`);
     assert.strictEqual(MODEL3D[m.slug]?.id, code, `${j.src} -> ${m.slug} (3D ${MODEL3D[m.slug]?.id}), 3D ${code} bo'lishi kerak`);
     checked += 1;
@@ -44,7 +45,8 @@ test('sayt kodi bilan nomlangan surat o\'sha kodli modelga tushadi', () => {
       .replace(/-(qolip|mold|plitka|tile|sahna|obyekt|scene)(-\d+)?$/i, '')
       .toUpperCase();
     if (/^T\d+$/.test(code)) continue;
-    const m = modelOfDst(j.dst);
+    // Zabor / skameykada qolip rasmi katalog studiyasidan (`-studio.webp`) — kesma faylini nomidagi slug bo'yicha topamiz.
+    const m = modelOfDst(j.dst) ?? models.find((x) => path.basename(j.dst).startsWith(`${x.section}-${x.slug}-mold-`));
     assert.ok(m, `${j.src}: model topilmadi`);
     assert.ok([m.code?.toUpperCase(), MODEL3D[m.slug]?.id?.toUpperCase(), m.slug.toUpperCase()].includes(code), `${j.src} -> ${m.slug}`);
   }
@@ -57,4 +59,11 @@ test("katalog rasmlari keshi qisqa: almashtirilgan surat ~1 soatda ko'rinadi (fa
   const cc = rule.headers.find((x) => x.key === 'Cache-Control').value;
   const maxAge = Number(/max-age=(\d+)/.exec(cc)[1]);
   assert.ok(maxAge <= 3600, `/catalog max-age = ${maxAge}`);
+});
+
+test("fasad, termopanel, dekor, zabor va skameyka qoliplari — bosma katalogdagi studiya kadri (2026-12-26)", () => {
+  for (const m of models.filter((x) => ['fasad', 'termopanel', 'fasad_dekor', 'zabor', 'skameyka'].includes(x.section))) {
+    if (!m.images.molds.A) continue;
+    assert.match(m.images.molds.A, /-studio(-3d)?\.webp$/, `${m.slug}: qolip rasmi katalogdagidek emas`);
+  }
 });

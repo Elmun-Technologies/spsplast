@@ -1238,7 +1238,7 @@
     "scene": "/catalog/2027/zabor-z05-yevrozabor-gul-scene-3d.webp",
     "sceneSm": "/catalog/2027/zabor-z05-yevrozabor-gul-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-z05-yevrozabor-gul-mold-a.webp"
+     "A": "/catalog/2027/zabor-z05-yevrozabor-gul-studio.webp"
     },
     "tiles": {}
    }
@@ -5791,7 +5791,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-001-120x40-dekor-1-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-001-120x40-dekor-1-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-001-120x40-dekor-1-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-001-120x40-dekor-1-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-001-120x40-dekor-1-mahsulot-3d.webp"
@@ -5861,7 +5861,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-002-120x40-dekor-2-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-002-120x40-dekor-2-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-002-120x40-dekor-2-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-002-120x40-dekor-2-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-002-120x40-dekor-2-mahsulot-3d.webp"
@@ -5931,7 +5931,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-003-120x40-dekor-3-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-003-120x40-dekor-3-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-003-120x40-dekor-3-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-003-120x40-dekor-3-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-003-120x40-dekor-3-mahsulot-3d.webp"
@@ -6001,7 +6001,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-004-120x40-dekor-4-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-004-120x40-dekor-4-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-004-120x40-dekor-4-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-004-120x40-dekor-4-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-004-120x40-dekor-4-mahsulot-3d.webp"
@@ -6071,7 +6071,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-005-120x40-dekor-5-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-005-120x40-dekor-5-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-005-120x40-dekor-5-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-005-120x40-dekor-5-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-005-120x40-dekor-5-mahsulot-3d.webp"
@@ -6141,7 +6141,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-006-120x40-dekor-6-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-006-120x40-dekor-6-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-006-120x40-dekor-6-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-006-120x40-dekor-6-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-006-120x40-dekor-6-mahsulot-3d.webp"
@@ -6211,7 +6211,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-007-120x40-dekor-7-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-007-120x40-dekor-7-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-007-120x40-dekor-7-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-007-120x40-dekor-7-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-007-120x40-dekor-7-mahsulot-3d.webp"
@@ -6281,7 +6281,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-008-120x40-dekor-8-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-008-120x40-dekor-8-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-008-120x40-dekor-8-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-008-120x40-dekor-8-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-008-120x40-dekor-8-mahsulot-3d.webp"
@@ -6351,7 +6351,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-009-100x50-dekor-1-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-009-100x50-dekor-1-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-009-100x50-dekor-1-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-009-100x50-dekor-1-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-009-100x50-dekor-1-mahsulot-3d.webp"
@@ -6421,7 +6421,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-010-100x50-dekor-2-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-010-100x50-dekor-2-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-010-100x50-dekor-2-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-010-100x50-dekor-2-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-010-100x50-dekor-2-mahsulot-3d.webp"
@@ -6491,7 +6491,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-011-100x50-dekor-3-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-011-100x50-dekor-3-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-011-100x50-dekor-3-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-011-100x50-dekor-3-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-011-100x50-dekor-3-mahsulot-3d.webp"
@@ -6561,7 +6561,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-012-80x40-dekor-1-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-012-80x40-dekor-1-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-012-80x40-dekor-1-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-012-80x40-dekor-1-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-012-80x40-dekor-1-mahsulot-3d.webp"
@@ -6631,7 +6631,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-013-80x40-dekor-2-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-013-80x40-dekor-2-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-013-80x40-dekor-2-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-013-80x40-dekor-2-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-013-80x40-dekor-2-mahsulot-3d.webp"
@@ -6701,7 +6701,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-014-80x40-dekor-3-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-014-80x40-dekor-3-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-014-80x40-dekor-3-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-014-80x40-dekor-3-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-014-80x40-dekor-3-mahsulot-3d.webp"
@@ -6771,7 +6771,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-015-50x50-dekor-1-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-015-50x50-dekor-1-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-015-50x50-dekor-1-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-015-50x50-dekor-1-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-015-50x50-dekor-1-mahsulot-3d.webp"
@@ -6841,7 +6841,7 @@
     "scene": "/catalog/2027/fasad_dekor-fsd-016-50x50-dekor-2-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-fsd-016-50x50-dekor-2-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-fsd-016-50x50-dekor-2-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-fsd-016-50x50-dekor-2-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-fsd-016-50x50-dekor-2-mahsulot-3d.webp"
@@ -6973,7 +6973,7 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-001-15-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-001-15-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-001-15-kapitel-baza-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-001-15-kapitel-baza-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-001-15-kapitel-baza-mahsulot-3d.webp"
@@ -7043,7 +7043,7 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-002-20-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-002-20-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-002-20-kapitel-baza-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-002-20-kapitel-baza-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-002-20-kapitel-baza-mahsulot-3d.webp"
@@ -7113,7 +7113,7 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-004-30-kapitel-baza-mahsulot-3d.webp"
@@ -7183,7 +7183,7 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-005-40-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-005-40-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-005-40-kapitel-baza-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-005-40-kapitel-baza-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-005-40-kapitel-baza-mahsulot-3d.webp"
@@ -7253,7 +7253,7 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-006-50-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-006-50-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-006-50-kapitel-baza-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-006-50-kapitel-baza-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-006-50-kapitel-baza-mahsulot-3d.webp"
@@ -7323,7 +7323,7 @@
     "scene": "/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-kpl-007-15-kapitel-baza-mahsulot-3d.webp"
@@ -7393,7 +7393,7 @@
     "scene": "/catalog/2027/fasad_dekor-krn-005-35x120-karniz-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-krn-005-35x120-karniz-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-005-35x120-karniz-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-krn-005-35x120-karniz-studio-3d.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-krn-005-35x120-karniz-mahsulot-3d.webp"
@@ -7463,7 +7463,7 @@
     "scene": "/catalog/2027/fasad_dekor-krn-006-50x120-karniz-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-krn-006-50x120-karniz-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-006-50x120-karniz-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-krn-006-50x120-karniz-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-krn-006-50x120-karniz-mahsulot-3d.webp"
@@ -7533,7 +7533,7 @@
     "scene": "/catalog/2027/fasad_dekor-krn-007-35x120-karniz-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-krn-007-35x120-karniz-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-007-35x120-karniz-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-krn-007-35x120-karniz-studio-3d.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-krn-007-35x120-karniz-mahsulot-3d.webp"
@@ -7603,7 +7603,7 @@
     "scene": "/catalog/2027/fasad_dekor-krn-008-30x120-karniz-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-krn-008-30x120-karniz-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-008-30x120-karniz-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-krn-008-30x120-karniz-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-krn-008-30x120-karniz-mahsulot-3d.webp"
@@ -7673,7 +7673,7 @@
     "scene": "/catalog/2027/fasad_dekor-krn-010-20x120-karniz-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-krn-010-20x120-karniz-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-krn-010-20x120-karniz-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-krn-010-20x120-karniz-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-krn-010-20x120-karniz-mahsulot-3d.webp"
@@ -7743,7 +7743,7 @@
     "scene": "/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-nl-001-15x120-tyaga-mahsulot-3d.webp"
@@ -7813,7 +7813,7 @@
     "scene": "/catalog/2027/fasad_dekor-nl-003-15x120-tyaga-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-nl-003-15x120-tyaga-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-nl-003-15x120-tyaga-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-nl-003-15x120-tyaga-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-nl-003-15x120-tyaga-mahsulot-3d.webp"
@@ -7883,7 +7883,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-002-40x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-002-40x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-002-40x120-pilyastra-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-002-40x120-pilyastra-studio-3d.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-002-40x120-pilyastra-mahsulot-3d.webp"
@@ -7953,7 +7953,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-004-40x120-riflyoniy-mahsulot-3d.webp"
@@ -8023,7 +8023,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-006-10x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-006-10x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-006-10x120-pilyastra-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-006-10x120-pilyastra-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-006-10x120-pilyastra-mahsulot-3d.webp"
@@ -8093,7 +8093,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-007-20x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-007-20x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-007-20x120-pilyastra-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-007-20x120-pilyastra-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-007-20x120-pilyastra-mahsulot-3d.webp"
@@ -8163,7 +8163,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-008-30x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-008-30x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-008-30x120-pilyastra-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-008-30x120-pilyastra-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-008-30x120-pilyastra-mahsulot-3d.webp"
@@ -8233,7 +8233,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-009-18x120-nalichnik-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-009-18x120-nalichnik-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-009-18x120-nalichnik-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-009-18x120-nalichnik-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-009-18x120-nalichnik-mahsulot-3d.webp"
@@ -8303,7 +8303,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-012-40x120-pilyastra-mahsulot-3d.webp"
@@ -8373,7 +8373,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-014-40x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-014-40x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-014-40x120-pilyastra-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-014-40x120-pilyastra-studio-3d.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-014-40x120-pilyastra-mahsulot-3d.webp"
@@ -8443,7 +8443,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-015-50x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-015-50x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-015-50x120-pilyastra-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-015-50x120-pilyastra-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-015-50x120-pilyastra-mahsulot-3d.webp"
@@ -8513,7 +8513,7 @@
     "scene": "/catalog/2027/fasad_dekor-pl-016-30x120-pilyastra-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-pl-016-30x120-pilyastra-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-pl-016-30x120-pilyastra-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-pl-016-30x120-pilyastra-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-pl-016-30x120-pilyastra-mahsulot-3d.webp"
@@ -8558,7 +8558,7 @@
     "scene": "/catalog/2027/skameyka-s01-skameyka-oyogi-1-scene-3d.webp",
     "sceneSm": "/catalog/2027/skameyka-s01-skameyka-oyogi-1-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s01-skameyka-oyogi-1-mold-a-3d.webp"
+     "A": "/catalog/2027/skameyka-s01-skameyka-oyogi-1-studio-3d.webp"
     },
     "tiles": {}
    }
@@ -8601,7 +8601,7 @@
     "scene": "/catalog/2027/skameyka-s02-skameyka-oyogi-2-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-s02-skameyka-oyogi-2-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s02-skameyka-oyogi-2-qolip.webp"
+     "A": "/catalog/2027/skameyka-s02-skameyka-oyogi-2-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/skameyka-s02-skameyka-oyogi-2-mahsulot.webp"
@@ -8646,7 +8646,7 @@
     "scene": "/catalog/2027/skameyka-s03-skameyka-oyogi-3-scene-3d.webp",
     "sceneSm": "/catalog/2027/skameyka-s03-skameyka-oyogi-3-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s03-skameyka-oyogi-3-mold-a-3d.webp"
+     "A": "/catalog/2027/skameyka-s03-skameyka-oyogi-3-studio-3d.webp"
     },
     "tiles": {}
    }
@@ -8689,7 +8689,7 @@
     "scene": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-mold-a.webp"
+     "A": "/catalog/2027/skameyka-s04-skameyka-oyogi-4-studio.webp"
     },
     "tiles": {}
    }
@@ -8732,7 +8732,7 @@
     "scene": "/catalog/2027/skameyka-s05-skameyka-oyogi-5-scene-3d.webp",
     "sceneSm": "/catalog/2027/skameyka-s05-skameyka-oyogi-5-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s05-skameyka-oyogi-5-mold-a-3d.webp"
+     "A": "/catalog/2027/skameyka-s05-skameyka-oyogi-5-studio-3d.webp"
     },
     "tiles": {}
    }
@@ -8775,7 +8775,7 @@
     "scene": "/catalog/2027/skameyka-s06-skameyka-oyogi-6-scene-3d.webp",
     "sceneSm": "/catalog/2027/skameyka-s06-skameyka-oyogi-6-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s06-skameyka-oyogi-6-mold-a-3d.webp"
+     "A": "/catalog/2027/skameyka-s06-skameyka-oyogi-6-studio-3d.webp"
     },
     "tiles": {}
    }
@@ -8818,7 +8818,7 @@
     "scene": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-scene-3d.webp",
     "sceneSm": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-mold-a.webp"
+     "A": "/catalog/2027/skameyka-s07-skameyka-oyogi-7-studio.webp"
     },
     "tiles": {}
    }
@@ -8886,7 +8886,7 @@
     "scene": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-sl-001-75x50-sokol-mahsulot-3d.webp"
@@ -8956,7 +8956,7 @@
     "scene": "/catalog/2027/fasad_dekor-sl-002-75x40-sokol-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-sl-002-75x40-sokol-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-sl-002-75x40-sokol-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-sl-002-75x40-sokol-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-sl-002-75x40-sokol-mahsulot-3d.webp"
@@ -9026,7 +9026,7 @@
     "scene": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-studio-3d.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-sl-003-60x40-sokol-mahsulot-3d.webp"
@@ -9096,7 +9096,7 @@
     "scene": "/catalog/2027/fasad_dekor-sl-004-80x60-sokol-scene-3d.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-sl-004-80x60-sokol-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-sl-004-80x60-sokol-qolip.webp"
+     "A": "/catalog/2027/fasad_dekor-sl-004-80x60-sokol-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad_dekor-sl-004-80x60-sokol-mahsulot-3d.webp"
@@ -9166,7 +9166,7 @@
     "scene": "/catalog/2027/termopanel-tp-001-30x60-kirpich-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-001-30x60-kirpich-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-001-30x60-kirpich-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-001-30x60-kirpich-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-001-30x60-kirpich-mahsulot-3d.webp"
@@ -9236,7 +9236,7 @@
     "scene": "/catalog/2027/termopanel-tp-002-30x60-gladkiy-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-002-30x60-gladkiy-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-002-30x60-gladkiy-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-002-30x60-gladkiy-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-002-30x60-gladkiy-mahsulot-3d.webp"
@@ -9306,7 +9306,7 @@
     "scene": "/catalog/2027/termopanel-tp-003-30x60-beeline-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-003-30x60-beeline-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-003-30x60-beeline-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-003-30x60-beeline-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-003-30x60-beeline-mahsulot-3d.webp"
@@ -9376,7 +9376,7 @@
     "scene": "/catalog/2027/termopanel-tp-004-30x60-kuba-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-004-30x60-kuba-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-004-30x60-kuba-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-004-30x60-kuba-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-004-30x60-kuba-mahsulot-3d.webp"
@@ -9446,7 +9446,7 @@
     "scene": "/catalog/2027/termopanel-tp-005-25x50-pryamaya-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-005-25x50-pryamaya-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-005-25x50-pryamaya-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-005-25x50-pryamaya-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-005-25x50-pryamaya-mahsulot-3d.webp"
@@ -9516,7 +9516,7 @@
     "scene": "/catalog/2027/termopanel-tp-006-25x50-kruglaya-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-006-25x50-kruglaya-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-006-25x50-kruglaya-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-006-25x50-kruglaya-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-006-25x50-kruglaya-mahsulot-3d.webp"
@@ -9586,7 +9586,7 @@
     "scene": "/catalog/2027/termopanel-tp-007-25x50-kirpich-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-007-25x50-kirpich-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-007-25x50-kirpich-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-007-25x50-kirpich-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-007-25x50-kirpich-mahsulot-3d.webp"
@@ -9680,7 +9680,7 @@
     "scene": "/catalog/2027/termopanel-tp-008-25x50-3d-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-008-25x50-3d-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-008-25x50-3d-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-008-25x50-3d-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-008-25x50-3d-mahsulot-3d.webp"
@@ -9774,7 +9774,7 @@
     "scene": "/catalog/2027/termopanel-tp-009-25x50-brilliant-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-009-25x50-brilliant-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-009-25x50-brilliant-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-009-25x50-brilliant-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-009-25x50-brilliant-mahsulot-3d.webp"
@@ -9844,7 +9844,7 @@
     "scene": "/catalog/2027/termopanel-tp-010-25x50-beeline-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-010-25x50-beeline-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-010-25x50-beeline-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-010-25x50-beeline-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-010-25x50-beeline-mahsulot-3d.webp"
@@ -9914,7 +9914,7 @@
     "scene": "/catalog/2027/termopanel-tp-011-20x40-pryamaya-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-011-20x40-pryamaya-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-011-20x40-pryamaya-qolip.webp"
+     "A": "/catalog/2027/termopanel-tp-011-20x40-pryamaya-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/termopanel-tp-011-20x40-pryamaya-mahsulot-3d.webp"
@@ -10008,7 +10008,7 @@
     "scene": "/catalog/2027/termopanel-tp-012-25x50-labirint-scene-3d.webp",
     "sceneSm": "/catalog/2027/termopanel-tp-012-25x50-labirint-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/termopanel-tp-012-25x50-labirint-mold-a.webp"
+     "A": "/catalog/2027/termopanel-tp-012-25x50-labirint-studio.webp"
     },
     "tiles": {}
    }
@@ -10051,7 +10051,7 @@
     "scene": "/catalog/2027/zabor-z01-yevrozabor-okovka-scene-3d.webp",
     "sceneSm": "/catalog/2027/zabor-z01-yevrozabor-okovka-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-z01-yevrozabor-okovka-mold-a.webp"
+     "A": "/catalog/2027/zabor-z01-yevrozabor-okovka-studio.webp"
     },
     "tiles": {}
    }
@@ -10094,7 +10094,7 @@
     "scene": "/catalog/2027/zabor-z02-yevrozabor-gunchalar-scene-3d.webp",
     "sceneSm": "/catalog/2027/zabor-z02-yevrozabor-gunchalar-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-z02-yevrozabor-gunchalar-mold-a.webp"
+     "A": "/catalog/2027/zabor-z02-yevrozabor-gunchalar-studio.webp"
     },
     "tiles": {}
    }
@@ -10137,7 +10137,7 @@
     "scene": "/catalog/2027/zabor-z03-yevrozabor-reykalar-scene.webp",
     "sceneSm": "/catalog/2027/zabor-z03-yevrozabor-reykalar-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-z03-yevrozabor-reykalar-mold-a.webp"
+     "A": "/catalog/2027/zabor-z03-yevrozabor-reykalar-studio.webp"
     },
     "tiles": {}
    }
@@ -10180,7 +10180,7 @@
     "scene": "/catalog/2027/zabor-z04-yevrozabor-tolqinli-tosh-scene-3d.webp",
     "sceneSm": "/catalog/2027/zabor-z04-yevrozabor-tolqinli-tosh-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-z04-yevrozabor-tolqinli-tosh-mold-a.webp"
+     "A": "/catalog/2027/zabor-z04-yevrozabor-tolqinli-tosh-studio.webp"
     },
     "tiles": {}
    }
@@ -10223,7 +10223,7 @@
     "scene": "/catalog/2027/zabor-z06-yevrozabor-silliq-scene-3d.webp",
     "sceneSm": "/catalog/2027/zabor-z06-yevrozabor-silliq-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-z06-yevrozabor-silliq-mold-a.webp"
+     "A": "/catalog/2027/zabor-z06-yevrozabor-silliq-studio.webp"
     },
     "tiles": {}
    }
@@ -10266,7 +10266,7 @@
     "scene": "/catalog/2027/zabor-z07-yevrozabor-gisht-va-tosh-scene-3d.webp",
     "sceneSm": "/catalog/2027/zabor-z07-yevrozabor-gisht-va-tosh-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-z07-yevrozabor-gisht-va-tosh-mold-a.webp"
+     "A": "/catalog/2027/zabor-z07-yevrozabor-gisht-va-tosh-studio.webp"
     },
     "tiles": {}
    }
@@ -10309,7 +10309,7 @@
     "scene": "/catalog/2027/zabor-z08-yevrozabor-qoya-tosh-scene-3d.webp",
     "sceneSm": "/catalog/2027/zabor-z08-yevrozabor-qoya-tosh-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-z08-yevrozabor-qoya-tosh-mold-a.webp"
+     "A": "/catalog/2027/zabor-z08-yevrozabor-qoya-tosh-studio.webp"
     },
     "tiles": {}
    }
@@ -10352,7 +10352,7 @@
     "scene": "/catalog/2027/zabor-z09-yevrozabor-3d-romblar-scene-3d.webp",
     "sceneSm": "/catalog/2027/zabor-z09-yevrozabor-3d-romblar-scene-sm-3d.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-z09-yevrozabor-3d-romblar-mold-a.webp"
+     "A": "/catalog/2027/zabor-z09-yevrozabor-3d-romblar-studio.webp"
     },
     "tiles": {}
    }
@@ -10396,7 +10396,7 @@
     "scene": "/catalog/2027/zabor-yevrozabor-milli-arka-scene.webp",
     "sceneSm": "/catalog/2027/zabor-yevrozabor-milli-arka-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-yevrozabor-milli-arka-mold-a.webp"
+     "A": "/catalog/2027/zabor-yevrozabor-milli-arka-studio.webp"
     },
     "tiles": {}
    }
@@ -10727,7 +10727,7 @@
     "scene": "/catalog/2027/fasad_dekor-sokol-scene.webp",
     "sceneSm": "/catalog/2027/fasad_dekor-sokol-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/fasad_dekor-sokol-mold-a.webp"
+     "A": "/catalog/2027/fasad_dekor-sokol-studio.webp"
     },
     "tiles": {}
    }
@@ -17182,7 +17182,7 @@
     "scene": "/catalog/2027/skameyka-skameyka-royal-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-skameyka-royal-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-skameyka-royal-mold-a.webp"
+     "A": "/catalog/2027/skameyka-skameyka-royal-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/skameyka-skameyka-royal-mahsulot.webp"
@@ -17296,7 +17296,7 @@
     "scene": "/catalog/2027/skameyka-skameyka-komfort-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-skameyka-komfort-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-skameyka-komfort-mold-a.webp"
+     "A": "/catalog/2027/skameyka-skameyka-komfort-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/skameyka-skameyka-komfort-mahsulot.webp"
@@ -17410,7 +17410,7 @@
     "scene": "/catalog/2027/skameyka-skameyka-modern-scene.webp",
     "sceneSm": "/catalog/2027/skameyka-skameyka-modern-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/skameyka-skameyka-modern-mold-a.webp"
+     "A": "/catalog/2027/skameyka-skameyka-modern-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/skameyka-skameyka-modern-mahsulot.webp"
@@ -18114,7 +18114,7 @@
     "scene": "/catalog/2027/zabor-silliq-ustun-qopqogi-scene.webp",
     "sceneSm": "/catalog/2027/zabor-silliq-ustun-qopqogi-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-silliq-ustun-qopqogi-mold-a.webp"
+     "A": "/catalog/2027/zabor-silliq-ustun-qopqogi-studio.webp"
     },
     "tiles": {}
    }
@@ -18158,7 +18158,7 @@
     "scene": "/catalog/2027/zabor-naqshli-ustun-qopqogi-scene.webp",
     "sceneSm": "/catalog/2027/zabor-naqshli-ustun-qopqogi-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-naqshli-ustun-qopqogi-mold-a.webp"
+     "A": "/catalog/2027/zabor-naqshli-ustun-qopqogi-studio.webp"
     },
     "tiles": {}
    }
@@ -18206,7 +18206,7 @@
     "scene": "/catalog/2027/zabor-soty-ustun-qopqogi-scene.webp",
     "sceneSm": "/catalog/2027/zabor-soty-ustun-qopqogi-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-soty-ustun-qopqogi-mold-a.webp"
+     "A": "/catalog/2027/zabor-soty-ustun-qopqogi-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/zabor-soty-ustun-qopqogi-tile-a.webp"
@@ -18252,7 +18252,7 @@
     "scene": "/catalog/2027/fasad-qoya-relyefli-gisht-scene.webp",
     "sceneSm": "/catalog/2027/fasad-qoya-relyefli-gisht-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/fasad-qoya-relyefli-gisht-mold-a.webp"
+     "A": "/catalog/2027/fasad-qoya-relyefli-gisht-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad-qoya-relyefli-gisht-tile-a.webp"
@@ -18298,7 +18298,7 @@
     "scene": "/catalog/2027/fasad-qatlamli-relyefli-gisht-scene.webp",
     "sceneSm": "/catalog/2027/fasad-qatlamli-relyefli-gisht-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/fasad-qatlamli-relyefli-gisht-mold-a.webp"
+     "A": "/catalog/2027/fasad-qatlamli-relyefli-gisht-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad-qatlamli-relyefli-gisht-tile-a.webp"
@@ -18344,7 +18344,7 @@
     "scene": "/catalog/2027/fasad-chuqur-silliq-gisht-scene.webp",
     "sceneSm": "/catalog/2027/fasad-chuqur-silliq-gisht-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/fasad-chuqur-silliq-gisht-mold-a.webp"
+     "A": "/catalog/2027/fasad-chuqur-silliq-gisht-studio-3d.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad-chuqur-silliq-gisht-tile-a.webp"
@@ -18390,7 +18390,7 @@
     "scene": "/catalog/2027/fasad-pogonali-gisht-paneli-scene.webp",
     "sceneSm": "/catalog/2027/fasad-pogonali-gisht-paneli-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/fasad-pogonali-gisht-paneli-mold-a.webp"
+     "A": "/catalog/2027/fasad-pogonali-gisht-paneli-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/fasad-pogonali-gisht-paneli-tile-a.webp"
@@ -18436,7 +18436,7 @@
     "scene": "/catalog/2027/zabor-yevrozabor-milli-doira-scene.webp",
     "sceneSm": "/catalog/2027/zabor-yevrozabor-milli-doira-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-yevrozabor-milli-doira-mold-a.webp"
+     "A": "/catalog/2027/zabor-yevrozabor-milli-doira-studio.webp"
     },
     "tiles": {}
    }
@@ -18480,7 +18480,7 @@
     "scene": "/catalog/2027/zabor-yevrozabor-milli-labirint-scene.webp",
     "sceneSm": "/catalog/2027/zabor-yevrozabor-milli-labirint-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-yevrozabor-milli-labirint-mold-a.webp"
+     "A": "/catalog/2027/zabor-yevrozabor-milli-labirint-studio.webp"
     },
     "tiles": {}
    }
@@ -18524,7 +18524,7 @@
     "scene": "/catalog/2027/zabor-yevrozabor-ornament-scene.webp",
     "sceneSm": "/catalog/2027/zabor-yevrozabor-ornament-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-yevrozabor-ornament-mold-a.webp"
+     "A": "/catalog/2027/zabor-yevrozabor-ornament-studio.webp"
     },
     "tiles": {}
    }
@@ -18568,7 +18568,7 @@
     "scene": "/catalog/2027/zabor-yevrozabor-gisht-meandr-scene.webp",
     "sceneSm": "/catalog/2027/zabor-yevrozabor-gisht-meandr-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-yevrozabor-gisht-meandr-mold-a.webp"
+     "A": "/catalog/2027/zabor-yevrozabor-gisht-meandr-studio.webp"
     },
     "tiles": {}
    }
@@ -18612,7 +18612,7 @@
     "scene": "/catalog/2027/zabor-yevrozabor-tosh-scene.webp",
     "sceneSm": "/catalog/2027/zabor-yevrozabor-tosh-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-yevrozabor-tosh-mold-a.webp"
+     "A": "/catalog/2027/zabor-yevrozabor-tosh-studio.webp"
     },
     "tiles": {}
    }
@@ -18656,7 +18656,7 @@
     "scene": "/catalog/2027/zabor-yevrozabor-plitnyak-scene.webp",
     "sceneSm": "/catalog/2027/zabor-yevrozabor-plitnyak-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-yevrozabor-plitnyak-mold-a.webp"
+     "A": "/catalog/2027/zabor-yevrozabor-plitnyak-studio.webp"
     },
     "tiles": {}
    }
@@ -18700,7 +18700,7 @@
     "scene": "/catalog/2027/zabor-yevrozabor-tosh-bloklar-scene.webp",
     "sceneSm": "/catalog/2027/zabor-yevrozabor-tosh-bloklar-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-yevrozabor-tosh-bloklar-mold-a.webp"
+     "A": "/catalog/2027/zabor-yevrozabor-tosh-bloklar-studio.webp"
     },
     "tiles": {}
    }
@@ -18748,7 +18748,7 @@
     "scene": "/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-scene.webp",
     "sceneSm": "/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-scene-sm.webp",
     "molds": {
-     "A": "/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-mold-a.webp"
+     "A": "/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-studio.webp"
     },
     "tiles": {
      "A": "/catalog/2027/zabor-soty-ikki-qiyali-qopqoq-tile-a.webp"

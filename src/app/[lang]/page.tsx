@@ -19,7 +19,7 @@ import {
   modelPerM2,
   sectionLabel,
 } from '@/lib/catalog2027';
-import { isRenderImage, type Model } from '@/lib/catalogCore';
+import { isRenderImage, isStudioImage, type Model } from '@/lib/catalogCore';
 import { HeroSlider, type HeroSlide } from '@/components/home/HeroSlider';
 import { HomeShelf } from '@/components/home/HomeShelf';
 import { Icon } from '@/components/site/icons';
@@ -210,7 +210,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
           <nav className="hm2-cats" aria-label={v.catsTitle} style={{ '--n': tiles.length + 1 } as CSSProperties}>
             {tiles.map((c) => (
               <a key={c.key} className="hm2-cat" href={c.href}>
-                <span className="hm2-cat__img">
+                <span className={`hm2-cat__img${isStudioImage(c.img) ? ' hm2-cat__img--studio' : ''}`}>
                   {c.img ? <Image quality={90} src={c.img} alt="" fill sizes="(max-width: 760px) 30vw, 150px" loading="lazy" /> : null}
                 </span>
                 <span className="hm2-cat__name">{c.label}</span>

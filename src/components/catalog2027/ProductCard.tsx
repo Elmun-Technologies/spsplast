@@ -71,7 +71,7 @@ export function ProductCard({
   // o'ngda (mobilda pastda) natija surati: terilgan ko'rinish / obyektdagi ko'rinish. Ikkalasi ham yirik va aniq.
   const stage = ready ? sceneFull : mold;
   const stagePhoto = ready ? isPhotoImage(sceneFull) : false;
-  const stageCover = stagePhoto || (ready && isStudioImage(sceneFull));
+  const stageCover = stagePhoto || isStudioImage(stage);
   const pane = ready ? (stage && !stagePhoto ? model.images.tiles.A || null : null) : mold ? sceneFull : null;
   const fallback = !stage ? (ready ? cutout : scene) : null;
 
